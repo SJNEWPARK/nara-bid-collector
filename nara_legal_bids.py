@@ -46,7 +46,9 @@ OUTPUT_DIR = APP_DIR / "output"
 
 NARA_BASE_URL = "https://apis.data.go.kr/1230000/ad/BidPublicInfoService"
 NARA_ROWS = 300
-CHUNK_DAYS = 7
+# 나라장터는 한 번에 7일 이상을 조회하면 "입력범위값 초과 에러(07)"를 돌려준다.
+# 그래서 긴 기간은 6일씩 나눠서 조회한다.
+CHUNK_DAYS = 6
 NARA_JOBS = {"용역": "Servc", "물품": "Thng", "공사": "Cnstwk", "외자": "Frgcpt"}
 
 LH_SWAGGER_URL = "https://infuser.odcloud.kr/oas/docs?namespace=15122735/v1"
@@ -274,10 +276,19 @@ def call_nara(operation, params):
         msg = re.search(r"<(?:resultMsg|returnAuthMsg)>(.*?)<", text)
         raise ApiError(code.group(1) if code else "?", msg.group(1) if msg else text[:200])
     data = r.json()
-    header = data.get("response", {}).get("header", {})
+    # 정상 응답은 {"response": {...}} 지만, 오류는
+    # {"nkoneps.com.response.ResponseError": {"header": {...}}} 로 오기도 한다.
+    # 이 경우를 놓치면 오류를 '0건'으로 잘못 읽게 된다.
+    envelope = data.get("response")
+    if not isinstance(envelope, dict):
+        envelope = next((v for v in data.values()
+                         if isinstance(v, dict) and isinstance(v.get("header"), dict)), None)
+        if envelope is None:
+            raise ApiError("형식", f"알 수 없는 응답입니다: {str(data)[:150]}")
+    header = envelope.get("header") or {}
     if header.get("resultCode") not in (None, "00"):
         raise ApiError(header.get("resultCode"), header.get("resultMsg"))
-    return data.get("response", {}).get("body", {})
+    return envelope.get("body") or {}
 
 
 def fetch_nara(key, days, log, jobs=("용역",)):

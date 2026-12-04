@@ -18,6 +18,8 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Seoul          # 날짜·시각을 한국시간으로
     steps:
       - uses: actions/checkout@v4
 
