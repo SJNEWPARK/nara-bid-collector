@@ -41,8 +41,12 @@ except ImportError as e:
     _fatal("파일 없음", "nara_legal_bids.py 를 이 프로그램과 같은 폴더에 넣어주세요.\n\n" + str(e))
 except SyntaxError as e:
     line = re.sub(r'(["\'])[^"\']{6,}', r"\1****", (e.text or "").strip())[:80]
-    hint = ("인증키 칸의 큰따옴표 세 개(\"\"\")가 지워진 것 같습니다.\n"
-            "  → nara_legal_bids.py 를 새로 받아 덮어쓰세요. 예전에 넣은 키는 자동으로 다시 불러옵니다.")
+    hint = ("인증키 칸의 큰따옴표 세 개(\"\"\")가 지워졌거나, 글자가 잘못 들어간 것 같습니다.\n\n"
+            "가장 쉬운 해결 방법:\n"
+            "  1. nara_legal_bids.py 를 새로 받은 파일로 덮어쓰세요 (인증키 칸은 비워둔 채로).\n"
+            "  2. 같은 폴더의 api_keys.txt 를 메모장으로 열어\n"
+            "     '인증키 =' 뒤에 인증키를 붙여넣고 저장하세요.\n"
+            "  → api_keys.txt 는 그냥 메모장 파일이라 이런 오류가 생기지 않습니다.")
     if "utf-8" in str(e).lower() or "decode" in str(e).lower():
         hint = ("파일이 UTF-8이 아닌 형식으로 저장됐습니다.\n"
                 "  → 메모장 [파일 → 다른 이름으로 저장]에서 인코딩을 UTF-8로 골라 같은 이름으로 저장하세요.")
