@@ -28,7 +28,9 @@ KEYS = """
 # 아래부터는 프로그램 코드입니다 (수정하지 않아도 됩니다)
 # =============================================================================
 import argparse
+import html
 import json
+import os
 import re
 import sys
 import time
@@ -159,7 +161,14 @@ def _first_key(parsed):
 
 
 def load_key():
-    """인증키 하나. py 칸이 비어 있으면 api_keys.txt(보관본)에서 읽음"""
+    """인증키 하나.
+    ① 환경변수 NARA_API_KEY (깃허브 Actions 등 자동 실행용)
+    ② 이 파일 맨 위 인증키 칸
+    ③ 같은 폴더의 api_keys.txt (보관본)
+    """
+    env_key = (os.environ.get("NARA_API_KEY") or "").strip()
+    if env_key:
+        return normalize_key(env_key)
     key = _first_key(parse_key_block(KEYS))
     if key:
         try:   # 파일을 덮어써도 다시 넣지 않도록 보관
@@ -891,16 +900,176 @@ def make_blog(records, fmt="naver", title=None, intro=None, cat_order=None):
     return "\n".join(L)
 
 
+# ── 자동 실행(깃허브 Actions 등)용 결과 페이지 ───────────────────────────
+PAGE_CSS = """
+:root { --bg:#f6f7f9; --card:#fff; --line:#e3e6ea; --text:#1b1f24; --dim:#6b7280;
+        --accent:#1f6feb; --warn:#c2410c; }
+* { box-sizing:border-box; }
+body { margin:0; padding:0 16px 48px; background:var(--bg); color:var(--text);
+       font-family:"맑은 고딕","Malgun Gothic",-apple-system,"Apple SD Gothic Neo",sans-serif;
+       line-height:1.55; }
+.wrap { max-width:960px; margin:0 auto; }
+header { padding:28px 0 12px; }
+h1 { font-size:22px; margin:0 0 6px; }
+.meta { color:var(--dim); font-size:13px; }
+.chips { display:flex; flex-wrap:wrap; gap:6px; margin:16px 0 8px; }
+.chip { border:1px solid var(--line); background:var(--card); color:var(--text);
+        border-radius:999px; padding:5px 12px; font-size:13px; cursor:pointer; }
+.chip.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+section { margin-top:22px; }
+h2 { font-size:16px; margin:0 0 10px; padding-bottom:6px; border-bottom:2px solid var(--line); }
+.item { background:var(--card); border:1px solid var(--line); border-radius:10px;
+        padding:12px 14px; margin-bottom:8px; }
+.item .t { font-weight:600; font-size:15px; margin-bottom:6px; word-break:keep-all; }
+.item .t a { color:var(--text); text-decoration:none; }
+.item .t a:hover { color:var(--accent); text-decoration:underline; }
+.row { color:var(--dim); font-size:13px; display:flex; flex-wrap:wrap; gap:4px 14px; }
+.soon { color:var(--warn); font-weight:600; }
+.src { display:inline-block; font-size:11px; color:var(--dim); border:1px solid var(--line);
+       border-radius:4px; padding:1px 6px; margin-right:6px; vertical-align:2px; }
+footer { margin-top:32px; padding-top:14px; border-top:1px solid var(--line);
+         color:var(--dim); font-size:12px; }
+@media (prefers-color-scheme:dark) {
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --dim:#9198a1;
+          --accent:#4493f8; --warn:#f0883e; }
+}
+"""
+
+PAGE_JS = """
+document.querySelectorAll('.chip').forEach(function (c) {
+  c.addEventListener('click', function () {
+    document.querySelectorAll('.chip').forEach(function (x) { x.classList.remove('on'); });
+    c.classList.add('on');
+    var k = c.dataset.cat;
+    document.querySelectorAll('section').forEach(function (s) {
+      s.style.display = (k === '*' || s.dataset.cat === k) ? '' : 'none';
+    });
+  });
+});
+"""
+
+
+def _esc(v):
+    return html.escape(str(v or ""))
+
+
+def group_by_category(records, categories):
+    """분류 이름 → 공고 목록 (분류 순서 유지, 미분류는 마지막)"""
+    groups, order = {}, []
+    for c in categories:
+        if c.get("enabled", True):
+            order.append(c["name"])
+    order.append(UNCATEGORIZED)
+    for r in records:
+        for name in (classify(r["title"], categories) or [UNCATEGORIZED]):
+            groups.setdefault(name, []).append(r)
+    for g in groups.values():
+        g.sort(key=lambda r: parse_dt(r["deadline"]) or datetime.max)
+    return [(n, groups[n]) for n in order if groups.get(n)]
+
+
+def write_page(records, categories, path, collected_at=None, days=None):
+    """수집 결과를 볼 수 있는 HTML 한 장 (깃허브 Pages용)"""
+    now = datetime.now()
+    grouped = group_by_category(records, categories)
+    chips = ['<button class="chip on" data-cat="*">전체 ({})</button>'.format(len(records))]
+    body = []
+    for name, group in grouped:
+        chips.append('<button class="chip" data-cat="{0}">{1} ({2})</button>'.format(
+            _esc(name), _esc(name), len(group)))
+        rows = []
+        for r in group:
+            close = parse_dt(r["deadline"])
+            left = (close - now).days if close else None
+            dl = ""
+            if r["deadline"]:
+                shown = f"{close:%m월 %d일 %H:%M}" if close else r["deadline"]
+                mark = ' class="soon"' if left is not None and left <= 3 else ""
+                tail = f" · D-{left}" if left is not None and 0 <= left <= 7 else ""
+                dl = f'<span{mark}>마감 {_esc(shown)}{tail}</span>'
+            bits = [x for x in (dl, _esc(r["org"] or r["sub_org"]), _esc(r["price"]),
+                                _esc(r["kind"])) if x]
+            title = _esc(r["title"])
+            if r["url"]:
+                title = f'<a href="{_esc(r["url"])}" target="_blank" rel="noopener">{title}</a>'
+            rows.append('<div class="item"><div class="t">'
+                        f'<span class="src">{_esc(r.get("source_name", ""))}</span>{title}</div>'
+                        f'<div class="row">{"".join(f"<span>{b}</span>" for b in bits)}</div></div>')
+        body.append(f'<section data-cat="{_esc(name)}"><h2>{_esc(name)} ({len(group)}건)</h2>'
+                    + "".join(rows) + "</section>")
+
+    credits = sorted({source_credit(r) for r in records if source_credit(r)})
+    meta = f"{collected_at or now:%Y-%m-%d %H:%M} 기준"
+    if days:
+        meta += f" · 최근 {days}일 수집"
+    meta += f" · 전체 {len(records)}건"
+    page = f"""<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공공입찰 공고 모음</title>
+<style>{PAGE_CSS}</style></head>
+<body><div class="wrap">
+<header><h1>공공입찰 공고 모음</h1><div class="meta">{_esc(meta)}</div></header>
+<div class="chips">{"".join(chips)}</div>
+{"".join(body) or "<p>수집된 공고가 없습니다.</p>"}
+<footer>출처: {_esc(", ".join(credits))}<br>
+입찰 참가 전 반드시 원문 공고를 확인하세요. 이 페이지는 공개된 공공데이터를 자동으로 정리한 것입니다.</footer>
+</div><script>{PAGE_JS}</script></body></html>"""
+    Path(path).write_text(page, encoding="utf-8")
+    return len(records)
+
+
+def write_summary_md(records, categories, path, collected_at=None):
+    """깃허브에서 바로 읽히는 요약 (분류별 목록)"""
+    now = collected_at or datetime.now()
+    L = [f"# 공공입찰 공고 모음 ({now:%Y-%m-%d %H:%M} 기준)", "",
+         f"전체 {len(records)}건. 입찰 참가 전 반드시 원문 공고를 확인하세요.", ""]
+    for name, group in group_by_category(records, categories):
+        L += [f"## {name} ({len(group)}건)", "",
+              "| 공고명 | 기관 | 마감 | 금액 |", "| --- | --- | --- | --- |"]
+        for r in group:
+            title = r["title"].replace("|", "｜")
+            if r["url"]:
+                title = f"[{title}]({r['url']})"
+            L.append(f"| {title} | {r['org'] or r['sub_org']} | {r['deadline'] or '-'} "
+                     f"| {r['price'] or '-'} |")
+        L.append("")
+    credits = sorted({source_credit(r) for r in records if source_credit(r)})
+    L += ["---", f"출처: {', '.join(credits)}"]
+    Path(path).write_text("\n".join(L), encoding="utf-8")
+
+
 def main():
-    p = argparse.ArgumentParser(description="공공입찰 정보 수집")
-    p.add_argument("--days", type=int, default=7)
+    p = argparse.ArgumentParser(description="공공입찰 정보 수집 (명령줄·자동 실행용)")
+    p.add_argument("--days", type=int, default=7, help="최근 며칠치")
+    p.add_argument("--out", default="results", help="결과를 저장할 폴더")
+    p.add_argument("--legal-only", action="store_true",
+                   help="분류에 걸린 공고만 남기고 미분류는 제외")
     a = p.parse_args()
+    if not load_key():
+        sys.exit("[중단] 인증키가 없습니다. 환경변수 NARA_API_KEY 를 설정하거나 "
+                 "nara_legal_bids.py 의 인증키 칸을 채우세요.")
     try:
         res = collect(a.days, list(all_sources()))
-        for e in res["errors"]:
-            print("[경고]", e)
     except ApiError as e:
         sys.exit(f"[중단] {e}")
+    for e in res["errors"]:
+        print("[경고]", e)
+
+    cats = load_categories()
+    records = res["records"]
+    if a.legal_only:
+        records = [r for r in records if classify(r["title"], cats)]
+        print(f"분류에 걸린 공고만 남김: {len(records)}건")
+    out = Path(a.out)
+    out.mkdir(parents=True, exist_ok=True)
+    write_page(records, cats, out / "index.html", days=a.days)
+    write_summary_md(records, cats, out / "README.md")
+    (out / "data.json").write_text(
+        json.dumps({"collected_at": res["collected_at"], "days": a.days,
+                    "count": len(records), "records": records},
+                   ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"결과 저장: {out.resolve()} (index.html, README.md, data.json)")
 
 
 if __name__ == "__main__":

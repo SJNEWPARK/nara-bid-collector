@@ -94,6 +94,40 @@ JSON·XML 응답을 모두 읽고, 기관마다 다른 항목 이름도 자동�
 
 ---
 
+## PC를 켜두지 않고 자동으로 모으기 (GitHub Actions)
+
+깃허브 서버가 **매일 아침 7시 30분(한국시간)** 에 대신 수집해 결과를 저장소에 올려줍니다.
+PC를 켜 둘 필요가 없고, 개인 용도 수준은 무료 범위 안에서 돌아갑니다.
+
+### 준비 (처음 한 번)
+
+1. 저장소 → **Settings** → 왼쪽 **Secrets and variables** → **Actions**
+2. **New repository secret** 클릭
+3. Name 칸에 `NARA_API_KEY`, Secret 칸에 공공데이터포털 인증키를 붙여넣고 저장
+
+   Secret에 넣은 값은 깃허브가 가려서 보관하고, 실행 기록에도 `***` 로만 찍힙니다.
+
+### 실행과 결과 보기
+
+- 자동: 매일 아침 7시 30분
+- 수동: **Actions** 탭 → *입찰공고 자동 수집* → **Run workflow** (기간을 바꿔 실행 가능)
+- 결과는 저장소 `results/` 폴더에 쌓입니다.
+
+| 결과 파일 | 보는 법 |
+| --- | --- |
+| `results/README.md` | 깃허브에서 **그냥 클릭하면 표로 보입니다** (가장 간편) |
+| `results/index.html` | 분류별 필터가 되는 웹페이지. GitHub Pages를 켜면 주소가 생깁니다 |
+| `results/data.json` | 다른 프로그램에서 쓰기 위한 원본 데이터 |
+
+### 웹페이지 주소로 공개하려면 (선택)
+
+저장소가 **Public** 일 때, Settings → **Pages** → Source를 `Deploy from a branch`,
+Branch를 `main` / `/ (root)` 로 지정하면
+`https://<아이디>.github.io/nara-bid-collector/results/` 주소로 공고 목록이 공개됩니다.
+
+> 자동 실행은 창 없이 돌기 때문에 블로그 글 만들기·분류 설정 같은 화면 기능은 PC 프로그램에서 씁니다.
+> 자동 수집은 "매일 아침 정리된 목록을 받아보는 용도"로 생각하시면 됩니다.
+
 ## 파일 구성
 
 | 파일 | 설명 |
@@ -105,6 +139,8 @@ JSON·XML 응답을 모두 읽고, 기관마다 다른 항목 이름도 자동�
 | `apis.json` | 직접 등록한 API (자동 생성, 깃 제외) |
 | `categories.json` | 분류 설정 (자동 생성, 깃 제외) |
 | `output/` | 수집 결과·게시 기록 (자동 생성, 깃 제외) |
+| `results/` | 깃허브 자동 수집 결과 (Actions가 생성) |
+| `.github/workflows/daily.yml` | 매일 자동 수집 설정 |
 
 프로그램 파일을 새 버전으로 덮어써도 `api_keys.txt`, `apis.json`, `categories.json`은
 그대로 남아 설정을 다시 할 필요가 없습니다.
