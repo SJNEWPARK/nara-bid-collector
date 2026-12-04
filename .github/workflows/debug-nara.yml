@@ -7,54 +7,51 @@ jobs:
   diag:
     runs-on: ubuntu-latest
     steps:
-      - name: 여러 조건으로 호출해 보기
+      - name: 조회기간 길이별 확인
         env:
           NARA_API_KEY: ${{ secrets.NARA_API_KEY }}
         run: |
           python3 - <<'PY'
-          import json, os, re, urllib.parse, urllib.request
+          import json, os, time, urllib.parse, urllib.request
           from datetime import datetime, timedelta
 
           KEY = urllib.parse.unquote(os.environ["NARA_API_KEY"].strip())
           B = "https://apis.data.go.kr/1230000/ad/BidPublicInfoService"
-          now = datetime.utcnow() + timedelta(hours=9)   # 한국시간
-          wk = (now - timedelta(days=7)).strftime("%Y%m%d") + "0000"
-          today = now.strftime("%Y%m%d") + "2359"
+          now = datetime.utcnow() + timedelta(hours=9)
+          print("한국시간:", now.strftime("%Y-%m-%d %H:%M"))
 
-          def probe(label, op, **kw):
-              q = {"serviceKey": KEY, "pageNo": 1, "numOfRows": 3, "type": "json"}
-              q.update(kw)
-              url = f"{B}/{op}?" + urllib.parse.urlencode(q)
-              try:
-                  with urllib.request.urlopen(url, timeout=40) as r:
-                      t = r.read().decode("utf-8", "replace")
-              except Exception as e:
-                  print(f"{label}: 호출실패 {e}")
-                  return
-              if t.lstrip().startswith("<"):
-                  print(f"{label}: XML -> {re.sub(r'[＜<]', '<', re.sub(chr(10), ' ', t))[:200]}")
+          def probe(label, bgn, end):
+              q = {"serviceKey": KEY, "pageNo": 1, "numOfRows": 3, "type": "json",
+                   "inqryDiv": 1, "inqryBgnDt": bgn, "inqryEndDt": end}
+              url = f"{B}/getBidPblancListInfoServcPPSSrch?" + urllib.parse.urlencode(q)
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(url, timeout=40) as r:
+                          t = r.read().decode("utf-8", "replace")
+                      break
+                  except Exception as e:
+                      if attempt == 2:
+                          print(f"{label}: 호출실패 {e}")
+                          return
+                      time.sleep(3)
+              body = t.lstrip()
+              if body.startswith("<"):
+                  print(f"{label}: XML -> {' '.join(body.split())[:180]}")
                   return
               d = json.loads(t)
-              h = d.get("response", {}).get("header", {})
-              b = d.get("response", {}).get("body", {})
-              items = b.get("items") or []
-              if isinstance(items, dict):
-                  items = items.get("item", [])
-              first = items[0].get("bidNtceNm", "")[:35] if items else ""
-              print(f"{label}: code={h.get('resultCode')} total={b.get('totalCount')} 첫건={first}")
+              if "response" not in d:
+                  print(f"{label}: 다른형식 -> {' '.join(t.split())[:180]}")
+                  return
+              h, b = d["response"].get("header", {}), d["response"].get("body", {})
+              print(f"{label}: code={h.get('resultCode')} msg={h.get('resultMsg')} total={b.get('totalCount')}")
 
-          print("한국시간 기준:", now.strftime("%Y-%m-%d %H:%M"), "/ 조회구간", wk, "~", today)
-          probe("1 용역 PPSSrch 최근7일", "getBidPblancListInfoServcPPSSrch",
-                inqryDiv=1, inqryBgnDt=wk, inqryEndDt=today)
-          probe("2 용역 일반 최근7일", "getBidPblancListInfoServc",
-                inqryDiv=1, inqryBgnDt=wk, inqryEndDt=today)
-          probe("3 용역 PPSSrch inqryDiv=2", "getBidPblancListInfoServcPPSSrch",
-                inqryDiv=2, inqryBgnDt=wk, inqryEndDt=today)
-          probe("4 용역 PPSSrch 11월 고정", "getBidPblancListInfoServcPPSSrch",
-                inqryDiv=1, inqryBgnDt="202611010000", inqryEndDt="202611072359")
-          probe("5 물품 PPSSrch 최근7일", "getBidPblancListInfoThngPPSSrch",
-                inqryDiv=1, inqryBgnDt=wk, inqryEndDt=today)
-          probe("6 용역 PPSSrch 어제~오늘", "getBidPblancListInfoServcPPSSrch",
-                inqryDiv=1, inqryBgnDt=(now - timedelta(days=1)).strftime("%Y%m%d") + "0000",
-                inqryEndDt=today)
+          d0 = now.strftime("%Y%m%d")
+          probe("A 1일  (어제0000~오늘2359)", (now - timedelta(days=1)).strftime("%Y%m%d") + "0000", d0 + "2359")
+          probe("B 6일  (6일전0000~오늘2359)", (now - timedelta(days=6)).strftime("%Y%m%d") + "0000", d0 + "2359")
+          probe("C 7일  (7일전0000~오늘2359)", (now - timedelta(days=7)).strftime("%Y%m%d") + "0000", d0 + "2359")
+          probe("D 7일  (7일전+분단위, 실제 프로그램과 동일)",
+                (now - timedelta(days=7)).strftime("%Y%m%d%H%M"), now.strftime("%Y%m%d%H%M"))
+          probe("E 6일  (6일전+분단위)",
+                (now - timedelta(days=6)).strftime("%Y%m%d%H%M"), now.strftime("%Y%m%d%H%M"))
+          probe("F 30일 (30일전~오늘)", (now - timedelta(days=30)).strftime("%Y%m%d") + "0000", d0 + "2359")
           PY
