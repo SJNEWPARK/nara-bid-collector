@@ -1,34 +1,60 @@
 name: 나라장터 진단 (일회성)
+
 on:
   workflow_dispatch:
+
 jobs:
   diag:
     runs-on: ubuntu-latest
-    env:
-      K: ${{ secrets.NARA_API_KEY }}
     steps:
       - name: 여러 조건으로 호출해 보기
+        env:
+          NARA_API_KEY: ${{ secrets.NARA_API_KEY }}
         run: |
-          B=https://apis.data.go.kr/1230000/ad/BidPublicInfoService
-          probe () {
-            echo "----- $1"
-            curl -s --max-time 40 "$2" -o /tmp/r.json -w "HTTP %{http_code}\n"
-            python3 -c "
-import json,sys,re
-t=open('/tmp/r.json',encoding='utf-8',errors='replace').read()
-if t.strip().startswith('<'):
-    print('XML응답:', re.sub(r'\s+',' ',t)[:300]); sys.exit()
-try:
-    d=json.loads(t); b=d.get('response',{}).get('body',{}); h=d.get('response',{}).get('header',{})
-    print('resultCode', h.get('resultCode'), h.get('resultMsg'), '| totalCount', b.get('totalCount'))
-    it=b.get('items') or []
-    it=it.get('item',[]) if isinstance(it,dict) else it
-    if it: print('첫 공고:', (it[0] if isinstance(it,dict) else it[0]).get('bidNtceNm','')[:40])
-except Exception as e: print('파싱실패', e, t[:200])
-"
-          }
-          probe "PPSSrch / 최근7일(UTC기준)" "$B/getBidPblancListInfoServcPPSSrch?serviceKey=$K&pageNo=1&numOfRows=5&type=json&inqryDiv=1&inqryBgnDt=$(date -u -d '7 days ago' +%Y%m%d)0000&inqryEndDt=$(date -u +%Y%m%d)2359"
-          probe "일반 Servc / 최근7일"      "$B/getBidPblancListInfoServc?serviceKey=$K&pageNo=1&numOfRows=5&type=json&inqryDiv=1&inqryBgnDt=$(date -u -d '7 days ago' +%Y%m%d)0000&inqryEndDt=$(date -u +%Y%m%d)2359"
-          probe "PPSSrch / inqryDiv=2"     "$B/getBidPblancListInfoServcPPSSrch?serviceKey=$K&pageNo=1&numOfRows=5&type=json&inqryDiv=2&inqryBgnDt=$(date -u -d '7 days ago' +%Y%m%d)0000&inqryEndDt=$(date -u +%Y%m%d)2359"
-          probe "PPSSrch / 지난달 고정구간" "$B/getBidPblancListInfoServcPPSSrch?serviceKey=$K&pageNo=1&numOfRows=5&type=json&inqryDiv=1&inqryBgnDt=202611010000&inqryEndDt=202611072359"
-          probe "물품 PPSSrch / 최근7일"    "$B/getBidPblancListInfoThngPPSSrch?serviceKey=$K&pageNo=1&numOfRows=5&type=json&inqryDiv=1&inqryBgnDt=$(date -u -d '7 days ago' +%Y%m%d)0000&inqryEndDt=$(date -u +%Y%m%d)2359"
+          python3 - <<'PY'
+          import json, os, re, urllib.parse, urllib.request
+          from datetime import datetime, timedelta
+
+          KEY = urllib.parse.unquote(os.environ["NARA_API_KEY"].strip())
+          B = "https://apis.data.go.kr/1230000/ad/BidPublicInfoService"
+          now = datetime.utcnow() + timedelta(hours=9)   # 한국시간
+          wk = (now - timedelta(days=7)).strftime("%Y%m%d") + "0000"
+          today = now.strftime("%Y%m%d") + "2359"
+
+          def probe(label, op, **kw):
+              q = {"serviceKey": KEY, "pageNo": 1, "numOfRows": 3, "type": "json"}
+              q.update(kw)
+              url = f"{B}/{op}?" + urllib.parse.urlencode(q)
+              try:
+                  with urllib.request.urlopen(url, timeout=40) as r:
+                      t = r.read().decode("utf-8", "replace")
+              except Exception as e:
+                  print(f"{label}: 호출실패 {e}")
+                  return
+              if t.lstrip().startswith("<"):
+                  print(f"{label}: XML -> {re.sub(r'[＜<]', '<', re.sub(chr(10), ' ', t))[:200]}")
+                  return
+              d = json.loads(t)
+              h = d.get("response", {}).get("header", {})
+              b = d.get("response", {}).get("body", {})
+              items = b.get("items") or []
+              if isinstance(items, dict):
+                  items = items.get("item", [])
+              first = items[0].get("bidNtceNm", "")[:35] if items else ""
+              print(f"{label}: code={h.get('resultCode')} total={b.get('totalCount')} 첫건={first}")
+
+          print("한국시간 기준:", now.strftime("%Y-%m-%d %H:%M"), "/ 조회구간", wk, "~", today)
+          probe("1 용역 PPSSrch 최근7일", "getBidPblancListInfoServcPPSSrch",
+                inqryDiv=1, inqryBgnDt=wk, inqryEndDt=today)
+          probe("2 용역 일반 최근7일", "getBidPblancListInfoServc",
+                inqryDiv=1, inqryBgnDt=wk, inqryEndDt=today)
+          probe("3 용역 PPSSrch inqryDiv=2", "getBidPblancListInfoServcPPSSrch",
+                inqryDiv=2, inqryBgnDt=wk, inqryEndDt=today)
+          probe("4 용역 PPSSrch 11월 고정", "getBidPblancListInfoServcPPSSrch",
+                inqryDiv=1, inqryBgnDt="202611010000", inqryEndDt="202611072359")
+          probe("5 물품 PPSSrch 최근7일", "getBidPblancListInfoThngPPSSrch",
+                inqryDiv=1, inqryBgnDt=wk, inqryEndDt=today)
+          probe("6 용역 PPSSrch 어제~오늘", "getBidPblancListInfoServcPPSSrch",
+                inqryDiv=1, inqryBgnDt=(now - timedelta(days=1)).strftime("%Y%m%d") + "0000",
+                inqryEndDt=today)
+          PY
