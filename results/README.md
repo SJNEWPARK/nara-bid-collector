@@ -1,12 +1,15 @@
-# 공공입찰 공고 모음 (2026-12-04 12:13 기준)
+# 공공입찰 공고 모음 (2026-12-05 12:46 기준)
 
-전체 3083건. 입찰 참가 전 반드시 원문 공고를 확인하세요.
+전체 3142건. 입찰 참가 전 반드시 원문 공고를 확인하세요.
 
-## 법률자문·고문 (5건)
+## 법률자문·고문 (8건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
 | [농업정책보험금융원 법률자문 법무법인 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865640&bidPbancOrd=000) | 농업정책보험금융원 | 2026-12-14 15:00:00 | 113,636원 |
+| [연구개발특구진흥재단 법률자문 용역(2027~2028)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880347&bidPbancOrd=000) | (재)연구개발특구진흥재단 | 2026-12-15 10:00:00 | 108,800,000원 |
+| [연구개발특구진흥재단 법률자문 용역(2027~2028)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880347&bidPbancOrd=001) | (재)연구개발특구진흥재단 | 2026-12-15 10:00:00 | 108,800,000원 |
+| [연구개발특구진흥재단 법률자문 용역(2027~2028)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880382&bidPbancOrd=000) | (재)연구개발특구진흥재단 | 2026-12-15 10:00:00 | 108,800,000원 |
 | [농업정책보험금융원 법률자문 법무법인 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865640&bidPbancOrd=001) | 농업정책보험금융원 | 2026-12-21 15:00:00 | 113,636원 |
 | [2022년 한국토지주택공사 법률고문 모집 공고](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=645137) | 한국토지주택공사 | - | - |
 | [2023년 한국토지주택공사 법률고문 모집 공고](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=645222) | 한국토지주택공사 | - | - |
@@ -26,28 +29,31 @@
 | --- | --- | --- | --- |
 | [2027년 등기업무 위탁용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872981&bidPbancOrd=000) | 인천광역시 종합건설본부 | 2026-12-08 12:00:00 | 103,020,000원 |
 
-## 기타 법무 (1건)
+## 기타 법무 (3건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
+| [서민금융진흥원 구상채권관리 지정 법무사 선정(1)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813206&bidPbancOrd=001) | 서민금융진흥원 | 2026-11-16 16:00:00 | 203,210,000원 |
+| [서민금융진흥원 구상채권관리 지정 법무사 선정(2)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01813332&bidPbancOrd=001) | 서민금융진흥원 | 2026-11-16 16:00:00 | 203,210,000원 |
 | [전월세지원센터 사내변호사 채용 면접심사 합격자 및 서류제출 안내](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=644569) | 한국토지주택공사 | - | - |
 
-## 노무·인사 (10건)
+## 노무·인사 (11건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
-| [2026년 직원채용 대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862459&bidPbancOrd=000) | 재단법인 광주광역시 사회서비스원 | 2026-11-27 17:00:00 | 20,370,000원 |
 | [[경쟁입찰] 한전 ERP 인사노무분야 유지운영 인력지원](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878392&bidPbancOrd=000) | 한전KDN(주) | 2026-12-11 11:00:00 | 1,022,278,800원 |
 | [국방과학연구소 채용대행 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863187&bidPbancOrd=000) | 국방과학연구소 부설 국방신속획득기술연구원 | 2026-12-14 10:00:00 | 102,545,455원 |
 | [국방과학연구소 부설 국방신속획득기술연구원 채용대행 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863187&bidPbancOrd=001) | 국방과학연구소 부설 국방신속획득기술연구원 | 2026-12-14 10:00:00 | 102,545,455원 |
 | [2027년 정규직 채용 대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879147&bidPbancOrd=000) | 한국항공우주연구원 | 2026-12-15 10:00:00 | 134,181,818원 |
 | [한국가스기술공사 2027~2028년도 채용 대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873439&bidPbancOrd=000) | (주)한국가스기술공사 | 2027-01-12 10:00:00 | 1,186,040,000원 |
 | [2027년도 국민건강보험공단 기간제근로자 및 청년인턴 채용대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872356&bidPbancOrd=000) | 국민건강보험공단 | 2027-01-12 11:00:00 | 502,545,455원 |
+| [2027년 차세대융합기술연구원 블라인드 채용 대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880200&bidPbancOrd=000) | 재단법인 차세대융합기술연구원 | - | 109,090,909원 |
+| [2027년도 신용보증기금 직원 채용 대행 용역업체 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880387&bidPbancOrd=000) | 신용보증기금 | - | 627,272,727원 |
 | [2023년 한국토지주택공사 노무자문 위촉 공고](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=645227) | 한국토지주택공사 | - | - |
 | [2024년 한국토지주택공사 노무자문 위촉 공고](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=717902) | 한국토지주택공사 | - | - |
 | [2025년 한국토지주택공사 노무자문 위촉 공고](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=723291) | 한국토지주택공사 | - | - |
 
-## 세무·회계 (24건)
+## 세무·회계 (23건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
@@ -55,7 +61,6 @@
 | [2027년 국가유산청 원가계산 대행기관 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857781&bidPbancOrd=000) | 국가유산청 | 2026-12-09 12:00:00 | 81,818,182원 |
 | [2027년 국가유산청 원가계산 대행기관 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857781&bidPbancOrd=001) | 국가유산청 | 2026-12-09 12:00:00 | 81,818,182원 |
 | [2027년 국가유산청 원가계산 대행기관 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857781&bidPbancOrd=002) | 국가유산청 | 2026-12-09 15:00:00 | 81,818,182원 |
-| [2027년 서울특별시 민간위탁 통합회계감사 및 운영지원 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861853&bidPbancOrd=000) | 서울특별시 | 2026-12-10 16:00:00 | 740,909,091원 |
 | [2027년 한국데이터산업진흥원 원가계산 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864205&bidPbancOrd=000) | 한국데이터산업진흥원 | 2026-12-11 10:00:00 | 41,000,000원 |
 | [2026 회계연도 재무결산 자문용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861086&bidPbancOrd=000) | 산업통상부 | 2026-12-11 10:00:00 | 45,454,545원 |
 | [2027년 광주지방국세청 세무서 청사 안전요원 경비용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868558&bidPbancOrd=000) | 조달청 광주지방조달청 | 2026-12-11 10:00:00 | 477,357,087원 |
@@ -76,11 +81,10 @@
 | [2026년 시내(마을)버스 외부 회계감사 및 표준운송원가 산정 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868962&bidPbancOrd=000) | 경상남도 창원시 | - | 90,909,091원 |
 | [개인정보 제3자 제공의 공고(남인천세무서)](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=644386) | 한국토지주택공사 | - | - |
 
-## 감정평가·보상 (8건)
+## 감정평가·보상 (7건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
-| [옥계항 진입도로 개설공사 손실보상 대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863433&bidPbancOrd=000) | 강원특별자치도 강릉시 | 2026-11-30 11:00:00 | 33,000,000원 |
 | [작천지구 과실전문생산단지 기반조성사업 보상업무 지원 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862783&bidPbancOrd=000) | 한국농어촌공사 경북지역본부 문경지사 | 2026-11-30 16:30:00 | 7,272,727원 |
 | [문주지구 배수개선사업 보상업무 기본조사용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867770&bidPbancOrd=000) | 한국농어촌공사 충남지역본부 세종대전금산지사 | 2026-12-01 12:00:00 | 17,800,000원 |
 | [석봉지구 과실전문생산단지 기반조성사업 보상업무 지원 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869352&bidPbancOrd=000) | 한국농어촌공사 경북지역본부 문경지사 | 2026-12-01 16:20:00 | 6,363,636원 |
@@ -89,14 +93,12 @@
 | [내수면가두리양식업보상법에 따른 손실보상금 사정(2차)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878511&bidPbancOrd=000) | 해양수산부 | 2026-12-14 10:00:00 | 227,272,727원 |
 | [서울본부 관할 전세임대주택 가격산정을 위한 감정평가업자 선정계획 공고](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=644493) | 한국토지주택공사 | - | - |
 
-## 연구·컨설팅 (117건)
+## 연구·컨설팅 (115건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
-| [영주원도심자율상권 미식생태계 구축을 위한 노포 및 핵점포 먹거리 전문컨설팅 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863373&bidPbancOrd=000) | 영주원도심자율상권조합 | 2026-11-30 16:00:00 | 36,363,636원 |
 | [[수의시담] 에너지ISAC 서비스 모델 개발 컨설팅](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865453&bidPbancOrd=000) | 한전KDN(주) | 2026-11-30 18:03:00 | 31,427,000원 |
 | [2026년 공주시 산사태 발생 우려지역 실태조사 용역(2차)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866911&bidPbancOrd=000) | 충청남도 공주시 | 2026-12-01 12:00:00 | 38,127,273원 |
-| [경영성과 향상 관리방안 컨설팅](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861377&bidPbancOrd=000) | 국제방송교류재단 | 2026-12-01 14:00:00 | 22,870,000원 |
 | [「2026년 제3종시설물(공동주택) 실태조사 용역」수의견적 제출안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858198&bidPbancOrd=001) | 전남광주통합특별시 영암군 | 2026-12-02 10:00:00 | 48,570,000원 |
 | [2026년도 책임운영기관 종합평가 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867030&bidPbancOrd=000) | 조달청 대전지방조달청 | 2026-12-02 11:00:00 | 154,545,455원 |
 | [동삭동 행정복지센터 및 동삭도서관 건립 공사 친환경 본인증 컨설팅 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868494&bidPbancOrd=000) | 경기도 평택시 | 2026-12-02 11:00:00 | 31,637,273원 |
@@ -109,16 +111,11 @@
 | [2026년 목포시 어린이· 노인 보호구역 실태조사 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865365&bidPbancOrd=000) | 전남광주통합특별시 목포시 | 2026-12-04 10:00:00 | 83,972,727원 |
 | [제6차 시설물 안전 및 유지관리 기본계획 수립 연구](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874788&bidPbancOrd=000) | 국토교통부 | 2026-12-04 11:00:00 | 90,909,091원 |
 | [인도네시아 수마트라 팜유 부산물 자원화 시설 개발사업 타당성조사 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875349&bidPbancOrd=000) | (주)도화엔지니어링 | 2026-12-04 16:00:00 | 352,000,000원 |
-| [연암공과대학교 중장기 교육인프라 구축 계획 수립 연구 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862319&bidPbancOrd=000) | 연암공과대학교산학협력단 | 2026-12-08 10:00:00 | 50,000,000원 |
-| [국립암센터 연구소 첨단바이오의약품 독성 및 체내분포 시험 수행·분석 연구용역(재공고)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862470&bidPbancOrd=000) | 국립암센터 | 2026-12-08 10:00:00 | 317,600,000원 |
-| [전자제어부품 전자기 적합성 분야 공신력 확보를 위한 컨설팅 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862613&bidPbancOrd=000) | 재단법인 경북아이티융합 산업기술원 | 2026-12-08 10:00:00 | 56,363,636원 |
-| [진해 산림휴양단지 조성 기본구상 및 타당성조사 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861415&bidPbancOrd=000) | 경상남도 창원시 푸른도시사업소 | 2026-12-08 10:00:00 | 90,722,727원 |
 | [진해 산림휴양단지 조성 기본구상 및 타당성조사 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861415&bidPbancOrd=001) | 경상남도 창원시 푸른도시사업소 | 2026-12-08 10:00:00 | 90,722,727원 |
 | [소사벌레포츠타운 리모델링 기본구상 및 타당성조사 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873474&bidPbancOrd=000) | 경기도 평택시 | 2026-12-08 12:00:00 | 61,663,636원 |
-| [새만금 에너지용지 4지구 조성사업 기본구상 및 타당성조사 용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861813&bidPbancOrd=000) | 새만금개발공사 | 2026-12-08 16:00:00 | 90,372,727원 |
 | [[혁신] 충북도립대학교 성과관리체계 구축 연구 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874719&bidPbancOrd=000) | 충청북도 충북도립대학교 산학협력단 | 2026-12-09 10:00:00 | 18,181,818원 |
 | [「2026년 제3종시설물(공동주택) 실태조사 용역」수의견적 제출안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875402&bidPbancOrd=000) | 전남광주통합특별시 영암군 | 2026-12-09 14:00:00 | 48,610,909원 |
-| [2027년 서울시 민간위탁 종합성과평가 및 성과관리 컨설팅 지원 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861768&bidPbancOrd=000) | 서울특별시 | 2026-12-10 16:00:00 | 288,545,455원 |
+| [2026년 목포시 주차수급 실태조사 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880124&bidPbancOrd=000) | 전남광주통합특별시 목포시 | 2026-12-10 10:00:00 | 63,063,636원 |
 | [2027년 서울시 민간위탁 종합성과평가 및 성과관리 컨설팅 지원 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861768&bidPbancOrd=001) | 서울특별시 | 2026-12-10 16:00:00 | 288,545,455원 |
 | [(긴급)2026학년도 우주항공대학 장기발전계획 이행성과 분석 및 고도화 컨설팅 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858981&bidPbancOrd=000) | 경상국립대학교 | 2026-12-11 10:00:00 | 50,000,000원 |
 | [거창 화강석산업 실태조사 및 활성화 방안 연구용역[협상에의한계약]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864413&bidPbancOrd=000) | 경상남도 거창군 | 2026-12-11 10:00:00 | 45,454,545원 |
@@ -132,11 +129,11 @@
 | [소방고위직 역량평가 과제 및 평정가이드 개발 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866919&bidPbancOrd=000) | 소방청 | 2026-12-11 10:00:00 | 44,545,455원 |
 | [청주국제공항 민간전용활주로 타당성조사 검토용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867432&bidPbancOrd=000) | 충청북도 | 2026-12-11 10:00:00 | 818,181,818원 |
 | [(긴급)2026학년도 우주항공대학 장기발전계획 이행성과 분석 및 고도화 컨설팅 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858981&bidPbancOrd=001) | 경상국립대학교 | 2026-12-11 10:00:00 | 50,000,000원 |
+| [진해 산림휴양단지 조성 기본구상 및 타당성조사 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880251&bidPbancOrd=000) | 경상남도 창원시 푸른도시사업소 | 2026-12-11 10:00:00 | 90,722,727원 |
 | [정비사업 공공기여ㆍ인허가 절차 합리화 방안 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863147&bidPbancOrd=000) | 한국부동산원 | 2026-12-11 11:00:00 | 63,636,364원 |
 | [가공산업의 인공지능 전환 전망 및 사업화 전략 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866170&bidPbancOrd=000) | 한국생산기술연구원 | 2026-12-11 12:00:00 | 17,272,727원 |
 | [고령 운전자 위험주행 패턴 검지 및 알림서비스 운영체계 마련 연구 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867218&bidPbancOrd=000) | 한국교통안전공단 | 2026-12-11 12:00:00 | 118,152,727원 |
 | [교통빅데이터 AI 분석 및 스마트 교통안전 예방 서비스 제공 연구 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867266&bidPbancOrd=000) | 한국교통안전공단 | 2026-12-11 12:00:00 | 262,958,395원 |
-| [현수교 주케이블 송기시스템 도입 타당성조사 및 기본설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862212&bidPbancOrd=000) | 국토교통부 익산지방국토관리청 | 2026-12-11 16:00:00 | 454,545,455원 |
 | [2027년 도시제조업 작업환경개선 지원사업 실태조사 및 사후관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864540&bidPbancOrd=000) | 서울특별시 | 2026-12-11 17:00:00 | 236,363,636원 |
 | [제3차 대구광역시 지역문화진흥 시행계획 수립 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864915&bidPbancOrd=000) | 재단법인대구문화예술진흥원 | 2026-12-11 17:00:00 | 72,727,273원 |
 | [TK 대학산단 연결 이공계 인재 MEGA 벨트 연합 공대 구축운영 기본계획 수립 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867357&bidPbancOrd=000) | 경상북도라이즈센터 | 2026-12-11 17:00:00 | 90,909,091원 |
@@ -153,10 +150,8 @@
 | [칠서면 기초생활거점조성사업(2단계) 기본계획 수립 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876441&bidPbancOrd=000) | 한국농어촌공사 경남지역본부 함안지사 | 2026-12-14 15:00:00 | 92,603,636원 |
 | [순창 발효테마파크 전시 콘텐츠 리뉴얼 종합계획 수립 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874648&bidPbancOrd=000) | 재단법인 순창발효관광재단 | 2026-12-14 16:00:00 | 45,454,545원 |
 | [순창 발효테마파크 전시 콘텐츠 리뉴얼 종합계획 수립 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874648&bidPbancOrd=001) | 재단법인 순창발효관광재단 | 2026-12-14 16:00:00 | 45,454,545원 |
-| [(2026/27 KSP-EBRD 공동컨설팅) 이집트 수에즈운하 경제구역(SCZone) 발전을 위한 디지털화 및 제도 개혁](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860734&bidPbancOrd=000) | 한국수출입은행 | 2026-12-14 17:00:00 | 360,301,551원 |
-| [(긴급)전남광주통합특별시 동부청사 별관 건립 타당성 조사 및 기본계획 수립 용역 (협상) 수정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869229&bidPbancOrd=000) | 전남광주통합특별시 광주청사 | 2026-12-14 17:00:00 | 100,000,000원 |
 | [휠체어 교통약자 자가운전 차량 튜닝 안전성 평가 및 제도개선 기획 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875729&bidPbancOrd=000) | 경상북도 | 2026-12-14 17:00:00 | 45,454,550원 |
-| [2027~28년도 경찰관 전직지원 컨설팅 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859528&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-15 10:00:00 | 2,001,818,182원 |
+| [(긴급)전남광주통합특별시 동부청사 별관 건립 타당성 조사 및 기본계획 수립 용역 (협상) 수정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869229&bidPbancOrd=000) | 전남광주통합특별시 광주청사 | 2026-12-14 17:00:00 | 100,000,000원 |
 | [(연구용역) 국내 고위험 과실파리류 예찰트랩용 살충제 및 유인제 개선 연구 (식물검역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864243&bidPbancOrd=000) | 조달청 대구지방조달청 | 2026-12-15 10:00:00 | 127,272,727원 |
 | [(연구용역) 한국형 동물 항생제 적정사용 관리 프로그램(ASP) 모델 개발 (R&D)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864368&bidPbancOrd=000) | 조달청 대구지방조달청 | 2026-12-15 10:00:00 | 180,154,545원 |
 | [화합물 원료 및 완제의약품 non-GMP CMC 연구 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871426&bidPbancOrd=000) | 충남대학교 산학협력단 | 2026-12-15 10:00:00 | 30,000,000원 |
@@ -166,24 +161,30 @@
 | [(연구용역) 항만지역 외래개미 2종 독먹이제 현장 적용기술 실증 및 운영기준 마련 (식물검역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875476&bidPbancOrd=000) | 조달청 대구지방조달청 | 2026-12-15 10:00:00 | 127,272,727원 |
 | [부산광역시 사회연대경제 실태조사 및 정책기반 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879291&bidPbancOrd=000) | 부산광역시 | 2026-12-15 10:00:00 | 90,909,091원 |
 | [휴머노이드 실증 데이터 검증 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879612&bidPbancOrd=000) | 한국로봇산업진흥원 | 2026-12-15 10:00:00 | 45,230,646원 |
-| [(가칭)의료바이오센터 기본구상 및 타당성 조사 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862151&bidPbancOrd=000) | 제주국제자유도시개발센터 | 2026-12-15 17:00:00 | 96,049,091원 |
+| [우크라이나 키이우 57.6 MWe 가스엔진 열병합발전(CHP) 사업 본 타당성조사](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879739&bidPbancOrd=000) | 한국해외인프라도시개발지원공사 | 2026-12-15 10:00:00 | 818,181,818원 |
+| [울산과학기술원 수강신청 시스템 장애분석  및 개선 컨설팅 용역(중기업확대)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880191&bidPbancOrd=000) | 울산과학기술원 | 2026-12-15 10:00:00 | 30,000,000원 |
+| [(긴급)대구 K-관광개발 기본구상 수립 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880669&bidPbancOrd=000) | 대구광역시 | 2026-12-15 10:00:00 | 90,890,909원 |
+| [[AI앵커] AI+X 융합전공 고도화 연구 용역(재공고)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880972&bidPbancOrd=000) | 영남대학교 | 2026-12-15 14:00:00 | 89,090,909원 |
 | [경상국립대학교 지역거점 산학 클러스터 고등교육혁신 모델 개발 및 실행계획 수립 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879144&bidPbancOrd=000) | 경상국립대학교 | 2026-12-15 17:00:00 | 200,000,000원 |
 | [2027년도 여권 품질검사 및 품질개선 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877691&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-16 10:00:00 | 118,181,818원 |
 | [(2026/27 KSP-ADB 공동컨설팅) 방글라데시 농식품 중소기업의 기후 회복력 있는 고부가가치 작물 개발 및 수출 촉진 강화](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862727&bidPbancOrd=000) | 한국수출입은행 | 2026-12-16 17:00:00 | 286,744,976원 |
 | [2026년 농업·농촌 RE100 실증지원사업 사전컨설팅 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857617&bidPbancOrd=001) | 한국농어촌공사 | 2026-12-17 10:00:00 | 95,494,545원 |
 | [탄력주차 사업화 컨설팅 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873643&bidPbancOrd=000) | (주)네오티시스 | 2026-12-17 10:00:00 | 80,500,000원 |
 | [여순사건 유해발굴 대상지 실태조사(2차) 용역 재공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879546&bidPbancOrd=000) | 여수.순천10.19사건진상규명및희생자명예회복위원회 | 2026-12-17 10:00:00 | 81,818,182원 |
+| [한국여성정책연구원 구내식당 위탁운영(2027년)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853403&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-17 10:00:00 | 172,727,273원 |
 | [낙동강 유역 안전한 먹는 물 공급체계 구축사업(하류)  타당성조사 및 기본계획 수립(보완)(I) ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879545&bidPbancOrd=000) | 기후에너지환경부 | 2026-12-17 12:00:00 | 1,827,272,727원 |
 | [낙동강 유역 안전한 먹는 물 공급체계 구축사업(하류)  타당성조사 및 기본계획 수립(보완)(I) ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879545&bidPbancOrd=001) | 기후에너지환경부 | 2026-12-17 12:00:00 | 1,827,272,727원 |
 | [2027년 과기정통부 데이터 품질관리 및 이용활성화 컨설팅 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860814&bidPbancOrd=001) | 조달청 대전지방조달청 | 2026-12-18 10:00:00 | 122,727,273원 |
+| [건국대학교 데이터, 개인정보 규제와 AI기업의 데이터 경쟁력 격차 실태조사](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880349&bidPbancOrd=000) | 건국대학교 | 2026-12-18 14:00:00 | 21,818,182원 |
 | [2026년 농업 농촌 RE100 실증지원사업 사전컨설팅 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864503&bidPbancOrd=000) | 한국농어촌공사 | 2026-12-21 10:00:00 | 95,494,545원 |
 | [2027년 과기정통부 데이터 품질관리 및 이용활성화 컨설팅 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864486&bidPbancOrd=000) | 조달청 대전지방조달청 | 2026-12-22 10:00:00 | 122,727,273원 |
 | [(26F224-A)군 급식류 구매요구서(품질개선) 연구용역2](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865859&bidPbancOrd=000) | 국방부 국군재정관리단 | 2026-12-22 11:00:00 | 27,272,727원 |
 | [전남광주 사회연대경제정책수립 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871351&bidPbancOrd=000) | 전남광주통합특별시 무안청사 | 2026-12-22 18:00:00 | 181,818,182원 |
+| [전남광주 사회연대경제정책수립 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871351&bidPbancOrd=001) | 전남광주통합특별시 무안청사 | 2026-12-22 18:00:00 | 181,818,182원 |
 | [2026년 사법부 정보시스템 보안컨설팅 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829838&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-24 10:00:00 | 501,818,182원 |
+| [전남광주 사회연대경제정책수립 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881488&bidPbancOrd=000) | 전남광주통합특별시 무안청사 | 2026-12-28 18:00:00 | 181,818,182원 |
 | [「필리핀 Pasay 360 스마트시티 지능형 물순환 인프라 구축 사업」타당성조사(F/S) 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856322&bidPbancOrd=000) | 한국수출입은행 | 2027-01-12 16:00:00 | 1,090,909,091원 |
 | [첨단재생의료기술 전주기 도약 지원사업 기획 연구용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867741&bidPbancOrd=000) | (재)범부처재생의료기술개발사업단 | 2027-01-12 16:00:00 | 136,363,636원 |
-| [안동시 먹거리통합지원센터 및 로컬푸드 직매장 설치 타당성조사 용역(협상)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862822&bidPbancOrd=000) | 경상북도 안동시 | - | 90,909,091원 |
 | [제4차 충청남도 지식재산 진흥계획 수립 연구용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868690&bidPbancOrd=000) | 충청남도 | - | 45,454,545원 |
 | [글로벌혁신 규제자유특구 기술안보 및 기술보호 법률 컨설팅 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869079&bidPbancOrd=000) | 한국산업기술진흥원 | - | 45,454,545원 |
 | [정보보호 관리 체계(ISMS) 인증 심사(사후) 컨설팅 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870473&bidPbancOrd=000) | 대구대학교 | - | 51,818,182원 |
@@ -202,51 +203,36 @@
 | [2026년 4차 타당성조사 외부연구진 참여 재공고(경기 양주 종합사회복지센터 건립사업 타당성 재조사 기술적 검토 및 비용 추정)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875992&bidPbancOrd=000) | 한국지방행정연구원 | - | 22,727,273원 |
 | [2026년 4차 타당성조사 외부연구진 참여 재공고[충남 천안시 수도권전철 부성역(가칭) 신설사업 타당성 재조사 기술적 검토 및 비용 추정]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876032&bidPbancOrd=000) | 한국지방행정연구원 | - | 22,727,273원 |
 | [2026년 4차 타당성조사 외부연구진 참여 재공고[경남 고성역세권 개발사업 타당성조사 수요 및 편익 추정(체육 및 지원시설)]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876050&bidPbancOrd=000) | 한국지방행정연구원 | - | 22,727,273원 |
+| [(긴급) 국립순천대학교병원 설립 사전타당성 조사 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877632&bidPbancOrd=000) | 국립순천대학교 | - | 181,818,182원 |
+| [원전 기자재 수출 관련 글로벌 표준화 동향 및 대응 방안 연구 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877791&bidPbancOrd=000) | 사단법인 한국원전수출산업협회 | - | 136,363,636원 |
 | [송도국제에코센터 조성사업 타당성 조사](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851381&bidPbancOrd=001) | 인천광역시 경제자유구역청 | - | 361,818,200원 |
 | [김해시 정원조성 기본계획 수립 용역(협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873346&bidPbancOrd=000) | 경상남도 김해시 | - | 272,727,273원 |
 | [송도국제에코센터 조성사업 타당성 조사](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868360&bidPbancOrd=000) | 인천광역시 경제자유구역청 | - | 361,818,200원 |
-| [(긴급) 국립순천대학교병원 설립 사전타당성 조사 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877632&bidPbancOrd=000) | 국립순천대학교 | - | 181,818,182원 |
-| [원전 기자재 수출 관련 글로벌 표준화 동향 및 대응 방안 연구 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877791&bidPbancOrd=000) | 사단법인 한국원전수출산업협회 | - | 136,363,636원 |
+| [강릉영동대 재학생-성인학습자 학습성과관리 및 강원특화 평생교육 체계 구축 연구 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881059&bidPbancOrd=000) | 강릉영동대학 산학협력단 | - | 118,181,818원 |
 | [서울시 주택공급 확대를 위한 공공정비사업 컨설팅 신청안내](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=644871) | 한국토지주택공사 | - | - |
 | [개찰일정 변경 알림(신체활동 증진을 위한 건강도시 조성 모델수립 연구용역)](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=645171) | 한국토지주택공사 | - | - |
 | [개찰일정 변경 알림(도시활력 증진과 매력적인 도시공간 조성을 위한 공공택지 상업공간 디자인 및 공급방식 개선 연구용역)](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=645172) | 한국토지주택공사 | - | - |
 
-## IT·소프트웨어 (397건)
+## IT·소프트웨어 (399건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
 | [[취소공고]정보시스템 보안수준 진단을 위한 취약점 점검 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01769983&bidPbancOrd=001) | 한전KDN(주) | 2026-11-25 11:00:00 | 283,287,000원 |
-| [380톤급 복합소재 사출성형기(A2026100069)데이터 취득용 장비 소프트웨어 업그레이드](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861698&bidPbancOrd=000) | 한국생산기술연구원 | 2026-11-30 10:00:00 | 17,960,000원 |
-| [AI완전자율운항선박 기술개발사업 통합사업단 홈페이지 구축](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861912&bidPbancOrd=000) | 한국해양과학기술원 부설 선박해양플랜트연구소 | 2026-11-30 11:00:00 | 38,363,636원 |
-| [(긴급) 교육·연구용 GPU 클라우드 서비스 도입 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859611&bidPbancOrd=000) | 충북대학교 | 2026-11-30 12:00:00 | 354,545,455원 |
 | [상용SW 제3자단가(유지관리)(실시간 소하천 자동계측 프로그램 v1.0.0_솔마)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857917&bidPbancOrd=000) | 조달청 | 2026-11-30 12:00:00 | 572,727,273원 |
 | [자연어 이해 기반 음성주문 AI Agent SW 개발 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865532&bidPbancOrd=000) | 한국공학대학교 산학협력단 | 2026-11-30 17:00:00 | 18,000,000원 |
 | [2027년 경상남도교육청 기록원 서고관리시스템 소프트웨어 유지관리 용역 사업 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856902&bidPbancOrd=001) | 경상남도교육청 경상남도교육청기록원 | 2026-12-01 11:00:00 | 41,580,000원 |
-| [2027년도 SAP 클라우드 서비스 구매(카탈로그)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862519&bidPbancOrd=000) | 한국마사회 | 2026-12-02 10:00:00 | 1,030,000,000원 |
 | [2027년 비상대비정보시스템 운영지원 및 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01816394&bidPbancOrd=001) | 조달청 서울지방조달청 | 2026-12-02 10:00:00 | 479,355,455원 |
 | [KEMS 인프라 클라우드 전환 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866049&bidPbancOrd=000) | 한국지역난방기술주식회사 | 2026-12-02 11:00:00 | 39,650,000원 |
 | [가격입찰공고-인천광역시 스마트 하수도 시스템  구축 감리 용역[사업수행능력평가(PQ) 결과 반영]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849914&bidPbancOrd=001) | 인천광역시 환경국 하수과 | 2026-12-02 12:00:00 | 987,272,727원 |
 | [2027년도 통합정보시스템 운영 및 유지관리 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869696&bidPbancOrd=000) | 조달청 대전지방조달청 | 2026-12-02 14:00:00 | 111,818,182원 |
 | [함안군 파크골프 스마트 운영 시스템 구축 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872063&bidPbancOrd=000) | 경상남도 함안군 | 2026-12-02 15:00:00 | 50,000,000원 |
-| [2027년 시험검사정보시스템 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861937&bidPbancOrd=000) | 경기도 경기도보건환경연구원 | 2026-12-03 10:00:00 | 22,620,000원 |
-| [2027년 진주시 지능형교통정보시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863094&bidPbancOrd=000) | 경상남도 진주시 | 2026-12-03 10:00:00 | 335,438,182원 |
-| [2027년 도시관제센터 전산장비 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863161&bidPbancOrd=000) | 경상남도 진주시 | 2026-12-03 10:00:00 | 225,072,727원 |
-| [2027년 도시관제센터 전산장비 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863161&bidPbancOrd=001) | 경상남도 진주시 | 2026-12-03 10:00:00 | 225,072,727원 |
-| [2027년 공간정보시스템(단위시스템 8종) AP(GTMAP) 상용소프트웨어 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863235&bidPbancOrd=000) | 전남광주통합특별시 광양시 | 2026-12-03 10:00:00 | 47,781,818원 |
 | [부산디자인진흥원 통합정보시스템 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863470&bidPbancOrd=000) | (재)부산디자인진흥원 | 2026-12-03 10:00:00 | 47,909,091원 |
 | [서초중 정보화센터 내진보강 구조설계 제3자검토용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871882&bidPbancOrd=000) | 서울특별시교육청 서울특별시강남서초교육지원청 | 2026-12-03 10:30:00 | 3,292,728원 |
 | [태평양 도서국 모바일 기반 스마트 모빌리티 운영관리 시스템 구축 및 운영 지원 용역(2차년도)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869773&bidPbancOrd=000) | 한국건설기술연구원 | 2026-12-03 11:00:00 | 661,000,000원 |
 | [27년 AI기반 학력진단시스템·국가기초학력지원포털  클라우드 서비스 임차 및 운영(KT 클라우드)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874594&bidPbancOrd=000) | 한국교육과정평가원 | 2026-12-03 11:00:00 | 2,972,085,806원 |
 | [27년 AI기반 학력진단시스템·국가기초학력지원포털  클라우드 서비스 임차 및 운영(NHN 클라우드)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874644&bidPbancOrd=000) | 한국교육과정평가원 | 2026-12-03 11:00:00 | 1,095,800,000원 |
-| [상용SW 제3자단가(유지관리)(UBI SAFER-PSM MASTER V3.0_주식회사 이지서티)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860248&bidPbancOrd=000) | 조달청 | 2026-12-03 12:00:00 | 237,272,727원 |
-| [상용SW 제3자단가(유지관리)(UBI SAFER-PSM MANAGER V3.0_주식회사 이지서티)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860282&bidPbancOrd=000) | 조달청 | 2026-12-03 12:00:00 | 344,045,455원 |
-| [상용SW 제3자단가(유지관리)(UBI SAFER-PSM AGENT V3.0_주식회사 이지서티)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860302&bidPbancOrd=000) | 조달청 | 2026-12-03 12:00:00 | 106,727,273원 |
-| [상용SW 제3자단가(유지관리)(U-PRIVACY SAFER V4.0_주식회사 이지서티)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860308&bidPbancOrd=000) | 조달청 | 2026-12-03 12:00:00 | 263,636,364원 |
-| [상용SW 제3자단가(유지관리)(IDENTITY SHIELD V3.0_주식회사 이지서티)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860316&bidPbancOrd=000) | 조달청 | 2026-12-03 12:00:00 | 175,409,091원 |
-| [상용SW 제3자단가(유지관리)(UBI SAFER-IMS V3.0_주식회사 이지서티)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860326&bidPbancOrd=000) | 조달청 | 2026-12-03 12:00:00 | 1,120,454,545원 |
 | [경북대학교 학생상담센터 홈페이지 구축 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01844135&bidPbancOrd=001) | 경북대학교 | 2026-12-03 12:00:00 | 45,454,545원 |
 | [[수의시담]도청탐지시스템 SW 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873251&bidPbancOrd=000) | 한전KDN(주) | 2026-12-03 12:00:00 | 44,742,110원 |
-| [2027년도 서구 도서관 정보시스템 통합 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862834&bidPbancOrd=000) | 전남광주통합특별시 서구 | 2026-12-03 12:00:00 | 86,685,455원 |
 | [[수의시담] 2026년도 한국서부발전 주요정보시스템 모의해킹(취약점진단)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875634&bidPbancOrd=000) | 한전KDN(주) | 2026-12-03 14:00:00 | 18,000,000원 |
 | [[수의시담]개인정보접속기록 SW 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873203&bidPbancOrd=000) | 한전KDN(주) | 2026-12-03 15:00:00 | 22,935,929원 |
 | [[수의시담]랜섬웨어 차단 솔루션 SW 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873163&bidPbancOrd=000) | 한전KDN(주) | 2026-12-03 15:00:00 | 22,107,838원 |
@@ -275,7 +261,6 @@
 | [[수의시담]2027년 웹서비스 SW(NetFUNNEL) 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878574&bidPbancOrd=000) | 한전KDN(주) | 2026-12-04 15:00:00 | 27,171,569원 |
 | [2027년 정보시스템 통합 유지보수 용역[긴급]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849394&bidPbancOrd=001) | 인천광역시 남동구 | 2026-12-04 17:00:00 | 306,963,636원 |
 | [[수의시담] 2027년 SW보안 취약점관리(BigLook) 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878364&bidPbancOrd=000) | 한전KDN(주) | 2026-12-04 17:00:00 | 38,511,847원 |
-| [2027년 도시관제센터 전산장비 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863179&bidPbancOrd=000) | 경상남도 진주시 | 2026-12-07 10:00:00 | 225,072,727원 |
 | [2027년 연수행정용 전산 사무기기 관리위탁용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859124&bidPbancOrd=000) | 강원특별자치도교육청 강원특별자치도교육청교육과학정보원 | 2026-12-07 10:00:00 | 26,000,000원 |
 | [2027년도 아산시립도서관 서버 및 전산장비 유지관리 용역 소액수의 견적제출 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866343&bidPbancOrd=000) | 충청남도 아산시 평생학습문화센터 | 2026-12-07 10:00:00 | 44,209,091원 |
 | [2027년 완주군 대표홈페이지 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868417&bidPbancOrd=000) | 전북특별자치도 완주군 | 2026-12-07 10:00:00 | 36,654,545원 |
@@ -291,12 +276,10 @@
 | [2027년도 통합스토리지 등 정보시스템 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869605&bidPbancOrd=000) | 경상남도 창녕군 | 2026-12-07 12:00:00 | 69,480,000원 |
 | [가격입찰 재공고-인천광역시 스마트 하수도 시스템  구축 감리 용역[사업수행능력평가(PQ)결과 반영]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866551&bidPbancOrd=000) | 인천광역시 환경국 하수과 | 2026-12-07 12:00:00 | 987,272,727원 |
 | [2027년도 행정전산장비 유지관리 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867893&bidPbancOrd=000) | 전남광주통합특별시 동구 | 2026-12-07 14:00:00 | 51,039,091원 |
-| [2027년 연명의료 정보시스템 기능개선 및 통합유지관리 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862006&bidPbancOrd=000) | (재)국가생명윤리정책원 | 2026-12-08 10:00:00 | 700,000,000원 |
-| [2027년 행정정보시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861761&bidPbancOrd=000) | 조달청 | 2026-12-08 10:00:00 | 490,909,091원 |
-| [2027년 표준지방인사정보시스템 등 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862225&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-08 10:00:00 | 9,453,460,909원 |
-| [청정수소 시험평가센터 통합정보시스템 구축 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860343&bidPbancOrd=000) | (주)한국가스기술공사 | 2026-12-08 10:00:00 | 347,948,000원 |
-| [[긴급] 2027-2028년 경기도안산교육지원청 정보시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861595&bidPbancOrd=000) | 경기도교육청 경기도안산교육지원청 | 2026-12-08 10:00:00 | 128,714,545원 |
-| [2027년 한식진흥 정보시스템 통합 운영·유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862468&bidPbancOrd=000) | 한식진흥원 | 2026-12-08 10:00:00 | 681,818,182원 |
+| [파라과이 감염병 대응을 위한 국립중앙보건연구소 실험실 정보 시스템(LIS) 구축 PC 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877031&bidPbancOrd=000) | 한국국제협력단 | 2026-12-07 15:00:00 | 1,927,507,805원 |
+| [[수의시담] 27년 파워플래너 보안인증SW 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879965&bidPbancOrd=000) | 한전KDN(주) | 2026-12-07 17:00:00 | 21,271,211원 |
+| [[수의시담] 27년 파워플래너 보안인증SW 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879965&bidPbancOrd=001) | 한전KDN(주) | 2026-12-07 17:00:00 | 21,271,211원 |
+| [[수의시담] 27년 MDMS Hadoop SW 플랫폼 외 3종 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880367&bidPbancOrd=000) | 한전KDN(주) | 2026-12-07 17:00:00 | 618,798,673원 |
 | [2027년 공간정보시스템 통합유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866448&bidPbancOrd=000) | 강원특별자치도 동해시 | 2026-12-08 10:00:00 | 109,454,546원 |
 | [2027년 공간정보시스템 및 생활지리정보시스템 클라우드 서비스 이용](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867080&bidPbancOrd=000) | 전남광주통합특별시 광양시 | 2026-12-08 10:00:00 | 38,291,818원 |
 | [2027년 행정업무용 전산장비 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867341&bidPbancOrd=000) | 전남광주통합특별시 광양시 | 2026-12-08 10:00:00 | 113,685,455원 |
@@ -321,27 +304,13 @@
 | [2027년 흥덕구 대민 전산장비 통합유지보수용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872918&bidPbancOrd=000) | 충청북도 청주시 흥덕구 | 2026-12-08 12:00:00 | 93,170,000원 |
 | [2027년 전주시 공간정보시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873492&bidPbancOrd=000) | 전북특별자치도 전주시 | 2026-12-08 12:00:00 | 40,090,909원 |
 | [2027년 상하수도 요금고지서 전산출력 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874652&bidPbancOrd=000) | 충청북도 청주시 | 2026-12-08 12:00:00 | 46,800,000원 |
-| [2027년충주시홈페이지통합유지보수용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874712&bidPbancOrd=000) | 충청북도 충주시 | 2026-12-08 12:00:00 | 62,200,000원 |
 | [차세대 통합경영정보시스템 고도화](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878097&bidPbancOrd=000) | 조달청 부산지방조달청 | 2026-12-08 12:00:00 | 569,090,909원 |
+| [2027년충주시홈페이지통합유지보수용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874712&bidPbancOrd=000) | 충청북도 충주시 | 2026-12-08 12:00:00 | 62,200,000원 |
 | [2027년 사천해양경찰서 전산장비 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864478&bidPbancOrd=000) | 해양경찰청 남해지방해양경찰청 사천해양경찰서 | 2026-12-08 14:00:00 | 24,302,313원 |
 | [2027년 사천해양경찰서 전산장비 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864478&bidPbancOrd=001) | 해양경찰청 남해지방해양경찰청 사천해양경찰서 | 2026-12-08 14:00:00 | 24,302,313원 |
 | [대전산업단지 스마트주차장(대화동 63-49) 조성사업 추가 지정폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871835&bidPbancOrd=000) | 대전광역시 | 2026-12-08 14:00:00 | 205,897,273원 |
-| [2027년~2028년 도로정보시스템 통합유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861681&bidPbancOrd=000) | 서울특별시 | 2026-12-08 15:30:00 | 1,570,846,364원 |
-| [2027년 서울시립과학관 홈페이지 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853629&bidPbancOrd=001) | 서울특별시 서울시립과학관 | 2026-12-08 16:00:00 | 76,181,818원 |
-| [2027년 인천광역시의회 의정정보화시스템 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859609&bidPbancOrd=000) | 인천광역시 의회사무처 | 2026-12-08 16:00:00 | 154,297,273원 |
-| [2027년 서울시립과학관 홈페이지 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861934&bidPbancOrd=000) | 서울특별시 서울시립과학관 | 2026-12-08 16:00:00 | 75,818,182원 |
-| [2027년 서울시립과학관 홈페이지 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861934&bidPbancOrd=001) | 서울특별시 서울시립과학관 | 2026-12-08 16:00:00 | 75,818,182원 |
-| [2027년 서울도서관 정보시스템 통합 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862990&bidPbancOrd=000) | 서울특별시 | 2026-12-08 16:00:00 | 469,985,455원 |
-| [2027~2028년 정보시스템 통합 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863201&bidPbancOrd=000) | 서울특별시 관악구 | 2026-12-08 16:00:00 | 693,470,909원 |
 | [2027년 중부지방해양경찰청 전산장비 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873093&bidPbancOrd=000) | 해양경찰청 중부지방해양경찰청 | 2026-12-08 16:00:00 | 38,361,818원 |
-| [2027년 역사 운영 통합정보시스템 유지관리 용역(협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861297&bidPbancOrd=000) | 남양주도시공사 | 2026-12-08 17:00:00 | 61,290,910원 |
-| [2027~2028년 동작구 전산장비 및 정보시스템 통합유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861096&bidPbancOrd=000) | 서울특별시 동작구 | 2026-12-08 17:00:00 | 534,220,909원 |
-| [부산장신대학교 학사정보시스템 비교과 모듈 시스템 구축사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862608&bidPbancOrd=000) | 부산장신대학교 | 2026-12-08 17:00:00 | 63,636,364원 |
-| [2027~2028년 정보시스템 통합유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863152&bidPbancOrd=000) | 경기도 | 2026-12-08 17:00:00 | 10,117,123,636원 |
-| [2027년 구미전자정보기술원 통합정보시스템 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860170&bidPbancOrd=000) | (재)구미전자정보기술원 | 2026-12-09 10:00:00 | 51,818,182원 |
-| [2027년도 울산항 감시종합정보시스템 유지보수용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862207&bidPbancOrd=000) | 조달청 부산지방조달청 | 2026-12-09 10:00:00 | 268,181,818원 |
-| [2027년 홍수위험지도 정보시스템 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861994&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-09 10:00:00 | 296,363,636원 |
-| [2027년 교육용 클라우드 지원시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857785&bidPbancOrd=000) | 조달청 인천지방조달청 | 2026-12-09 10:00:00 | 140,500,000원 |
+| [2027년 의료영상정보시스템(PACS) 유지보수 용역 수의시담](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863597&bidPbancOrd=000) | 창원경상국립대학교병원 | 2026-12-08 16:00:00 | 1원 |
 | [2027년 진주시 버스정보시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869544&bidPbancOrd=000) | 경상남도 진주시 | 2026-12-09 10:00:00 | 272,681,818원 |
 | [2027년도 더-바른(감사정보시스템) 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872232&bidPbancOrd=000) | 대구광역시교육청 | 2026-12-09 10:00:00 | 53,839,091원 |
 | [2027년 대기환경측정망 전산시스템 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863921&bidPbancOrd=000) | 울산광역시 | 2026-12-09 10:00:00 | 38,027,273원 |
@@ -366,26 +335,35 @@
 | [2027년 지방세 고지서 등 전산 출력 및 봉함 용역(연간단가)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877161&bidPbancOrd=000) | 대구광역시 서구 | 2026-12-09 12:00:00 | 26,079,545원 |
 | [2027년 군산시 버스정보시스템(BIS) 현장시설물 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878561&bidPbancOrd=000) | 전북특별자치도 군산시 | 2026-12-09 12:00:00 | 165,590,000원 |
 | [2027년 사천해양경찰서 전산장비 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873170&bidPbancOrd=000) | 해양경찰청 남해지방해양경찰청 사천해양경찰서 | 2026-12-09 16:00:00 | 24,547,791원 |
-| [2027년 경기도 물정보시스템 운영 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862348&bidPbancOrd=000) | 경기도 | 2026-12-09 17:00:00 | 66,181,818원 |
-| [2027년 기상융합정보시스템 운영 및 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862437&bidPbancOrd=000) | 조달청 | 2026-12-10 10:00:00 | 344,545,455원 |
 | [2027년 지능형교통체계(ITS) 전산시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872586&bidPbancOrd=000) | 전북특별자치도 전주시 | 2026-12-10 10:00:00 | 140,472,727원 |
 | [2027년 스마트경로당 시스템 유지보수 및 서버운영·전산개발 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868977&bidPbancOrd=000) | 대전광역시 유성구 | 2026-12-10 10:00:00 | 178,747,273원 |
 | [2027년 하남시 홈페이지 시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878054&bidPbancOrd=000) | 경기도 하남시 | 2026-12-10 10:00:00 | 61,502,727원 |
 | [2027년 소방 통합 홈페이지 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877557&bidPbancOrd=000) | 강원특별자치도 | 2026-12-10 10:00:00 | 31,818,182원 |
 | [2027년 단원구 전산장비(PC) 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873361&bidPbancOrd=000) | 경기도 안산시 단원구 | 2026-12-10 10:00:00 | 44,825,455원 |
 | [2027년도 유성구 평생교육원 전산장비 통합유지보수 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879305&bidPbancOrd=000) | 대전광역시 유성구 평생교육원 | 2026-12-10 10:00:00 | 36,360,909원 |
+| [2027년 지적관련 정보시스템 통합 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880100&bidPbancOrd=000) | 충청남도 보령시 | 2026-12-10 10:00:00 | 58,417,272원 |
+| [인천해양경찰서 2027년도 전산장비 유지보수(상주근무) 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880301&bidPbancOrd=000) | 해양경찰청 중부지방해양경찰청 인천해양경찰서 | 2026-12-10 10:00:00 | 31,537,273원 |
+| [2027년 정보시스템 통합 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880459&bidPbancOrd=000) | 부산광역시 남구 | 2026-12-10 10:00:00 | 58,866,436원 |
+| [2027년 홈페이지 운영 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881131&bidPbancOrd=000) | 대전광역시 중구 | 2026-12-10 10:00:00 | 32,909,091원 |
+| [2027년 정보시스템 통합 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880459&bidPbancOrd=001) | 부산광역시 남구 | 2026-12-10 10:00:00 | 58,866,436원 |
+| [진주하모니움 통합운영관리시스템 구축(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881529&bidPbancOrd=000) | 경상남도 진주시 | 2026-12-10 10:00:00 | 136,363,636원 |
+| [(긴급)2027년 교통정보시스템 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880097&bidPbancOrd=000) | 강원특별자치도 춘천시 | 2026-12-10 10:00:00 | 480,300,909원 |
+| [2027년 공간정보시스템(단위시스템 8종) AP(GTMAP) 상용소프트웨어 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881667&bidPbancOrd=000) | 전남광주통합특별시 광양시 | 2026-12-10 10:00:00 | 47,781,818원 |
+| [2027년 데이터베이스(DBMS) 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881702&bidPbancOrd=000) | 전남광주통합특별시 광양시 | 2026-12-10 10:00:00 | 27,397,727원 |
+| [2027년 울산광역시교육청 행정전산시스템  유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881593&bidPbancOrd=000) | 울산광역시교육청 | 2026-12-10 10:10:00 | 52,154,545원 |
 | [2027년 정보시스템 통합유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872408&bidPbancOrd=000) | 백신안전기술지원센터 | 2026-12-10 11:00:00 | 49,609,090원 |
 | [[경쟁입찰]영업정보시스템 검침, 수요 응용SW 유지운영 및 자료추출 인력지원](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874716&bidPbancOrd=000) | 한전KDN(주) | 2026-12-10 11:00:00 | 961,455,300원 |
 | [[경쟁입찰]영업정보시스템 계약, 고객센터, 한전ON 유지운영 인력지원](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874802&bidPbancOrd=000) | 한전KDN(주) | 2026-12-10 11:00:00 | 783,499,500원 |
 | [[경쟁입찰]영업정보시스템 요금, 청구, 수금 응용SW 유지운영 인력지원](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874925&bidPbancOrd=000) | 한전KDN(주) | 2026-12-10 11:00:00 | 913,110,600원 |
 | [2026학년도 겨울학기 몰입형 교육(클라우드 리터러시 등) 과정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878061&bidPbancOrd=000) | 국립순천대학교 산학협력단 | 2026-12-10 11:00:00 | 66,363,636원 |
-| [2027년 정보시스템 통합유지보수 위탁운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861880&bidPbancOrd=000) | 한국디자인진흥원 | 2026-12-10 14:00:00 | 439,745,455원 |
 | [2027년 논산시 도서관 정보시스템 유지보수 용역[입찰대행]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871692&bidPbancOrd=000) | 충청남도 논산시 | 2026-12-10 14:00:00 | 138,825,455원 |
 | [2027년 정보시스템 통합유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872408&bidPbancOrd=001) | 백신안전기술지원센터 | 2026-12-10 14:00:00 | 49,609,090원 |
 | [2027년 정보시스템 통합유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872408&bidPbancOrd=002) | 백신안전기술지원센터 | 2026-12-10 14:00:00 | 49,609,090원 |
 | [2027년 구 홈페이지 운영 및 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877072&bidPbancOrd=000) | 전남광주통합특별시 광산구 | 2026-12-10 14:00:00 | 39,935,455원 |
+| [2027년 정보화장비 유지보수 용역 계약 의뢰](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876479&bidPbancOrd=000) | 해양경찰청 동해지방해양경찰청 울진해양경찰서 | 2026-12-10 14:00:00 | 20,423,182원 |
+| [[정보,001] ’27년 정보통계데이터담당관 소관 전산장비 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880448&bidPbancOrd=000) | 조달청 | 2026-12-10 15:00:00 | 2,617,272,727원 |
 | [2027년 지적정보시스템 통합유지보수 용역 수의(2인 이상) 견적제출 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878361&bidPbancOrd=000) | 충청남도 예산군 | 2026-12-10 16:00:00 | 52,920,000원 |
-| [세종시 교통정보시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863205&bidPbancOrd=000) | 세종특별자치시 | 2026-12-10 17:00:00 | 1,916,098,291원 |
+| [변전소(해외) IT·통신·소프트웨어 ICT 인프라 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849073&bidPbancOrd=001) | (주)바이텍정보통신 | 2026-12-10 17:00:00 | 174,000,000원 |
 | [2026학년도 GNI공유대학 학사정보시스템 고도화 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862714&bidPbancOrd=000) | 경상국립대학교 | 2026-12-11 10:00:00 | 227,272,727원 |
 | [2027년 우주항공청 정보시스템 통합운영 및 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862873&bidPbancOrd=000) | 조달청 경남지방조달청 | 2026-12-11 10:00:00 | 1,044,545,455원 |
 | [수출성장패키지 운영관리 시스템 구축](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863762&bidPbancOrd=000) | 조달청 경남지방조달청 | 2026-12-11 10:00:00 | 469,418,182원 |
@@ -425,11 +403,13 @@
 | [2027년 서울특별시의회 의안비용추계정보시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866668&bidPbancOrd=000) | 서울특별시 의회사무처 | 2026-12-11 14:00:00 | 50,011,818원 |
 | [2026년 전통시장 스마트 전기화재 안전시스템 구축 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864449&bidPbancOrd=000) | 인천스마트시티 주식회사 | 2026-12-11 15:00:00 | 100,894,777원 |
 | [2027년도 HIS 및 소프트웨어 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865238&bidPbancOrd=000) | 국립소방병원 | 2026-12-11 15:00:00 | 2,389,090,909원 |
-| [2027~2028년 수용가정보시스템 및 사이버민원센터 유지관리 용역(긴급)(재공고)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862981&bidPbancOrd=000) | 인천광역시 상수도사업본부 | 2026-12-11 16:00:00 | 1,116,100,000원 |
+| [2027년 정보시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881343&bidPbancOrd=000) | 경상남도 의령군 | 2026-12-11 15:00:00 | 87,206,364원 |
 | [2027년 ~ 2028년 울산도서관 정보시스템 통합유지관리 용역(긴급, 장기계속, 협상에의한계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864032&bidPbancOrd=000) | 울산광역시 | 2026-12-11 16:00:00 | 755,536,364원 |
 | [[긴급]2026 실리콘밸리 SW글로벌 체험학습 및 리모트 인턴십 프로그램 운영 용역 2단계(규격,가격동시) 입찰 재공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865025&bidPbancOrd=000) | 경상북도교육청 경북소프트웨어마이스터고등학교 | 2026-12-11 16:00:00 | 179,484,455원 |
 | [2027년 서울 영테크 재무정보시스템 운영 및 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866947&bidPbancOrd=000) | 서울특별시 | 2026-12-11 16:00:00 | 193,855,455원 |
 | [2027년 강화군 통합정보시스템 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867533&bidPbancOrd=000) | 인천광역시 강화군 | 2026-12-11 16:00:00 | 146,691,818원 |
+| [2027년 예산군 행정업무용 전산장비 유지보수 용역 수의(2인 이상) 견적제출 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881914&bidPbancOrd=000) | 충청남도 예산군 | 2026-12-11 16:00:00 | 45,363,636원 |
+| [2027 예산군 정보시스템 통합 유지보수 용역 수의(2인 이상) 견적제출 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878381&bidPbancOrd=000) | 충청남도 예산군 | 2026-12-11 16:00:00 | 69,233,636원 |
 | [2027년 남양주도시공사 정보화시스템 통합유지관리 용역(협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865471&bidPbancOrd=000) | 남양주도시공사 | 2026-12-11 17:00:00 | 480,493,636원 |
 | [2027년 남동구 홈페이지 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865855&bidPbancOrd=000) | 인천광역시 남동구 | 2026-12-11 17:00:00 | 77,652,727원 |
 | [2027년 정보시스템 통합유지관리 용역(재공고)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867336&bidPbancOrd=000) | 경상북도 | 2026-12-11 17:00:00 | 1,273,718,182원 |
@@ -447,13 +427,16 @@
 | [ 27년 정보시스템 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874913&bidPbancOrd=000) | 한국특허정보원 | 2026-12-14 10:00:00 | 111,516,249원 |
 | [2027~2028년도 공간정보시스템 유지관리 용역(재공고, 장기계속, 협상에의한계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874960&bidPbancOrd=000) | 울산광역시 | 2026-12-14 10:00:00 | 330,737,182원 |
 | [(수소배관망) 수소배관 건전성 진단 및 통합모니터링 시스템 구축 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878226&bidPbancOrd=000) | (주)한국가스기술공사 | 2026-12-14 10:00:00 | 200,000,000원 |
+| [2027년 이천시 공영주차장 통합주차정보시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880471&bidPbancOrd=000) | 경기도 이천시 | 2026-12-14 10:00:00 | 201,000,000원 |
 | [2026년 노후 인프라 교체 및 정보시스템 고도화 사업 개인정보 영향평가](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870197&bidPbancOrd=000) | 국민건강보험공단 | 2026-12-14 11:00:00 | 36,363,636원 |
 | [27~29-M-천자봉모델 SW 유지보수 및 성능개선](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873123&bidPbancOrd=000) | 국방부 국군재정관리단 | 2026-12-14 11:00:00 | 1,657,742,727원 |
 | [(재공고) 2027년 한국물기술인증원 전산시스템 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875788&bidPbancOrd=000) | 한국물기술인증원 | 2026-12-14 11:00:00 | 89,909,091원 |
 | [2027년 국립교통재활병원 의료정보시스템 통합유지보수 용역(재공고) ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875948&bidPbancOrd=000) | 국립교통재활병원 | 2026-12-14 11:00:00 | 818,181,818원 |
 | [2027년도 대구교육정보서비스 북나비 응용SW 유지관리 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876119&bidPbancOrd=000) | 대구광역시교육청 대구미래교육연구원 | 2026-12-14 11:00:00 | 51,949,091원 |
 | [`27~`28년 군인공제회C&C 전산시스템 통합유지보수 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01795541&bidPbancOrd=001) | 군인공제회C_C | 2026-12-14 11:00:00 | 4,092,000,000원 |
+| [2027년도 대구교육정보서비스 북나비 응용SW 유지관리 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876119&bidPbancOrd=001) | 대구광역시교육청 대구미래교육연구원 | 2026-12-14 11:00:00 | 51,949,091원 |
 | [[긴급] 2027년 강동구립도서관 정보화 시스템 통합 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868249&bidPbancOrd=000) | 재단법인강동문화재단 | 2026-12-14 14:00:00 | 389,842,120원 |
+| [2027년도 식품안전정보원 정보시스템 통합 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881144&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-14 14:00:00 | 456,909,091원 |
 | [2027년 전산장비 통합유지보수 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871782&bidPbancOrd=000) | 한국노동연구원 | 2026-12-14 16:00:00 | 139,090,909원 |
 | [2027년 종로구 정보화교육 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874197&bidPbancOrd=000) | 서울특별시 종로구 | 2026-12-14 16:00:00 | 143,678,000원 |
 | [2027년 정보시스템 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874466&bidPbancOrd=000) | 경기주택도시공사 | 2026-12-14 16:00:00 | 1,097,380,000원 |
@@ -463,8 +446,6 @@
 | [[긴급] 2027~2028년 행정정보시스템 통합 유지관리 용역 (재공고)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873344&bidPbancOrd=000) | 서울특별시 서초구 | 2026-12-14 17:00:00 | 617,883,636원 |
 | [2027년 정보시스템 통합 유지보수 용역(협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874215&bidPbancOrd=000) | 인천광역시 옹진군 | 2026-12-14 17:00:00 | 252,116,364원 |
 | [2027년 정보시스템 통합 유지보수 용역(협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874215&bidPbancOrd=001) | 인천광역시 옹진군 | 2026-12-14 17:00:00 | 252,116,364원 |
-| [27년 정보화교육 위탁사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861717&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-15 10:00:00 | 181,818,182원 |
-| [2027년 범죄예방정보시스템 유지관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849605&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-15 10:00:00 | 1,765,454,545원 |
 | [2027년 정보화시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864076&bidPbancOrd=000) | 조달청 대구지방조달청 | 2026-12-15 10:00:00 | 251,818,182원 |
 | [2027년 순천시 누리집 및 정보시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857422&bidPbancOrd=000) | 조달청 광주지방조달청 | 2026-12-15 10:00:00 | 186,620,909원 |
 | [2027년 광주테크노파크 정보시스템 및 홈페이지 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850081&bidPbancOrd=001) | (재)광주테크노파크 | 2026-12-15 10:00:00 | 181,281,745원 |
@@ -508,6 +489,13 @@
 | [한림성심대학교 교육전산망 전용회선 공급 사업자 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879622&bidPbancOrd=000) | 한림성심대학교 | 2026-12-15 10:00:00 | 76,788,000원 |
 | [2027년 경영정보시스템 운용도급](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879732&bidPbancOrd=000) | (주)코스콤 | 2026-12-15 10:00:00 | 1,330,000,000원 |
 | [2027년 한국주택금융공사 정보화사업 원가계산 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879848&bidPbancOrd=000) | 한국주택금융공사 | 2026-12-15 10:00:00 | 38,133,636원 |
+| [2027~2028년 소방 교육훈련 관리시스템 SW유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880037&bidPbancOrd=000) | 조달청 인천지방조달청 | 2026-12-15 10:00:00 | 835,600,000원 |
+| [2027-28년 한국과학기술연구원 홈페이지 개편 및 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880339&bidPbancOrd=000) | 한국과학기술연구원 | 2026-12-15 10:00:00 | 190,095,455원 |
+| [2027년 도시교통정보시스템(UTIS) 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879504&bidPbancOrd=000) | 조달청 경남지방조달청 | 2026-12-15 10:00:00 | 159,030,909원 |
+| [2027년 지역클라우드센터 정보자원 통합 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880210&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-15 10:00:00 | 19,299,199,063원 |
+| [(BOG저감) 액화수소충전소 SCADA 시스템 연동 운전 상태 분석시스템 구축](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880073&bidPbancOrd=000) | (주)한국가스기술공사 | 2026-12-15 10:00:00 | 110,000,000원 |
+| [2027-2028년 전산시스템 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881332&bidPbancOrd=000) | 한국생산기술연구원 | 2026-12-15 10:00:00 | 1,184,433,611원 |
+| [국립경국대학교 사과 주요 병해충 조기경보시스템 구축 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880239&bidPbancOrd=000) | 국립경국대학교 | 2026-12-15 10:00:00 | 89,090,909원 |
 | [2027년도 SW부문 통합유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870890&bidPbancOrd=000) | 한국전기연구원 | 2026-12-15 11:00:00 | 624,363,636원 |
 | [27년 건설사업정보시스템 운영지원 및 기능개선](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868808&bidPbancOrd=000) | 한국건설기술연구원 | 2026-12-15 11:00:00 | 871,754,545원 |
 | [[재공고] 2027년 전산설비관리(Tivoli) 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874996&bidPbancOrd=000) | 한전KDN(주) | 2026-12-15 11:00:00 | 743,815,663원 |
@@ -522,10 +510,14 @@
 | [[재공고]클라우드 Nutanix SW 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878968&bidPbancOrd=000) | 한전KDN(주) | 2026-12-15 11:00:00 | 51,239,796원 |
 | [[재공고]업무용 PC클라우드 백업장치 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878974&bidPbancOrd=000) | 한전KDN(주) | 2026-12-15 11:00:00 | 14,198,645원 |
 | [[경쟁입찰] 2027년 맞춤형청구서 전산출력 및 설비운영 인력지원](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879346&bidPbancOrd=000) | 한전KDN(주) | 2026-12-15 11:00:00 | 561,751,200원 |
+| [2027년 정보시스템 HW부문 통합유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881621&bidPbancOrd=000) | 한국전기연구원 | 2026-12-15 11:00:00 | 672,417,064원 |
+| [TS 정보시스템 재해 복구 인프라 구축 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880254&bidPbancOrd=000) | 한국교통안전공단 | 2026-12-15 12:00:00 | 772,900,000원 |
 | [대표 홈페이지 유지보수 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869441&bidPbancOrd=000) | 국무조정실 | 2026-12-15 14:00:00 | 45,454,545원 |
 | [프라임칼리지 학사학위과정 제도개선에 따른  학사정보시스템 기능개선 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869658&bidPbancOrd=000) | 한국방송통신대학교 | 2026-12-15 14:00:00 | 90,000,000원 |
 | [2027년 경기도김포교육지원청 통합 홈페이지 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879070&bidPbancOrd=000) | 경기도교육청 경기도김포교육지원청 | 2026-12-15 14:00:00 | 42,000,909원 |
 | [2027년 당진시립도서관 서버(정보화시스템, 보안) 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879191&bidPbancOrd=000) | 충청남도 당진시 시립도서관 | 2026-12-15 14:00:00 | 30,940,336원 |
+| [이동형 병원 정보시스템 유지보수 용역(2년 장기계속)(재공고)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880694&bidPbancOrd=000) | 국립중앙의료원 | 2026-12-15 14:00:00 | 125,200,000원 |
+| [2027년 정보시스템 통합 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881044&bidPbancOrd=000) | 인천시 부평구 시설관리공단 | 2026-12-15 14:00:00 | 160,271,818원 |
 | [2027~2029년 정보시스템 통합 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859608&bidPbancOrd=000) | 한국석유공사 | 2026-12-15 15:00:00 | 2,929,255,317원 |
 | [(긴급)2027~28년 버스정보시스템 유지관리 용역(장기계속계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875762&bidPbancOrd=000) | 인천광역시 | 2026-12-15 15:00:00 | 2,174,000,000원 |
 | [2027년 부천시 탄소중립 대응 플랫폼 정보시스템 통합 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871633&bidPbancOrd=000) | 부천도시공사 | 2026-12-15 16:00:00 | 83,912,473원 |
@@ -534,6 +526,8 @@
 | [2027년 서울 교통정보시스템(TOPIS) 운영 및 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873854&bidPbancOrd=000) | 서울특별시 | 2026-12-15 16:00:00 | 1,680,016,364원 |
 | [도시과학빅데이터‧AI연구원 슈퍼컴퓨터 서버실 7차 클러스터 구축](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874131&bidPbancOrd=000) | 서울특별시 | 2026-12-15 16:00:00 | 120,000,000원 |
 | [2027년 서울특별시 어린이병원 의료정보시스템 운영 및 통합 유지관리 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877918&bidPbancOrd=000) | 서울특별시 | 2026-12-15 16:00:00 | 757,780,909원 |
+| [2027년 서울 건축주택 종합정보시스템 등 운영 및 공통인프라 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880712&bidPbancOrd=000) | 서울특별시 | 2026-12-15 16:00:00 | 432,220,909원 |
+| [김천 강소형 스마트도시 조성사업 정보시스템 감리 용역(협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881336&bidPbancOrd=000) | 경상북도 김천시 | 2026-12-15 16:00:00 | 181,300,000원 |
 | [2027년 고흥 스마트팜 혁신밸리 빅데이터센터 서버 및 네트워크 보안 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858430&bidPbancOrd=000) | 국립순천대학교 산학협력단 | 2026-12-15 16:30:00 | 98,400,000원 |
 | [2027년 남동구립도서관 정보화시스템 통합 유지보수 용역[긴급]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872475&bidPbancOrd=000) | 인천광역시 남동구 | 2026-12-15 17:00:00 | 184,892,909원 |
 | [2027년 투어전북 홈페이지 운영 및 기능보강 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870498&bidPbancOrd=000) | 전북특별자치도 | 2026-12-15 18:00:00 | 86,545,454원 |
@@ -544,39 +538,41 @@
 | [(1차년도) 정보시스템 및 사무용 전산장비 유지관리사업(2027~2028년) 계약 요청](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872478&bidPbancOrd=000) | 조달청 | 2026-12-16 10:00:00 | 1,059,090,909원 |
 | [2027년도 클라우드 서비스 임차 및 운영관리 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847141&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-16 10:00:00 | 289,327,273원 |
 | [2027년 가족정보시스템 운영 및 유지관리 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872568&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-16 10:00:00 | 8,371,818,182원 |
+| [2027년 e-푸른바다 및 홈페이지 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879690&bidPbancOrd=000) | 조달청 부산지방조달청 | 2026-12-16 10:00:00 | 698,181,818원 |
+| [2027년 화성시 공간정보시스템 통합 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880330&bidPbancOrd=000) | 조달청 인천지방조달청 | 2026-12-16 10:00:00 | 356,011,818원 |
+| [2027년 공간정보시스템 클라우드 인프라 구축 및 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879596&bidPbancOrd=000) | 조달청 경남지방조달청 | 2026-12-16 10:00:00 | 129,288,000원 |
+| [2027년 화학물질종합정보시스템 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879519&bidPbancOrd=000) | 조달청 충북지방조달청 | 2026-12-16 10:00:00 | 222,727,273원 |
+| [2027년 정보시스템 통합 운영 및 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879446&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-17 10:00:00 | 224,545,455원 |
 | [2026년  하반기 전산직 신입직원 위탁교육 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878482&bidPbancOrd=000) | 국민건강보험공단 | 2026-12-17 11:00:00 | 25,600,000원 |
 | [2027년 순천시립도서관 정보시스템 통합유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867699&bidPbancOrd=000) | 조달청 광주지방조달청 | 2026-12-18 10:00:00 | 197,609,091원 |
 | [자율형 인공지능 적합 데이터 파이프라인 및 데이터 품질 관리 시스템 구축사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864639&bidPbancOrd=000) | 조달청 | 2026-12-22 10:00:00 | 395,754,545원 |
 | [2027년 광주테크노파크 정보시스템 및 홈페이지 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866435&bidPbancOrd=000) | (재)광주테크노파크 | 2026-12-22 10:00:00 | 181,281,745원 |
+| [2027년 선진입 의료기술 통합관리 정보시스템 유지관리 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859508&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-22 10:00:00 | 236,363,636원 |
 | [논산시 도로대장 전산화 용역[장기계속](협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871104&bidPbancOrd=000) | 충청남도 논산시 | 2026-12-22 16:00:00 | 708,210,909원 |
 | [2027년 울산경제일자리진흥원 정보화시스템 통합유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872754&bidPbancOrd=000) | 재단법인 울산경제일자리진흥원 | 2026-12-23 10:00:00 | 107,441,818원 |
 | [2027년도 주전산기·네트워크장비 및 상용S/W유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874574&bidPbancOrd=000) | 부산환경공단 | 2026-12-23 10:00:00 | 136,440,000원 |
 | [2027년 군위군 정보시스템 통합 유지보수 용역사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875697&bidPbancOrd=000) | 조달청 대구지방조달청 | 2026-12-24 10:00:00 | 281,818,182원 |
 | [2027년 정보시스템 통합유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871973&bidPbancOrd=000) | 조달청 | 2026-12-24 10:00:00 | 282,968,418원 |
 | [2026년 사법부 정보시스템 보안컨설팅 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829838&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-24 10:00:00 | 501,818,182원 |
-| [2027년~2028년 기후에너지환경부 행정정보시스템 통합유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854087&bidPbancOrd=000) | 조달청 | 2026-12-29 10:00:00 | 3,214,545,455원 |
 | [2027년 경영정보시스템 유지관리 및 운영지원 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863600&bidPbancOrd=000) | 조달청 | 2026-12-29 10:00:00 | 312,454,545원 |
 | [2027년 농약안전정보시스템 유지관리 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864108&bidPbancOrd=000) | 조달청 | 2026-12-29 10:00:00 | 363,636,364원 |
 | [2027년 국가유산청 개방·활용 정보시스템 운영 위탁 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873678&bidPbancOrd=000) | 조달청 | 2026-12-29 10:00:00 | 342,727,273원 |
 | [2027년도 한국전통문화대학교 정보시스템 통합유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867513&bidPbancOrd=000) | 조달청 | 2026-12-29 10:00:00 | 399,090,909원 |
 | [2026년도 보육통합정보시스템 기능개선 감리용역 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877900&bidPbancOrd=000) | 조달청 대전지방조달청 | 2026-12-29 10:00:00 | 126,363,636원 |
-| [2027년 산림정보화지원센터 운영 및 유지관리 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854064&bidPbancOrd=000) | 조달청 | 2026-12-30 10:00:00 | 1,402,272,727원 |
-| [2027-2028년 정보시스템 보안·안정성 강화 및 통합유지운영 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860327&bidPbancOrd=000) | 조달청 | 2026-12-30 10:00:00 | 7,414,545,455원 |
-| [2027년도 지진화산정보시스템 통합 유지관리 사업 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861705&bidPbancOrd=000) | 조달청 | 2026-12-30 10:00:00 | 1,636,363,636원 |
 | [울산과학기술원 차세대 포탈시스템 구축](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865603&bidPbancOrd=000) | 조달청 부산지방조달청 | 2026-12-30 10:00:00 | 441,727,273원 |
-| [인천공항 T1 계류장 디지털관제시스템 구축 설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857415&bidPbancOrd=000) | 인천국제공항공사 | 2026-12-30 14:00:00 | 396,782,557원 |
+| [부천시 도시통합운영센터 ITS 정보시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879266&bidPbancOrd=000) | 조달청 인천지방조달청 | 2026-12-30 10:00:00 | 3,695,181,818원 |
 | [아제르바이잔 온라인 교육 플랫폼 구축을 통한 보건 인력 교육 역량강화사업 정보시스템 마스터플랜(ISMP) 수립 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873154&bidPbancOrd=000) | 한국국제협력단 | 2026-12-31 10:00:00 | 70,726,703원 |
+| [상환능력 예측 모형 및 전산 개발 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845220&bidPbancOrd=000) | 조달청 부산지방조달청 | 2026-12-31 10:00:00 | 247,519,091원 |
 | [2027~2028학년도 전산시스템 통합 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872018&bidPbancOrd=000) | 조달청 | 2027-01-05 10:00:00 | 1,613,354,545원 |
 | [2027년도 정보시스템(AP) 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875293&bidPbancOrd=000) | 조달청 | 2027-01-05 10:00:00 | 1,683,636,364원 |
 | [2027년도 정보화 인프라 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878280&bidPbancOrd=000) | 조달청 | 2027-01-05 10:00:00 | 1,137,272,727원 |
+| [통합 강원대학교 ICT 인프라 구축 사업(2단계) - 서버·스토리지·백업 인프라 도입 -](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878356&bidPbancOrd=000) | 조달청 | 2027-01-05 10:00:00 | 2,337,634,000원 |
+| [교육부 정보시스템 통합 유지보수 사업 계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860556&bidPbancOrd=000) | 조달청 | 2027-01-05 10:00:00 | 2,236,363,636원 |
 | [27~28년 중소기업기술정보진흥원 정보시스템 통합운영·유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875603&bidPbancOrd=000) | 조달청 | 2027-01-06 10:00:00 | 6,325,454,545원 |
 | [2027년 전산장비 및 정보보안 운영지원 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864292&bidPbancOrd=000) | 조달청 | 2027-01-12 10:00:00 | 234,715,455원 |
 | [2026년 교통정보센터 전산시스템 개선사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874136&bidPbancOrd=000) | 국토교통부 부산지방국토관리청 | 2027-01-12 10:00:00 | 654,840,000원 |
 | [2027~2028년 한국콘텐츠진흥원 정보시스템 통합위탁운영](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867779&bidPbancOrd=000) | 한국콘텐츠진흥원 | 2027-01-12 11:00:00 | 6,736,363,636원 |
 | [서울특별시 동부병원 통합의료정보시스템 운영 및 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878604&bidPbancOrd=000) | 서울특별시 동부병원 | 2027-01-13 12:00:00 | 1,949,090,909원 |
-| [2027년 강북구 행정정보시스템 및 정보사무기기 통합유지관리 용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862551&bidPbancOrd=000) | 서울특별시 강북구 | - | 391,082,727원 |
-| [(긴급)2027년 장학사업 전산시스템 기능개선 및 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862992&bidPbancOrd=000) | 재단법인 한국농어촌희망재단 | - | 181,818,182원 |
-| [완주군 체육시설 통합예약시스템 구축 용역(협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863149&bidPbancOrd=000) | 전북특별자치도 완주군 | - | 90,909,091원 |
 | [[산단] 제주흑우,제주흑한우,한우 통합개량정보시스템 구축 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862143&bidPbancOrd=000) | 영남대학교 산학협력단 | - | 30,000,000원 |
 | [서울요양원 종합정보시스템 유지보수 용역사업(하드웨어 및 소프트웨어)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865164&bidPbancOrd=000) | 국민건강보험공단 본부 서울요양원 | - | 90,454,545원 |
 | [서울요양원 종합정보시스템 유지보수 용역사업(응용프로그램)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864971&bidPbancOrd=000) | 국민건강보험공단 본부 서울요양원 | - | 90,000,000원 |
@@ -598,14 +594,22 @@
 | [서울대학교병원 [전산개발소프트웨어]데이터 기반 병원운영 관리시스템 구축 사업(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873603&bidPbancOrd=000) | 서울대학교병원 | - | 756,470,000원 |
 | [2027년-2028년 성동구 홈페이지 통합 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874741&bidPbancOrd=000) | 서울특별시 성동구 | - | 557,681,818원 |
 | [서울한영대학교 SHINE-Care_학생성장지원시스템 구축](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874866&bidPbancOrd=000) | 서울한영대학교 | - | 121,818,000원 |
-| [「2026년 앵커사업」성운대학교 AI플랫폼 시스템 구축 건](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868687&bidPbancOrd=000) | 성운대학교 산학협력단 | - | 52,000,000원 |
 | [2027년 제주특별자치도의회 누리집(인터넷 방송 포함)운영 전산시스템(HW 및 SW) 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875952&bidPbancOrd=000) | 제주특별자치도 의회사무처 | - | 59,383,636원 |
 | [울진군의료원 [외주용역비] 2027년 전산정보시스템 통합유지관리 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875725&bidPbancOrd=000) | 울진군의료원 | - | 104,320,364원 |
 | [2027년도 지자체 전산시스템 통합 유지보수](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876579&bidPbancOrd=000) | 한국해운조합 | - | 72,727,273원 |
 | [2027년 동대문구 정보시스템 통합유지보수 용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878139&bidPbancOrd=000) | 서울특별시 동대문구 | - | 313,493,636원 |
 | [2027년 버스정보시스템(BIS) 유지보수 용역(협상)(재공고)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878522&bidPbancOrd=000) | 경상북도 안동시 | - | 375,909,091원 |
 | [선문대학교 아산캠퍼스 주차관제시스템 구축 및 운영](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879315&bidPbancOrd=000) | 선문대학교 | - | 709,090,909원 |
+| [「2026년 앵커사업」성운대학교 AI플랫폼 시스템 구축 건](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868687&bidPbancOrd=000) | 성운대학교 산학협력단 | - | 52,000,000원 |
 | [2027-2028년 한국교통연구원 정보시스템 인프라 통합유지보수 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879407&bidPbancOrd=000) | 한국교통연구원 | - | 786,261,818원 |
+| [김천시 자율주행 DRT 시스템 구축 및 서비스 운영 용역(협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878933&bidPbancOrd=000) | 경상북도 김천시 | - | 1,363,636,364원 |
+| [김천시 찾아가는 자원순환시스템 구축·운영 용역(협상에의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878935&bidPbancOrd=000) | 경상북도 김천시 | - | 402,363,636원 |
+| [[SW]DU-NEXUS 플랫폼 구축 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880388&bidPbancOrd=000) | 대구대학교 산학협력단 | - | 181,818,182원 |
+| [전산기자재 및 전산비품 유지보수 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880460&bidPbancOrd=000) | 대전과학기술대학교 | - | 96,000,000원 |
+| [수협쇼핑 재해복구시스템 구축](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881200&bidPbancOrd=000) | 수협중앙회 | - | 772,727,273원 |
+| [선문대학교 아산캠퍼스 주차관제시스템 구축 및 운영](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879315&bidPbancOrd=001) | 선문대학교 | - | 709,090,909원 |
+| [2027년도 기업 맞춤형 입찰정보시스템 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881254&bidPbancOrd=000) | 인천상공회의소 | - | 36,363,636원 |
+| [2027년 강서구 정보시스템 통합 유지관리 용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881337&bidPbancOrd=000) | 서울특별시 강서구 | - | 258,335,309원 |
 | [행정중심복합도시 첨단BRT 요금지불시스템 구축사업 관련 전문기업 정보제공요청](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=644438) | 한국토지주택공사 | - | - |
 | [LH가든쇼 홈페이지 오픈 기념 이벤트](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=645059) | 한국토지주택공사 | - | - |
 | [2020 대한민국 안전산업 박람회 개최 안내](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=645190) | 한국토지주택공사 | - | - |
@@ -613,27 +617,23 @@
 | [LH홈페이지 개편 1주년 대국민 사용자 만족도 조사 이벤트(11.25~12.8) 당첨자 발표](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=722458) | 한국토지주택공사 | - | - |
 | [LH홈페이지 사용편의성 만족도 조사](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=727898) | 한국토지주택공사 | - | - |
 
-## 홍보·디자인·영상 (102건)
+## 홍보·디자인·영상 (96건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
-| [농어촌기본소득 및 세계 구석기 엑스포 홍보 영상 제작 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862666&bidPbancOrd=000) | 경기도 연천군 | 2026-11-30 14:00:00 | 27,272,727원 |
 | [대한민국 지방시대 엑스포 혁신도시 홍보부스 설치 용역(수의시담)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863809&bidPbancOrd=000) | 제주특별자치도 | 2026-11-30 16:00:00 | 9,090,909원 |
 | [2027 해외박람회(런던콜렉트) 홍보물 제작](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863931&bidPbancOrd=000) | 경기도 이천시 | 2026-11-30 16:00:00 | 26,994,000원 |
 | [부산디자인진흥원 통합정보시스템 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863470&bidPbancOrd=000) | (재)부산디자인진흥원 | 2026-12-03 10:00:00 | 47,909,091원 |
-| [십리대밭교 보행환경디자인사업 감독권한대행 등 건설사업관리용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860664&bidPbancOrd=000) | 울산광역시 | 2026-12-03 10:00:00 | 351,202,727원 |
 | [2026 미디어링크 홍보물 제작 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875555&bidPbancOrd=000) | 소방청 | 2026-12-03 11:00:00 | 18,181,818원 |
-| [2027년 인천광역시의회 SNS 홍보콘텐츠 제작ㆍ운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862113&bidPbancOrd=000) | 인천광역시 의회사무처 | 2026-12-03 12:00:00 | 59,090,909원 |
 | [2027년 불법유동광고물 정비용역(평일)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876035&bidPbancOrd=000) | 강원특별자치도 원주시 | 2026-12-03 14:00:00 | 49,731,345원 |
 | [온라인 홍보 콘텐츠 제작을 위한 촬영장비 임차](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871258&bidPbancOrd=000) | 성평등가족부 | 2026-12-03 14:50:00 | 15,636,364원 |
 | [2026년 소방청 캐릭터 활용 콘텐츠 제작 용역(수의시담)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876772&bidPbancOrd=000) | 소방청 | 2026-12-03 15:00:00 | 18,181,818원 |
 | [2027년 안산스마트허브 불법유동광고물 정비용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864072&bidPbancOrd=000) | 경기도 안산시 | 2026-12-04 10:00:00 | 92,648,182원 |
 | [2026년 종로소방서 홍보조형물 디자인 제작 및 설치용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878657&bidPbancOrd=000) | 서울특별시 종로소방서 | 2026-12-04 12:00:00 | 18,136,364원 |
 | [2026년 서울특별시의회 주민조례 홍보 동영상 제작](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877240&bidPbancOrd=000) | 서울특별시 의회사무처 | 2026-12-04 12:00:00 | 4,000,000원 |
-| [2027년 대한민국역사박물관 온라인 홍보 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863157&bidPbancOrd=000) | 문화체육관광부 대한민국역사박물관 | 2026-12-08 10:00:00 | 109,090,909원 |
+| [2027년 서울교통공사 광고심의 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880168&bidPbancOrd=000) | 서울교통공사 | 2026-12-07 12:00:00 | 142,814,815원 |
 | [(재공고) 대공 표적의 학습용 합성영상 제작 및 개발환경 구축 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867076&bidPbancOrd=000) | 국방과학연구소 | 2026-12-08 10:00:00 | 356,454,545원 |
 | [2027년 유튜브 영상제작 시설 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873133&bidPbancOrd=000) | 전북특별자치도 | 2026-12-08 12:00:00 | 20,520,000원 |
-| [공공버스용 운전자 모니터링 시스템 제품디자인 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863367&bidPbancOrd=000) | (주)딥인사이트 | 2026-12-09 10:00:00 | 40,000,000원 |
 | [2027년 서울디자인창업센터 운영데스크 인력 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867679&bidPbancOrd=000) | 재단법인서울디자인재단 | 2026-12-09 10:00:00 | 157,656,091원 |
 | [2027년도 새만금산업단지홍보관 전기안전관리 상주대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874089&bidPbancOrd=000) | 한국농어촌공사 새만금산업단지사업단 | 2026-12-09 10:00:00 | 71,104,864원 |
 | [사천시 주요 관광지 관광안내지도 디자인 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876452&bidPbancOrd=000) | 경상남도 사천시 | 2026-12-09 10:00:00 | 18,181,818원 |
@@ -641,8 +641,6 @@
 | [2027년 불법광고물 정비용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845148&bidPbancOrd=000) | 경기도 수원시 장안구 | 2026-12-09 14:00:00 | 246,263,636원 |
 | [2027년 불법광고물 정비용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845148&bidPbancOrd=001) | 경기도 수원시 장안구 | 2026-12-09 14:00:00 | 246,263,636원 |
 | [2027년 DDP디자인스토어 온오프라인 매장 통합 운영 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867683&bidPbancOrd=000) | 재단법인서울디자인재단 | 2026-12-10 14:00:00 | 850,763,636원 |
-| [2027년 영상 도정홍보 콘텐츠 제작 및 유튜브 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860961&bidPbancOrd=001) | 경기도 | 2026-12-10 17:00:00 | 285,454,545원 |
-| [2027년 영상 도정홍보 콘텐츠 제작 및 유튜브 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861967&bidPbancOrd=000) | 경기도 | 2026-12-10 17:00:00 | 285,454,545원 |
 | [신토평먹자거리 골목형상점가 통합 브랜드·미식안내 콘텐츠 개발 및 핵점포 연계 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863902&bidPbancOrd=000) | 주식회사 프리즈마 | 2026-12-10 17:00:00 | 73,636,364원 |
 | [2027년 국가유산진흥원 한국의집 종합 홍보 용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864254&bidPbancOrd=000) | 국가유산진흥원 | 2026-12-11 10:00:00 | 136,363,636원 |
 | [2027년 서울시민대학 통합 홍보 및 SNS채널 운영](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865373&bidPbancOrd=000) | (재)서울특별시평생교육진흥원 | 2026-12-11 10:00:00 | 99,090,909원 |
@@ -662,8 +660,6 @@
 | [2026 지역상권 육성사업 로컬테마상권(성안길) 온오프라인 홍보 용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866341&bidPbancOrd=000) | (주)올림커뮤니케이션즈 | 2026-12-11 14:00:00 | 50,000,000원 |
 | [2027년 불법광고물 정비용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874234&bidPbancOrd=000) | 경기도 수원시 장안구 | 2026-12-11 14:00:00 | 246,263,636원 |
 | [2028울산국제정원박람회 27년 온라인 홍보용역(긴급, 협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864047&bidPbancOrd=000) | 재단법인2028울산국제정원박람회조직위원회 | 2026-12-11 15:00:00 | 532,727,273원 |
-| [2027년 인천광역시 소셜미디어를 활용한 시정 홍보 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863169&bidPbancOrd=000) | 인천광역시 | 2026-12-11 16:00:00 | 300,000,000원 |
-| [(긴급) 2027년 인천광역시 소셜미디어를 활용한 시정 홍보 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860319&bidPbancOrd=001) | 인천광역시 | 2026-12-11 16:00:00 | 300,000,000원 |
 | [2027년 화성시 군공항대응과 뉴미디어 홍보 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866744&bidPbancOrd=000) | 경기도 화성시 | 2026-12-11 16:00:00 | 160,831,818원 |
 | [봉화군 경관계획 및 공공디자인진흥계획 수립용역(협상,긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867101&bidPbancOrd=000) | 경상북도 봉화군 | 2026-12-11 17:00:00 | 318,181,818원 |
 | [「경기도 피지컬 AI 확산센터 디자인 설계 및 조성 공사」 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870161&bidPbancOrd=000) | 주식회사 오픈놀 | 2026-12-14 10:00:00 | 510,000,000원 |
@@ -688,6 +684,8 @@
 | [국립대구과학관 2027년 온라인 홍보 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873998&bidPbancOrd=000) | 국립대구과학관 | 2026-12-15 10:00:00 | 81,818,182원 |
 | [국립대구과학관 2027년 온라인 홍보 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873998&bidPbancOrd=001) | 국립대구과학관 | 2026-12-15 10:00:00 | 81,818,182원 |
 | [국립대구과학관 2027년 온라인 홍보 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877787&bidPbancOrd=000) | 국립대구과학관 | 2026-12-15 10:00:00 | 81,818,182원 |
+| [국립대구과학관 2027년 온라인 홍보 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877787&bidPbancOrd=001) | 국립대구과학관 | 2026-12-15 10:00:00 | 81,818,182원 |
+| [국립대구과학관 2027년 온라인 홍보 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880245&bidPbancOrd=000) | 국립대구과학관 | 2026-12-15 10:00:00 | 81,818,182원 |
 | [한국섬유기계융합연구원 홍보 영상 제작 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861982&bidPbancOrd=000) | （재）한국섬유기계융합연구원 | 2026-12-15 11:00:00 | 90,909,091원 |
 | [[경쟁입찰] 2027년 맞춤형청구서 디자인관리 및 문의응대 인력지원](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879177&bidPbancOrd=000) | 한전KDN(주) | 2026-12-15 11:00:00 | 80,136,900원 |
 | [2027년 서울 아이동행 SNS 운영 및 홍보 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876529&bidPbancOrd=000) | 서울특별시 | 2026-12-15 16:00:00 | 90,000,000원 |
@@ -695,9 +693,7 @@
 | [2027년 한국전력공사 종합광고대행사 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854849&bidPbancOrd=000) | 한국언론진흥재단 | 2026-12-16 11:00:00 | 180,000,000원 |
 | [(변경공고) 2027년도 대한적십자사 경기도지사 홍보영상 제작 용역 단가계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877342&bidPbancOrd=001) | 대한적십자사경기도지사 | 2026-12-16 11:00:00 | 27,272,727원 |
 | [2026학년도 세광고등학교 야구부 동계 해외전지훈련 위탁 용역 입찰 긴급공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873648&bidPbancOrd=000) | 충청북도교육청 세광고등학교 | 2026-12-17 12:00:00 | 162,145,455원 |
-| [2027년 SNS 채널 홍보 및 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858929&bidPbancOrd=000) | 한국조폐공사 | 2026-12-18 10:00:00 | 63,636,364원 |
 | [창업진흥원 대국민 창업 분위기 확산 홍보 캠페인](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864855&bidPbancOrd=000) | 한국언론진흥재단 | 2027-01-04 11:00:00 | 5,454,545,455원 |
-| [대구대학교 신규 홍보 영상 제작](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854479&bidPbancOrd=001) | 대구대학교 | - | 22,727,273원 |
 | [2027년 KIA 타이거즈 영상 콘텐츠 제작](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864175&bidPbancOrd=000) | 기아타이거즈 주식회사 | - | 270,000,000원 |
 | [소안항일운동 기념관 상징조형물 등 디자인 및 제작·설치용역(협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866109&bidPbancOrd=000) | 전남광주통합특별시 완도군 | - | 181,818,182원 |
 | [(세종앵커) 2027학년도 1차 세종한두리캠퍼스 온라인 콘텐츠 제작](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866781&bidPbancOrd=000) | 고려대학교 세종산학협력단 | - | 218,181,818원 |
@@ -712,6 +708,8 @@
 | [2027학년도 정시 신입생모집 광화문 룩스 전광판 광고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874344&bidPbancOrd=000) | 서일대학 | - | 40,909,091원 |
 | [2027년 홍보매체 기획 및 광고대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878008&bidPbancOrd=000) | 한국표준협회 | - | 1,818,181,818원 |
 | [2027년 안산시 유튜브 운영 및 영상 제작 용역(협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878775&bidPbancOrd=000) | 경기도 안산시 | - | 127,272,727원 |
+| [KIA 타이거즈 전광판 영상 제작](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879822&bidPbancOrd=000) | 기아타이거즈 주식회사 | - | 95,680,000원 |
+| [[한화이글스] 2027시즌 캠페인 및 프로필 영상 제작 대행](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871031&bidPbancOrd=000) | (주)한화이글스 | - | 90,000,000원 |
 | [행복도시권 광역BRT 브랜드 네이밍 공모전 안내](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=644642) | 한국토지주택공사 | - | - |
 | [2019 공공디자인 토론회](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=644707) | 한국토지주택공사 | - | - |
 | [창업ㆍ지역전략산업 지원주택의 새 브랜드 스타티움](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=644762) | 한국토지주택공사 | - | - |
@@ -720,35 +718,29 @@
 | [개찰일정 변경 알림(도시활력 증진과 매력적인 도시공간 조성을 위한 공공택지 상업공간 디자인 및 공급방식 개선 연구용역)](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=645172) | 한국토지주택공사 | - | - |
 | [2024년「안보지킴이 공모전」홍보](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=719900) | 한국토지주택공사 | - | - |
 
-## 교육·행사 (157건)
+## 교육·행사 (155건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
 | [에너지신산업부산대학교사업단 ‘Energy Up! 해외 연수 프로그램(중국)’운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01822746&bidPbancOrd=001) | 부산대학교 산학협력단 | 2026-11-24 10:00:00 | 84,900,000원 |
-| [(전시) 만국박람회 특별전 언론공개회 및 개막행사 개최](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862478&bidPbancOrd=000) | 국가유산청 국립고궁박물관 | 2026-11-30 10:00:00 | 19,221,818원 |
-| [2026년 학생 평가 전문가 기본 과정 연수 위탁용역(수의시담)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862780&bidPbancOrd=000) | 전북특별자치도교육청 | 2026-11-30 10:00:00 | 109,090,909원 |
-| [(전시) 만국박람회 특별전 전시장 운영 및 관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862846&bidPbancOrd=000) | 국가유산청 국립고궁박물관 | 2026-11-30 11:00:00 | 50,000,000원 |
 | [대구경북발전 시민간담회 행사 및 기획](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864578&bidPbancOrd=000) | 국토교통부 | 2026-11-30 14:00:00 | 173,090,909원 |
 | [2026년 산림자원 워크숍 행사대행](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865398&bidPbancOrd=000) | 산림청 | 2026-11-30 15:30:00 | 35,980,000원 |
 | [2027 해외박람회(런던콜렉트) 홍보물 제작](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863931&bidPbancOrd=000) | 경기도 이천시 | 2026-11-30 16:00:00 | 26,994,000원 |
 | [「2026 ㈜강원랜드 ESG페스타」 행사 부스 및 전시 기획 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858234&bidPbancOrd=000) | (주)강원랜드 | 2026-12-01 15:00:00 | 30,000,000원 |
 | [2026년 울주군공기업대행사업(복안지구 전읍농로재포장공사 폐기물처리용역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869678&bidPbancOrd=000) | 한국농어촌공사 경남지역본부 울산지사 | 2026-12-01 16:30:00 | 12,050,000원 |
 | [2026년 청소년어울림마당 행사 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873530&bidPbancOrd=000) | 경기도 안성시 | 2026-12-02 17:00:00 | 27,305,000원 |
-| [2027년 연수구 및 영흥면 긴급누수복구공사 건설폐기물 운반 및 처리용역(연간계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862504&bidPbancOrd=000) | 인천광역시 상수도사업본부 | 2026-12-03 10:00:00 | 46,537,000원 |
 | [2027년 온라인연수원 운영 및 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865483&bidPbancOrd=000) | 국립중앙청소년수련원 | 2026-12-03 12:00:00 | 27,272,727원 |
 | [대구 곳곳, 골목마다 축제(추가) 운영 용역(2인이상 소액수의 견적)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860928&bidPbancOrd=001) | 재단법인 대구전통시장진흥재단 | 2026-12-03 15:00:00 | 24,261,364원 |
 | [제3회 화강 얼음꽁 놀이터 행사 대행용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864298&bidPbancOrd=000) | 강원특별자치도 철원군 | 2026-12-04 10:00:00 | 86,356,364원 |
 | [광주교육연수원 실내전광판 설치 통신공사 설계용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866271&bidPbancOrd=000) | 전남광주통합특별시교육청 광주청사 | 2026-12-04 10:00:00 | 21,520,000원 |
-| [2026년 재단 임직원 소통교육 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875406&bidPbancOrd=000) | 재단법인김포시청소년재단 | 2026-12-04 10:00:00 | 3,000,000원 |
+| [한지문화 유네스코 인류무형유산 등재 기념 행사 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879780&bidPbancOrd=000) | 국가유산청 | 2026-12-04 14:00:00 | 34,990,909원 |
 | [2027얼음나라화천 산천어축제 프로그램 입장권 발권 대행 용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856265&bidPbancOrd=001) | 재단법인 나라 | 2026-12-04 15:00:00 | 322,614,831원 |
 | [대구 곳곳, 골목마다 축제(추가) 운영 용역(2인이상 소액수의 견적)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866941&bidPbancOrd=000) | 재단법인 대구전통시장진흥재단 | 2026-12-04 15:00:00 | 24,261,364원 |
+| [2026년 재단 임직원 소통교육 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875406&bidPbancOrd=000) | 재단법인김포시청소년재단 | 2026-12-04 16:00:00 | 3,000,000원 |
 | [2027년 연수행정용 전산 사무기기 관리위탁용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859124&bidPbancOrd=000) | 강원특별자치도교육청 강원특별자치도교육청교육과학정보원 | 2026-12-07 10:00:00 | 26,000,000원 |
 | [2026년 체육담당교원 역량 강화 찾아가는 직무연수(수도권) 시설 임차 및 숙식 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864800&bidPbancOrd=000) | 한국교원대학교 종합교육연수원 | 2026-12-07 10:00:00 | 72,545,455원 |
 | [2026년 충남 청년 창업 통통 페스타 행사 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877543&bidPbancOrd=000) | 충남창조경제혁신센터 | 2026-12-07 16:00:00 | 10,909,091원 |
 | [[정정공고]제17회 경기도장애인체육대회 및 제73회 경기도체육대회 개·폐회식 행사 연출 및 운영 대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01785959&bidPbancOrd=001) | 경기도 오산시 | 2026-12-07 18:00:00 | 1,000,000,000원 |
-| [2026년 현장 AI엔지니어링 및 AI기반 IT 운영 기초역량 교육 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845372&bidPbancOrd=000) | 조달청 대전지방조달청 | 2026-12-08 10:00:00 | 145,454,545원 |
-| [2027년 경기도교육청남부연수원 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842783&bidPbancOrd=000) | 경기도교육청 경기도교육청남부연수원 | 2026-12-08 10:00:00 | 766,347,273원 |
-| [2027 WCO 기술전시회 행사기획 및 준비 대행 용역	](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862576&bidPbancOrd=000) | 관세청 | 2026-12-08 10:00:00 | 254,545,455원 |
 | [대형폐기물 및 특수규격봉투(PP마대) 수집·운반·처리 민간대행사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864948&bidPbancOrd=000) | 대전광역시 유성구 | 2026-12-08 10:00:00 | 5,723,610,000원 |
 | [2027 상주곶감축제 대형텐트(TFS) 임차설치 및 관리용역(입찰대행)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866645&bidPbancOrd=000) | 경상북도 상주시 | 2026-12-08 10:00:00 | 106,363,636원 |
 | [2027년 경기도교육청남부연수원 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842783&bidPbancOrd=001) | 경기도교육청 경기도교육청남부연수원 | 2026-12-08 10:00:00 | 766,347,273원 |
@@ -763,7 +755,6 @@
 | [2027년~2028년 생활폐기물 수집 운반 청소대행사업(수송)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863833&bidPbancOrd=000) | 경기도 의왕시 | 2026-12-08 14:00:00 | 1,304,376,000원 |
 | [2027년~2028년 생활폐기물 수집 운반 청소대행사업(가로청소1구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863834&bidPbancOrd=000) | 경기도 의왕시 | 2026-12-08 14:00:00 | 1,490,028,000원 |
 | [2027년~2028년 생활폐기물 수집 운반 청소대행사업(가로청소2구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863835&bidPbancOrd=000) | 경기도 의왕시 | 2026-12-08 14:00:00 | 2,796,702,000원 |
-| [2026 성안길 상권로컬페스타 및 지역축제사업 용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861449&bidPbancOrd=000) | (주)올림커뮤니케이션즈 | 2026-12-08 15:00:00 | 70,000,000원 |
 | [2027년 연수구청소년센터 시설관리 및 환경미화 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864198&bidPbancOrd=000) | 재단법인 연수구청소년재단 | 2026-12-08 18:00:00 | 489,110,000원 |
 | [2027년 인천광역시교육청교육연수원 연간 통근버스 임차 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857346&bidPbancOrd=000) | 인천광역시교육청 인천광역시교육청교육연수원 | 2026-12-09 10:00:00 | 500,000원 |
 | [2027 상주곶감축제 대형텐트(TFS) 임차설치 및 관리용역(입찰대행)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871535&bidPbancOrd=000) | 경상북도 상주시 | 2026-12-09 10:00:00 | 106,363,636원 |
@@ -774,6 +765,7 @@
 | [2027년 신풍지구 도시재생 마을축제 발굴 및 개최지원 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873098&bidPbancOrd=000) | 전북특별자치도 김제시 | 2026-12-09 15:00:00 | 27,045,455원 |
 | [2027년 경기도교육청남부연수원 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868879&bidPbancOrd=000) | 경기도교육청 경기도교육청남부연수원 | 2026-12-10 10:00:00 | 766,347,273원 |
 | [2027년 용연수질개선사업소 하수슬러지 위탁운반 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863863&bidPbancOrd=000) | 울산광역시 | 2026-12-10 10:00:00 | 246,631,000원 |
+| [2027년 용연수질개선사업소 하수슬러지 위탁운반 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863863&bidPbancOrd=001) | 울산광역시 | 2026-12-10 10:00:00 | 246,631,000원 |
 | [[육성] KNUE 글로벌 교육리더 아카데미 연수 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854572&bidPbancOrd=000) | 한국교원대학교 | 2026-12-11 10:00:00 | 66,954,545원 |
 | [[이공우수인재 성장경로] CNU 글로벌 라이징 리더 해외연수 프로그램](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864391&bidPbancOrd=000) | 충남대학교 | 2026-12-11 10:00:00 | 77,272,727원 |
 | [2027년 종합교육연수원 서비스 유지관리 및 운영 지원](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864354&bidPbancOrd=000) | 조달청 대구지방조달청 | 2026-12-11 10:00:00 | 272,727,273원 |
@@ -787,7 +779,6 @@
 | [2027 DSK 컨퍼런스 운영 대행 사업자 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864441&bidPbancOrd=001) | (주)벡스코 | 2026-12-11 14:00:00 | 91,818,182원 |
 | [2028울산국제정원박람회 27년 온라인 홍보용역(긴급, 협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864047&bidPbancOrd=000) | 재단법인2028울산국제정원박람회조직위원회 | 2026-12-11 15:00:00 | 532,727,273원 |
 | [(긴급) 2026년 직원 글로벌 직무 역량강화 연수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865689&bidPbancOrd=000) | 경상국립대학교 | 2026-12-11 17:00:00 | 177,272,727원 |
-| [[실감미디어혁신융합대학사업] 2027 한-체코 조인트 해커톤 해외 파견 및 행사 운영지원 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862946&bidPbancOrd=000) | 건국대학교 산학협력단 | 2026-12-14 10:00:00 | 36,363,636원 |
 | [한림대학교 AX 전문가 양성 교육 용역 업체 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867376&bidPbancOrd=000) | 한림대학교 | 2026-12-14 10:00:00 | 18,181,818원 |
 | [AI & AX 기술 역량 강화 재직자 교육 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864271&bidPbancOrd=000) | (사)경기산학융합원 | 2026-12-14 10:00:00 | 72,727,273원 |
 | [(재공고) 국립강원전문과학관 주거래은행 사업자 선정 (긴급, 협상에의한계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868593&bidPbancOrd=000) | 국립강원전문과학관 | 2026-12-14 10:00:00 | - |
@@ -806,6 +797,8 @@
 | [2026년 서울대학교 공과대학 창업가형 혁신 인재 동계 해외연수(Silicon Valley Immersion   Program(SVIP)) 위탁 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867765&bidPbancOrd=000) | 서울대학교 공과대학 | 2026-12-14 14:00:00 | 226,940,000원 |
 | [2027년 종로구 정보화교육 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874197&bidPbancOrd=000) | 서울특별시 종로구 | 2026-12-14 16:00:00 | 143,678,000원 |
 | [부산시민공원 거울연못 빛 축제「수려한 빛 그림」행사 운영 대행](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872683&bidPbancOrd=000) | 부산시설공단 | 2026-12-14 16:00:00 | 81,818,182원 |
+| [2026년 여수박람회장 토목시설물 보수공사 폐기물처리용역(건설폐기물)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880616&bidPbancOrd=000) | 여수광양항만공사 | 2026-12-14 16:00:00 | 19,700,000원 |
+| [2026년 여수박람회장 토목시설물 보수공사 폐기물처리용역(건설폐기물)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880616&bidPbancOrd=001) | 여수광양항만공사 | 2026-12-14 16:00:00 | 19,700,000원 |
 | [2026학년도 글로벌 직무역량 강화를 위한 겨울학기 해외연수 프로그램](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865742&bidPbancOrd=000) | 목포과학대학 산학협력단 | 2026-12-14 17:00:00 | 181,818,182원 |
 | [에너지신산업부산대학교사업단 ‘Energy Up! 해외 연수 프로그램(스위스)’운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863343&bidPbancOrd=000) | 부산대학교 산학협력단 | 2026-12-15 10:00:00 | 97,135,455원 |
 | [법령상 사무와 통합특별시 광역·기초 수행사무의 연계](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873421&bidPbancOrd=000) | 행정안전부 | 2026-12-15 10:00:00 | 90,909,091원 |
@@ -813,12 +806,18 @@
 | [한림대학교 지역성장 인재양성체계(앵커) GB튜터 교육과정 해외 연수 운영 업체 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877555&bidPbancOrd=000) | 한림대학교 산학협력단 | 2026-12-15 10:00:00 | 38,181,818원 |
 | [2027년 입양부모교육 운영](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876531&bidPbancOrd=000) | 국가아동권리보장원 | 2026-12-15 10:00:00 | 340,909,091원 |
 | [B the B 글로벌 거점(말레이시아) 개관 행사 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879247&bidPbancOrd=000) | (재)서울경제진흥원 | 2026-12-15 10:00:00 | 93,800,000원 |
+| [2026학년도 IPE프로그램(워크숍 및 경진대회) 위탁 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880095&bidPbancOrd=000) | 한림성심대학교 산학협력단 | 2026-12-15 10:00:00 | 41,818,182원 |
+| [2026학년도 IPE프로그램(워크숍 및 경진대회) 위탁 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880095&bidPbancOrd=001) | 한림성심대학교 산학협력단 | 2026-12-15 10:00:00 | 41,818,182원 |
+| [2027년 용연수질개선사업소 하수슬러지 위탁운반 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879230&bidPbancOrd=000) | 울산광역시 | 2026-12-15 10:00:00 | 246,631,000원 |
+| [미국 글로벌 브릿지 연수프로그램 운영 지원](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880561&bidPbancOrd=000) | 한국보건산업진흥원 | 2026-12-15 10:00:00 | 45,454,545원 |
+| [[일반용역,20번] 27년도 질병관리청 미디어 모니터링 대행사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881220&bidPbancOrd=000) | 조달청 충북지방조달청 | 2026-12-15 10:00:00 | 177,272,727원 |
 | [2027년 한국은행 경제연구원 국제컨퍼런스 행사대행 용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864029&bidPbancOrd=000) | 한국은행 | 2026-12-15 11:00:00 | 1,000,000,000원 |
 | [2027 REAIM 아태지역협의회 운영대행사(PCO) 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872050&bidPbancOrd=000) | 외교부 | 2026-12-15 12:00:00 | 81,818,182원 |
 | [2026학년도 스마트팩토리 기술사관육성사업단 해외연수 프로그램 위탁운영](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872577&bidPbancOrd=000) | 영남이공대학교 산학협력단 | 2026-12-15 12:00:00 | 38,181,818원 |
 | [소모성 물품(MRO) 구매대행 사업자 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864870&bidPbancOrd=000) | 인천공항운영서비스(주) | 2026-12-15 14:00:00 | 309,597,145원 |
 | [2027 저작권 분야 국제 교류행사 운영](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873965&bidPbancOrd=000) | 한국저작권위원회 | 2026-12-15 14:00:00 | 81,818,182원 |
 | [2027 남양주정원문화박람회 초청작가와 시민정원사가 함께 만들어가는 정원문화 프로그램 운영 대행용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879152&bidPbancOrd=000) | 경기도 남양주시 공원녹지관리사업소 | 2026-12-15 17:00:00 | 136,363,636원 |
+| [2026학년도 송원대학교 앵커사업단 CES 2027 연계 글로벌 AI·미래모빌리티 현장실무 연수 프로그램 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878568&bidPbancOrd=000) | 송원대학교 | 2026-12-16 10:00:00 | 163,636,364원 |
 | [2027년 한국전력공사 종합광고대행사 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854849&bidPbancOrd=000) | 한국언론진흥재단 | 2026-12-16 11:00:00 | 180,000,000원 |
 | [2026년  하반기 전산직 신입직원 위탁교육 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878482&bidPbancOrd=000) | 국민건강보험공단 | 2026-12-17 11:00:00 | 25,600,000원 |
 | [혁신지원사업 보직교원 및 학과교원 직무역량 함양 워크숍 위탁용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869386&bidPbancOrd=000) | 전남과학대학교 산학협력단 | 2026-12-17 14:00:00 | 44,545,455원 |
@@ -831,9 +830,6 @@
 | [2027학년도 쌘뽈여자고등학교 미래인재 해외연수 위탁용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877397&bidPbancOrd=000) | 충청남도교육청 쌘뽈여자고등학교 | 2026-12-24 10:00:00 | 201,025,527원 |
 | [2027년 수문장 교대의식 행사 운영 대행](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872194&bidPbancOrd=000) | 국가유산진흥원 | 2027-01-13 10:00:00 | 1,190,100,000원 |
 | [2027년 재정교육 운영](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877466&bidPbancOrd=000) | 조달청 | 2027-01-13 10:00:00 | 1,060,000,000원 |
-| [2027년 농가대상 한우자조금 사업소식제공 사업 대행사 선정 입찰공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861687&bidPbancOrd=000) | 한우자조금관리위원회 | - | 371,952,000원 |
-| [2026 경상북도 사회적경제대회 행사 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862214&bidPbancOrd=000) | 대구대학교 산학협력단 | - | 24,545,455원 |
-| [[혁신] 2026학년도 뉴질랜드 해외취업직무연수 운영 업체 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863022&bidPbancOrd=000) | 경인여자대학교 | - | 34,909,091원 |
 | [기업 재생에너지 매칭 Day 행사대행 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865565&bidPbancOrd=000) | 대한상공회의소 | - | 31,818,182원 |
 | [2027 성주참외생명문화축제 주관 대행사 공모(입찰대행)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866671&bidPbancOrd=000) | 경상북도 성주군 | - | 636,363,636원 |
 | [[제주 인천 AWS 글로벌 AI Space 챌린지] 대회 및 교육운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867098&bidPbancOrd=000) | 인하대학교 산학협력단 | - | 36,363,636원 |
@@ -882,11 +878,10 @@
 | [2025년 녹색건축한마당 행사 안내](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=727722) | 한국토지주택공사 | - | - |
 | [항공권 발행 대행 여행사 모집 공고](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=727887) | 한국토지주택공사 | - | - |
 
-## 시설관리·청소·경비 (661건)
+## 시설관리·청소·경비 (683건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
-| [2026년 냉난방기 청소 지원사업 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861898&bidPbancOrd=000) | 재단법인 광주광역시 사회서비스원 | 2026-11-27 15:30:00 | 4,550,000원 |
 | [2027년 강남농수산물검사소 청사보안(무인)경비시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864761&bidPbancOrd=000) | 서울특별시 보건환경연구원 | 2026-11-30 18:00:00 | 5,225,455원 |
 | [2027~2028년 성산소방서 청사 청소 노동자 용역 시행](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854655&bidPbancOrd=001) | 경상남도 창원시 성산소방서 | 2026-12-01 10:00:00 | 94,363,636원 |
 | [2027년~2028년 공중화장실 등 청소관리 용역(1구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847338&bidPbancOrd=003) | 경상남도 거제시 | 2026-12-01 10:00:00 | 711,359,520원 |
@@ -898,14 +893,7 @@
 | [2027년 이주배경청소년지원사업 위탁운영](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865410&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-02 10:30:00 | 2,280,000,000원 |
 | [국립호남권청소년디딤센터 건립사업 공사안전보건대장 적성성 검토 및 이행·확인 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866973&bidPbancOrd=000) | 성평등가족부 | 2026-12-02 11:00:00 | 6,818,182원 |
 | [2026년 청소년어울림마당 행사 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873530&bidPbancOrd=000) | 경기도 안성시 | 2026-12-02 17:00:00 | 27,305,000원 |
-| [2027~2028년 클린하우스 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861801&bidPbancOrd=000) | 경기도 오산시 | 2026-12-03 10:00:00 | 98,376,000원 |
-| [2027~2028년 서울특별시교육청 청사 시설관리 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859863&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-03 10:00:00 | 2,802,174,545원 |
-| [2027년 남양주풍양보건소(별내보건지소 포함) 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862916&bidPbancOrd=000) | 경기도 남양주시 | 2026-12-03 10:00:00 | 54,380,000원 |
-| [2027~2028년 가평군청 청소 용역(장기계속)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861020&bidPbancOrd=000) | 경기도 가평군 | 2026-12-03 10:00:00 | 267,967,273원 |
 | [2027년~2028년 시청사 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855368&bidPbancOrd=001) | 경기도 의정부시 | 2026-12-03 10:00:00 | 1,561,001,819원 |
-| [2027~2028년 서빛마루문화예술회관 청소용역(장기계속)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862577&bidPbancOrd=000) | 전남광주통합특별시 서구 | 2026-12-03 12:00:00 | 72,546,364원 |
-| [2027년 쉼터 화장실 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860356&bidPbancOrd=000) | 인천광역시 제물포구 | 2026-12-03 15:00:00 | 99,870,000원 |
-| [2027~2028년 구 청사 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845883&bidPbancOrd=001) | 부산광역시 동래구 | 2026-12-04 10:00:00 | 1,599,711,600원 |
 | [2027년 와동교육도서관 청사보안(경비)용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864069&bidPbancOrd=000) | 경기도 안산시 | 2026-12-04 10:00:00 | 86,820,000원 |
 | [전민복합문화센터 2027년 청사방호 경비 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858139&bidPbancOrd=000) | 충남대학교 산학협력단 | 2026-12-04 10:00:00 | 77,272,727원 |
 | [관평도서관 2027년 청사방호 경비 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857945&bidPbancOrd=000) | 충남대학교 산학협력단 | 2026-12-04 10:00:00 | 77,272,727원 |
@@ -948,12 +936,7 @@
 | [2027년 영천시시설관리공단 사업장 오수처리시설 관리 용역 소액수의계약 견적제출공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859742&bidPbancOrd=000) | 영천시 시설관리공단 | 2026-12-04 14:00:00 | 45,214,000원 |
 | [2027년 화성시어린이문화센터 시설, 경비, 환경미화 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858389&bidPbancOrd=001) | 화성시어린이문화센터 | 2026-12-04 14:00:00 | 621,948,182원 |
 | [2027년 강북농수산물검사소 청사보안 경비시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879541&bidPbancOrd=000) | 서울특별시 보건환경연구원 | 2026-12-04 16:00:00 | 4,145,455원 |
-| [2027년~2028년도 김해문화의전당 경비관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861760&bidPbancOrd=000) | (재)김해문화관광재단 김해문화의전당 | 2026-12-07 10:00:00 | 521,280,000원 |
-| [김해가야테마파크 경비관리용역(2027~2028년)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861581&bidPbancOrd=000) | (재)김해문화관광재단 김해가야테마파크 | 2026-12-07 10:00:00 | 295,692,000원 |
-| [2027~2028년 클레이아크김해 경비관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861923&bidPbancOrd=000) | (재)김해문화관광재단 클레이아크 김해 | 2026-12-07 10:00:00 | 163,291,073원 |
-| [용유복합커뮤니티센터  2027년 건물관리 및 청소관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860180&bidPbancOrd=000) | 인천광역시 영종구 | 2026-12-07 10:00:00 | 96,730,000원 |
-| [김해서부문화센터 경비관리용역(2027-2028년)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861859&bidPbancOrd=000) | (재)김해문화관광재단 김해서부문화센터 | 2026-12-07 10:00:00 | 251,454,545원 |
-| [2027년 손양면사무소 청사 청소 용역 소액수의 전자견적 제출안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862244&bidPbancOrd=000) | 강원특별자치도 양양군 손양면 | 2026-12-07 10:00:00 | 48,621,818원 |
+| [2027년 서울공예박물관 어린이박물관 놀이공간 및 체험물 소독청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880769&bidPbancOrd=000) | 서울특별시 서울공예박물관 | 2026-12-04 18:00:00 | 33,636,364원 |
 | [달성군 달성이룸캠프 청사관리(시설물, 청소) 용역(2027년~2028년)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863982&bidPbancOrd=000) | 대구광역시 달성군 | 2026-12-07 10:00:00 | 558,916,364원 |
 | [달성군 교육문화복지센터 청사관리(시설물, 청소) 용역(2027년~2028년)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863980&bidPbancOrd=000) | 대구광역시 달성군 | 2026-12-07 10:00:00 | 1,146,218,182원 |
 | [2027년 송이밸리자연휴양림 야간시설 관리 용역 소액수의 견적 제출안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866246&bidPbancOrd=000) | 강원특별자치도 양양군 | 2026-12-07 10:00:00 | 67,720,909원 |
@@ -979,6 +962,7 @@
 | [2027년 경비·보안관리 용역 입찰_PA202602927](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870678&bidPbancOrd=000) | 서울대학교산학협력단 | 2026-12-07 10:00:00 | 194,712,727원 |
 | [2027년 경비·보안관리 용역 입찰_PA202602927](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870678&bidPbancOrd=001) | 서울대학교산학협력단 | 2026-12-07 10:00:00 | 194,712,727원 |
 | [2027~2028년 광양시 금호건강생활지원센터 청소 용역(입찰대행)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871176&bidPbancOrd=000) | 전남광주통합특별시 광양시 | 2026-12-07 10:00:00 | 29,104,245원 |
+| [김해가야테마파크 경비관리용역(2027~2028년)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861581&bidPbancOrd=001) | (재)김해문화관광재단 김해가야테마파크 | 2026-12-07 10:00:00 | 295,692,000원 |
 | [[형석고] 2027. 학교 유인경비 위탁 용역 소액수의 전자견적 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868496&bidPbancOrd=000) | 충청북도교육청 형석고등학교 | 2026-12-07 11:00:00 | 38,254,545원 |
 | [ 2027년 공중화장실(2개소) 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867356&bidPbancOrd=000) | 충청북도 영동군 | 2026-12-07 12:00:00 | 29,090,909원 |
 | [성남중앙지하도상가 청소관리·시설경비 외주 용역 입찰 공고(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860748&bidPbancOrd=000) | 성남도시개발공사 | 2026-12-07 12:00:00 | 3,271,345,455원 |
@@ -1003,22 +987,6 @@
 | [2027~2028년도 송파책박물관 청소용역(장기계속)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870505&bidPbancOrd=000) | 서울특별시 송파구 | 2026-12-07 15:00:00 | 174,348,181원 |
 | [2027~2028년도 송파책박물관 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870505&bidPbancOrd=001) | 서울특별시 송파구 | 2026-12-07 15:00:00 | 174,348,181원 |
 | [2027년 디지털미디어 피해 청소년 회복 지원](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872412&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-07 15:00:00 | 1,759,090,909원 |
-| [삼성 후원 청소년 멘토링 해외봉사활동 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861010&bidPbancOrd=000) | 대한적십자사 경상남도지사 | 2026-12-08 10:00:00 | 100,000,000원 |
-| [한국과학기술연구원 체육시설 관리용역계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861900&bidPbancOrd=000) | 한국과학기술연구원 | 2026-12-08 10:00:00 | 51,754,545원 |
-| [2027년 구미코 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859699&bidPbancOrd=000) | (재)구미전자정보기술원 | 2026-12-08 10:00:00 | 359,045,455원 |
-| [2027년 구미코 청소, 경비용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860115&bidPbancOrd=000) | (재)구미전자정보기술원 | 2026-12-08 10:00:00 | 279,298,182원 |
-| [2027년도 이천시농업기술센터청사 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861306&bidPbancOrd=000) | 경기도 이천시 농업기술센터 | 2026-12-08 10:00:00 | 174,380,000원 |
-| [김해가야테마파크 등 청소관리용역(2027~2028년)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861531&bidPbancOrd=000) | (재)김해문화관광재단 김해가야테마파크 | 2026-12-08 10:00:00 | 816,061,964원 |
-| [2027년~2028년도 김해문화의전당 청소관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861909&bidPbancOrd=000) | (재)김해문화관광재단 김해문화의전당 | 2026-12-08 10:00:00 | 1,294,549,964원 |
-| [2027~2028년 클레이아크김해 청소관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861807&bidPbancOrd=000) | (재)김해문화관광재단 클레이아크 김해 | 2026-12-08 10:00:00 | 381,809,655원 |
-| [김해서부문화센터 청소관리용역(27년~28년)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861591&bidPbancOrd=000) | (재)김해문화관광재단 김해서부문화센터 | 2026-12-08 10:00:00 | 839,400,000원 |
-| [김해시립김영원미술관 청소관리 용역(2027-2028년)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861914&bidPbancOrd=000) | (재)김해문화관광재단 김해시립김영원미술관 | 2026-12-08 10:00:00 | 133,889,091원 |
-| [2027년 국립소방연구원 방호(경비) 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862313&bidPbancOrd=000) | 조달청 대전지방조달청 | 2026-12-08 10:00:00 | 139,066,364원 |
-| [2027년 국립소방연구원 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862196&bidPbancOrd=000) | 조달청 대전지방조달청 | 2026-12-08 10:00:00 | 552,254,545원 |
-| [2027년 국립소방연구원 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861971&bidPbancOrd=000) | 조달청 대전지방조달청 | 2026-12-08 10:00:00 | 160,393,636원 |
-| [2027년 경기도교육청남부연수원 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842783&bidPbancOrd=000) | 경기도교육청 경기도교육청남부연수원 | 2026-12-08 10:00:00 | 766,347,273원 |
-| [2027년~2028년도 김해문화의전당 청소관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861909&bidPbancOrd=001) | (재)김해문화관광재단 김해문화의전당 | 2026-12-08 10:00:00 | 1,294,549,964원 |
-| [2027년~2028년도 김해문화의전당 청소관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861909&bidPbancOrd=002) | (재)김해문화관광재단 김해문화의전당 | 2026-12-08 10:00:00 | 1,294,549,964원 |
 | [2027년 반월도서관 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862199&bidPbancOrd=000) | 경기도 안산시 | 2026-12-08 10:00:00 | 100,970,000원 |
 | [2027년 수암도서관 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863378&bidPbancOrd=000) | 경기도 안산시 | 2026-12-08 10:00:00 | 100,970,000원 |
 | [’27년 가락시장 및 양곡시장 방역용역 연간 단가계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861845&bidPbancOrd=000) | 서울특별시농수산식품공사 | 2026-12-08 10:00:00 | 195,064,000원 |
@@ -1139,8 +1107,6 @@
 | [2027년 김포한강신도시 금빛수로 공원녹지 청소 및 관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871727&bidPbancOrd=000) | 경기도 김포시 | 2026-12-08 12:00:00 | 252,000,000원 |
 | [2027년 구래동 공원녹지 청소 및 관리용역(문화의 거리)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871736&bidPbancOrd=000) | 경기도 김포시 | 2026-12-08 12:00:00 | 154,540,000원 |
 | [2027년 산림휴양시설 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871781&bidPbancOrd=000) | 경기도 김포시 | 2026-12-08 12:00:00 | 209,090,909원 |
-| [2027년 한국소리문화의전당 시설관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859118&bidPbancOrd=001) | 한국소리문화의전당 수탁운영학교법인 우석학원 | 2026-12-08 14:00:00 | 459,950,909원 |
-| [2027년 한국소리문화의전당 미화(조경포함)청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859362&bidPbancOrd=001) | 한국소리문화의전당 수탁운영학교법인 우석학원 | 2026-12-08 14:00:00 | 510,714,545원 |
 | [2027년 첨단해양R&D센터 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861773&bidPbancOrd=000) | 재단법인 포항테크노파크 | 2026-12-08 14:00:00 | 237,200,000원 |
 | [2027년 포항융합기술산업지구 5개동 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861825&bidPbancOrd=000) | 재단법인 포항테크노파크 | 2026-12-08 14:00:00 | 299,918,182원 |
 | [경기도교육청 북부청사 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861506&bidPbancOrd=000) | 경기도교육청 | 2026-12-08 14:00:00 | 1,209,780,000원 |
@@ -1168,13 +1134,10 @@
 | [2027년 (재)고양시청소년재단 토당청소년수련관 청소년방과후아카데미 위탁급식 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866212&bidPbancOrd=000) | 재단법인 고양시청소년재단 | 2026-12-08 16:00:00 | 38,181,818원 |
 | [2027년 (재)고양시청소년재단 성사청소년문화의집 청소년방과후아카데미 위탁급식 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866449&bidPbancOrd=000) | 재단법인 고양시청소년재단 | 2026-12-08 16:00:00 | 38,181,818원 |
 | [2027년 (재)고양시청소년재단 일산서구청소년수련관 청소년방과후아카데미 위탁급식 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866502&bidPbancOrd=000) | 재단법인 고양시청소년재단 | 2026-12-08 16:00:00 | 38,181,818원 |
-| [2027년 공원 화장실 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859628&bidPbancOrd=000) | 인천광역시 제물포구 | 2026-12-08 17:00:00 | 388,680,000원 |
 | [2027년 한국소리문화의전당 미화(조경포함)청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859362&bidPbancOrd=002) | 한국소리문화의전당 수탁운영학교법인 우석학원 | 2026-12-08 17:00:00 | 510,714,545원 |
 | [2027년 영통종합사회복지관 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849474&bidPbancOrd=000) | 영통종합사회복지관 | 2026-12-08 17:00:00 | 358,919,000원 |
 | [2027년 한국소리문화의전당 미화(조경포함)청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859362&bidPbancOrd=003) | 한국소리문화의전당 수탁운영학교법인 우석학원 | 2026-12-08 17:00:00 | 510,714,545원 |
 | [2027년 연수구청소년센터 시설관리 및 환경미화 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864198&bidPbancOrd=000) | 재단법인 연수구청소년재단 | 2026-12-08 18:00:00 | 489,110,000원 |
-| [2027년 바이오공정 인력양성센터 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860422&bidPbancOrd=000) | 조달청 인천지방조달청 | 2026-12-09 10:00:00 | 230,433,436원 |
-| [2027년 학생체육관 강서분관 청소 및 시설관리(제3섹터) 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862311&bidPbancOrd=000) | 서울특별시교육청 서울특별시학생체육관 | 2026-12-09 10:00:00 | 168,492,180원 |
 | [2027 ~ 2028년 울산도서관 청사경비 용역(장기계속계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864166&bidPbancOrd=000) | 울산광역시 | 2026-12-09 10:00:00 | 236,112,000원 |
 | [2027년 백범김구기념관 시설 용역 (청소, 경비)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866003&bidPbancOrd=000) | 사단법인 백범김구선생기념사업협회 | 2026-12-09 10:00:00 | 451,818,182원 |
 | [2027~2028년 서울특별시교육청 청사 미화경비용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858222&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-09 10:00:00 | 2,846,356,364원 |
@@ -1272,6 +1235,7 @@
 | [2027년도 국립강원전문과학관 미화·방호 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863937&bidPbancOrd=001) | 조달청 강원지방조달청 | 2026-12-09 10:00:00 | 318,181,818원 |
 | [2027년 환경사업소 청소관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878231&bidPbancOrd=000) | 경기도 과천시 | 2026-12-09 10:00:00 | 31,806,364원 |
 | [2027년 맑은물사업소 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878316&bidPbancOrd=000) | 경기도 과천시 | 2026-12-09 10:00:00 | 85,195,636원 |
+| [2027년 고양시일산노인종합복지관 청소용역업체 입찰공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871132&bidPbancOrd=001) | 일산노인종합복지관 | 2026-12-09 10:00:00 | 79,562,694원 |
 | [2027~2028년 상주국민체육센터 청소용역(장기계속계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878875&bidPbancOrd=000) | 경상북도 상주시 | 2026-12-09 10:10:00 | 97,254,545원 |
 | [2027~2028년 병성천 파크골프장 화장실 청소용역(장기계속계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878886&bidPbancOrd=000) | 경상북도 상주시 | 2026-12-09 10:10:00 | 35,436,364원 |
 | [2027~2028년 국토종주 자전거길 화장실 및 쉼터 청소용역(장기계속)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878890&bidPbancOrd=000) | 경상북도 상주시 | 2026-12-09 10:10:00 | 31,581,818원 |
@@ -1372,6 +1336,17 @@
 | [2027~2028년 3·15의거 발원지 기념관 청소 용역(장기계속)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870376&bidPbancOrd=000) | 창원시 문화시설사업소 | 2026-12-10 10:00:00 | 44,872,727원 |
 | [2027년 구청사 보안요원 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879604&bidPbancOrd=000) | 부산광역시 강서구 | 2026-12-10 10:00:00 | 80,578,473원 |
 | [2027년 구리도시공사 시설관리처 전기안전관리대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876965&bidPbancOrd=000) | 구리도시공사 | 2026-12-10 10:00:00 | 74,793,600원 |
+| [2027년 만덕도서관 청소 용역[단가계약]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877171&bidPbancOrd=000) | 부산광역시 북구 | 2026-12-10 10:00:00 | 99,490,909원 |
+| [2027년 완주군보건소 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880323&bidPbancOrd=000) | 전북특별자치도 완주군 | 2026-12-10 10:00:00 | 134,890,000원 |
+| [(긴급) 2027~2028년 강남구청 인터넷수능방송 청사 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880336&bidPbancOrd=000) | 서울특별시 강남구 | 2026-12-10 10:00:00 | 98,518,182원 |
+| [2027년 완주군 청사 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880362&bidPbancOrd=000) | 전북특별자치도 완주군 | 2026-12-10 10:00:00 | 315,560,000원 |
+| [2027년 완주군 콩쥐팥쥐도서관 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880520&bidPbancOrd=000) | 전북특별자치도 완주군 | 2026-12-10 10:00:00 | 102,720,000원 |
+| [2027년 청주시청 무인경비시스템 관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880528&bidPbancOrd=000) | 충청북도 청주시 | 2026-12-10 10:00:00 | 35,160,000원 |
+| [2027년 농업기술센터 청사 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880606&bidPbancOrd=000) | 전북특별자치도 완주군 | 2026-12-10 10:00:00 | 62,837,273원 |
+| [2027년 완주군 대한민국술테마박물관 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880705&bidPbancOrd=000) | 전북특별자치도 완주군 | 2026-12-10 10:00:00 | 86,136,364원 |
+| [2027년 완주군 근로자종합복지관 청소용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880748&bidPbancOrd=000) | 전북특별자치도 완주군 | 2026-12-10 10:00:00 | 79,236,364원 |
+| [2027년 전북특별자치도 근로자종합복지관 청소용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880760&bidPbancOrd=000) | 전북특별자치도 완주군 | 2026-12-10 10:00:00 | 79,954,545원 |
+| [2027~2028년 강남구 웰에이징센터 미화(청소) 용역(장기계속계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879467&bidPbancOrd=000) | 서울특별시 강남구 보건소 | 2026-12-10 10:00:00 | 76,249,682원 |
 | [2027년 강화군시설관리공단(청소년방화구하카데미 귀가차량 운행) 업무대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871094&bidPbancOrd=000) | 강화군시설관리공단 | 2026-12-10 11:00:00 | 29,454,545원 |
 | [2027년  청소년방과후아카데미 외부운반 위탁급식 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871253&bidPbancOrd=000) | 강화군시설관리공단 | 2026-12-10 11:00:00 | 58,800,000원 |
 | [2027년 당진청소년방과후아카데미 등ㆍ하원 차량 버스  임차용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871382&bidPbancOrd=000) | 재단법인당진시청소년재단 | 2026-12-10 11:00:00 | 30,818,182원 |
@@ -1381,10 +1356,19 @@
 | [2027년  청소년방과후아카데미 외부운반 위탁급식 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874182&bidPbancOrd=000) | 강화군시설관리공단 | 2026-12-10 11:00:00 | 58,800,000원 |
 | [2027년 강화군시설관리공단(청소년방화구하카데미 귀가차량 운행) 업무대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871094&bidPbancOrd=001) | 강화군시설관리공단 | 2026-12-10 11:00:00 | 29,454,545원 |
 | [2027년 강화군 청소년방과후아카데미 귀가차량 운행 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877591&bidPbancOrd=000) | 강화군시설관리공단 | 2026-12-10 11:00:00 | 29,454,545원 |
+| [국민건강보험공단 본부 제2사옥 청소조경관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881083&bidPbancOrd=000) | 국민건강보험공단 | 2026-12-10 11:00:00 | 767,489,700원 |
 | [27년 달성군청소년센터 영어교실 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868438&bidPbancOrd=000) | 달성군청소년센터 | 2026-12-10 12:00:00 | 198,756,000원 |
 | [2027년도 국립대구청소년디딤센터 위탁용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863782&bidPbancOrd=000) | 조달청 대구지방조달청 | 2026-12-10 12:00:00 | 311,804,945원 |
 | [2027년 방문객센터 및 공중화장실 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879281&bidPbancOrd=000) | 충청남도 아산시 | 2026-12-10 12:00:00 | 49,278,182원 |
-| [2027년 경상북도청소년수련원 청사 환경관리 및 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862482&bidPbancOrd=000) | 재단법인 경북행복재단（경상북도청소년수련원） | 2026-12-10 14:00:00 | 235,884,545원 |
+| [2027년 철도하부공간 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880935&bidPbancOrd=000) | 충청남도 아산시 | 2026-12-10 12:00:00 | 93,580,000원 |
+| [2027년 철도하부공간 비둘기 배설물 물청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880976&bidPbancOrd=000) | 충청남도 아산시 | 2026-12-10 12:00:00 | 45,408,182원 |
+| [2027년 군산예술의전당 청소대행용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881309&bidPbancOrd=000) | 전북특별자치도 군산시 | 2026-12-10 12:00:00 | 186,300,000원 |
+| [2027~2028년 전통시장지원센터 청소 용역(장기계속 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880973&bidPbancOrd=000) | 울산광역시 | 2026-12-10 12:00:00 | 57,840,000원 |
+| [2027년 노면청소차 폐토사 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880451&bidPbancOrd=000) | 경기도 김포시 | 2026-12-10 12:00:00 | 238,000,000원 |
+| [2027년도 안동시의회 청사 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879531&bidPbancOrd=000) | 경상북도 안동시 의회사무국 | 2026-12-10 12:00:00 | 81,392,225원 |
+| [2027~2028년 광양시 광영건강생활지원센터 청소 용역(입찰대행)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881713&bidPbancOrd=000) | 전남광주통합특별시 광양시 | 2026-12-10 12:00:00 | 30,847,718원 |
+| [2027~2028년 광양시 골약건강생활지원센터 청소 용역(입찰대행)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881717&bidPbancOrd=000) | 전남광주통합특별시 광양시 | 2026-12-10 12:00:00 | 28,915,400원 |
+| [2027~2028년 중마통합보건지소 청사 청소 용역(입찰대행)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881720&bidPbancOrd=000) | 전남광주통합특별시 광양시 | 2026-12-10 12:00:00 | 60,223,173원 |
 | [2027년 (재)도봉문화재단 평화문화진지 경비 및 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868240&bidPbancOrd=000) | 재단법인 도봉문화재단 | 2026-12-10 14:00:00 | 175,824,456원 |
 | [2027년 김포시중봉청소년수련관 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873138&bidPbancOrd=000) | 재단법인김포시청소년재단 | 2026-12-10 14:00:00 | 151,363,636원 |
 | [2027년 부천문화재단 미화·경비 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874339&bidPbancOrd=000) | (재)부천문화재단 | 2026-12-10 14:00:00 | 863,096,364원 |
@@ -1394,11 +1378,17 @@
 | [2027년 강원감영 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878888&bidPbancOrd=000) | 강원특별자치도 원주시 | 2026-12-10 14:00:00 | 52,438,182원 |
 | [2027년 법천사지 유적전시관 유인경비용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878899&bidPbancOrd=000) | 강원특별자치도 원주시 | 2026-12-10 14:00:00 | 86,981,818원 |
 | [2027년~2029년도 (재)용인문화재단 시설 무인경비시스템 및 근태관리시스템 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879556&bidPbancOrd=000) | 재단법인 용인문화재단 | 2026-12-10 14:00:00 | 95,724,000원 |
+| [2027년 개방화장실 방역소독 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881153&bidPbancOrd=000) | 경기도 군포시 | 2026-12-10 14:00:00 | 49,936,000원 |
+| [2027년 청소시설물 방역 및 소독 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878138&bidPbancOrd=000) | 서울특별시 용산구 | 2026-12-10 14:00:00 | 34,730,000원 |
+| [논산시 본청 청사 무인경비시스템 관리용역[장기계속]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881036&bidPbancOrd=000) | 충청남도 논산시 | 2026-12-10 14:00:00 | 65,454,545원 |
 | [2027년 광진문화재단 청소관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869555&bidPbancOrd=000) | (재)광진문화재단 | 2026-12-10 15:00:00 | 259,531,818원 |
 | [2027년 4.16생명안전교육원 시설관리 위탁용역 소액수의 견적제출 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876460&bidPbancOrd=000) | 경기도교육청 경기도교육청4.16생명안전교육원 | 2026-12-10 15:00:00 | 56,755,300원 |
+| [2027년 서초구육아종합지원센터 7개소 청소용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880129&bidPbancOrd=000) | 서초구육아종합지원센터 | 2026-12-10 15:00:00 | 104,600,400원 |
 | [2027~2028년 서울어울림체육센터 경비ㆍ미화 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872850&bidPbancOrd=000) | 서울어울림체육센터 | 2026-12-10 16:00:00 | 1,102,568,000원 |
+| [2027 장성군청소년수련관 청소년방과후아카데미 위탁 급식용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878628&bidPbancOrd=000) | 장성군청소년수련관 | 2026-12-10 16:00:00 | 52,800,000원 |
 | [2027년도 과천문화원 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866559&bidPbancOrd=000) | 과천문화원 | 2026-12-10 17:00:00 | 28,181,818원 |
 | [2027년 송림 동인천 지하보도 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863970&bidPbancOrd=000) | 인천광역시 제물포구 | 2026-12-10 17:00:00 | 137,650,000원 |
+| [2027년 제물포구 문화체육센터 청소용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878677&bidPbancOrd=000) | 인천광역시 제물포구 | 2026-12-10 17:00:00 | 369,000,000원 |
 | [2027년 AI 기반 아동·청소년 온라인 성착취 탐지·신고 시스템 운영 및 유지관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863011&bidPbancOrd=000) | 한국여성인권진흥원 | 2026-12-11 10:00:00 | 136,363,636원 |
 | [2027년 중부지방국세청 청사 안전요원 경비용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863723&bidPbancOrd=000) | 조달청 인천지방조달청 | 2026-12-11 10:00:00 | 848,634,822원 |
 | [2027년 운정다누림노인복지관 청소용역 입찰](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867724&bidPbancOrd=000) | 운정다누림노인복지관 | 2026-12-11 10:00:00 | 142,392,250원 |
@@ -1467,6 +1457,11 @@
 | [2027~2028년 상주제2국민체육센터 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878939&bidPbancOrd=000) | 경상북도 상주시 | 2026-12-11 10:00:00 | 116,545,455원 |
 | [2027~2028년 경북도서관 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878970&bidPbancOrd=000) | 경상북도 | 2026-12-11 10:00:00 | 850,069,100원 |
 | [2027년도 국립강원전문과학관 미화·방호 운영 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878274&bidPbancOrd=000) | 조달청 강원지방조달청 | 2026-12-11 10:00:00 | 318,181,818원 |
+| [2027년 완주군립 삼례도서관 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880543&bidPbancOrd=000) | 전북특별자치도 완주군 | 2026-12-11 10:00:00 | 23,770,000원 |
+| [2027년 완주군립 중앙도서관 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880580&bidPbancOrd=000) | 전북특별자치도 완주군 | 2026-12-11 10:00:00 | 85,280,000원 |
+| [2027년 국립박물관문화재단 환경미화용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875322&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-11 10:00:00 | 926,940,000원 |
+| [영인산자연휴양림 청소 및 침구류 관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874833&bidPbancOrd=001) | 아산시시설관리공단 | 2026-12-11 10:00:00 | 957,320,000원 |
+| [목포시청소년수련원 기능보강사업 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880242&bidPbancOrd=000) | 전남광주통합특별시 목포시 | 2026-12-11 10:00:00 | 43,265,000원 |
 | [2027~2028년 상주제2국민체육센터 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874467&bidPbancOrd=000) | 경상북도 상주시 | 2026-12-11 10:10:00 | 116,545,455원 |
 | [2027~2028년 상주제2국민체육센터 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874467&bidPbancOrd=001) | 경상북도 상주시 | 2026-12-11 10:10:00 | 116,545,455원 |
 | [2027년도 동덕여자중‧고등학교 인력수급(청소, 급식) 용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867712&bidPbancOrd=000) | 서울특별시교육청 동덕여자고등학교 | 2026-12-11 11:00:00 | 187,393,345원 |
@@ -1502,15 +1497,22 @@
 | [2027년 고양시덕양노인종합복지관 청소용역 입찰 공고(일반)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878658&bidPbancOrd=000) | 덕양노인종합복지관 | 2026-12-14 10:00:00 | 158,068,580원 |
 | [2027년도  국정단 파견 근무지 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879336&bidPbancOrd=000) | 국방부 한국국방연구원 | 2026-12-14 10:00:00 | 21,654,545원 |
 | [2027~2028년 강남구함께나눔센터 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879453&bidPbancOrd=000) | 서울특별시 강남구 | 2026-12-14 10:00:00 | 510,484,545원 |
+| [김해가야테마파크 경비관리용역(2027~2028년)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880548&bidPbancOrd=000) | (재)김해문화관광재단 김해가야테마파크 | 2026-12-14 10:00:00 | 295,692,000원 |
+| [2027~2028년 강남구 보훈회관 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880729&bidPbancOrd=000) | 서울특별시 강남구 | 2026-12-14 10:00:00 | 107,251,818원 |
+| [2027년 해양생태과학관 전시생물 및 시설관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880659&bidPbancOrd=000) | 경기도 시흥시 | 2026-12-14 10:00:00 | 691,440,709원 |
 | [2026년 삼성 후원 청소년 멘토링 해외봉사활동 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875542&bidPbancOrd=000) | 대한적십자사 경상북도지사 | 2026-12-14 11:00:00 | 101,727,273원 |
+| [2027년 시립수서청소년센터 방과후아카데미 위탁급식 단가계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880082&bidPbancOrd=000) | 시립수서청소년센터 | 2026-12-14 12:00:00 | 5,000원 |
 | [2027년 부천소사경찰서 지구대 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868054&bidPbancOrd=000) | 경찰청 경기도남부경찰청 부천소사경찰서 | 2026-12-14 14:00:00 | 21,208,818원 |
 | [2027년 부천소사경찰서 지구대 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868054&bidPbancOrd=001) | 경찰청 경기도남부경찰청 부천소사경찰서 | 2026-12-14 14:00:00 | 21,208,818원 |
 | [2027년 부천소사경찰서 지구대 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868054&bidPbancOrd=002) | 경찰청 경기도남부경찰청 부천소사경찰서 | 2026-12-14 14:00:00 | 21,208,818원 |
 | [2027년 부천소사경찰서 지구대 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868054&bidPbancOrd=003) | 경찰청 경기도남부경찰청 부천소사경찰서 | 2026-12-14 14:00:00 | 21,208,818원 |
 | [2027년도 부천소사경찰서 지구대 3개소 청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875598&bidPbancOrd=000) | 경찰청 경기도남부경찰청 부천소사경찰서 | 2026-12-14 14:00:00 | 21,217,909원 |
 | [2027년 보령시시설관리공단 공공하수도 잉여슬러지 수집·운반 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877649&bidPbancOrd=000) | 보령시시설관리공단 | 2026-12-14 14:00:00 | 178,728,000원 |
+| [2027년 영통종합사회복지관 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880055&bidPbancOrd=000) | 영통종합사회복지관 | 2026-12-14 14:00:00 | 326,290,000원 |
+| [2027년 영통종합사회복지관 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880055&bidPbancOrd=001) | 영통종합사회복지관 | 2026-12-14 14:00:00 | 326,290,000원 |
 | [2027년 안동국제컨벤션센터 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875582&bidPbancOrd=000) | (재)한국정신문화재단 | 2026-12-14 15:00:00 | 177,572,618원 |
 | [2027년 한국문화테마파크 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875658&bidPbancOrd=000) | (재)한국정신문화재단 | 2026-12-14 15:00:00 | 177,572,618원 |
+| [2027년 영통종합사회복지관 청소 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880478&bidPbancOrd=000) | 영통종합사회복지관 | 2026-12-14 15:00:00 | 326,290,000원 |
 | [울릉경비대 해안경계 과학화시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868775&bidPbancOrd=000) | 조달청 대구지방조달청 | 2026-12-15 10:00:00 | 200,000,000원 |
 | [2027년 조선왕릉서부지구 종합경비시스템 유지보수 위탁 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872901&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-15 10:00:00 | 394,390,909원 |
 | [2027~2029년 승강기인재개발원 청소 관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874342&bidPbancOrd=000) | 한국승강기안전공단 | 2026-12-15 10:00:00 | 399,360,000원 |
@@ -1521,9 +1523,23 @@
 | [[재공고] 2027년 부산광역시 남구시설관리공단 셔틀버스 운행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875440&bidPbancOrd=000) | 부산광역시남구시설관리공단 | 2026-12-15 10:00:00 | 788,269,491원 |
 | [2027년 군산해양경찰서 경비함정 예산 사용 용역 단가계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878063&bidPbancOrd=000) | 해양경찰청 서해지방해양경찰청 군산해양경찰서 | 2026-12-15 10:00:00 | 1,358,589원 |
 | [2027년 군산해양경찰서 경비함정 예산 사용 용역 단가계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878063&bidPbancOrd=001) | 해양경찰청 서해지방해양경찰청 군산해양경찰서 | 2026-12-15 10:00:00 | 1,358,589원 |
+| [2027년 군산해양경찰서 경비함정 예산 사용 용역 단가계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878063&bidPbancOrd=002) | 해양경찰청 서해지방해양경찰청 군산해양경찰서 | 2026-12-15 10:00:00 | 1,358,589원 |
+| [2027년도 진형중고등학교 시설관리, 청소(미화) 전자입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880695&bidPbancOrd=000) | 서울특별시교육청 학력인정진형중고등학교 | 2026-12-15 10:00:00 | 72,831,818원 |
 | [2027년 삼성 후원 청소년 멘토링 해외봉사활동](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872489&bidPbancOrd=000) | 대한적십자사 전남광주통합특별시지사 | 2026-12-15 12:00:00 | 72,727,273원 |
+| [2027~2028년 성남시청소년청년재단 셔틀버스 임차 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879843&bidPbancOrd=000) | 재단법인성남시청소년청년재단 | 2026-12-15 14:00:00 | 1,636,749,091원 |
+| [2027년~2028년 수정유스센터 시설관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879917&bidPbancOrd=000) | 재단법인성남시청소년청년재단 | 2026-12-15 14:00:00 | 2,684,660,000원 |
+| [2027년~2028년 중원유스센터 시설관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879961&bidPbancOrd=000) | 재단법인성남시청소년청년재단 | 2026-12-15 14:00:00 | 2,483,341,818원 |
+| [2027년~2028년 서현유스센터 시설관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879976&bidPbancOrd=000) | 재단법인성남시청소년청년재단 | 2026-12-15 14:00:00 | 931,258,182원 |
+| [2027년~2028년 정자유스센터 시설관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879995&bidPbancOrd=000) | 재단법인성남시청소년청년재단 | 2026-12-15 14:00:00 | 1,041,894,545원 |
+| [2027년~2028년 판교유스센터 시설관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880024&bidPbancOrd=000) | 재단법인성남시청소년청년재단 | 2026-12-15 14:00:00 | 2,256,267,273원 |
+| [2027년~2028년 야탑유스센터 시설관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880061&bidPbancOrd=000) | 재단법인성남시청소년청년재단 | 2026-12-15 14:00:00 | 2,371,860,000원 |
+| [2027년~2028년 은행유스센터 시설관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880111&bidPbancOrd=000) | 재단법인성남시청소년청년재단 | 2026-12-15 14:00:00 | 348,914,545원 |
+| [2027년 보령시시설관리공단 환경오염물질 측정대행용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881824&bidPbancOrd=000) | 보령시시설관리공단 | 2026-12-15 14:00:00 | 155,274,840원 |
 | [2027 전북특별자치도체육회관 시설관리 용역업체 입찰 공고계획(안)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877227&bidPbancOrd=000) | 전북특별자치도체육회 | 2026-12-15 15:00:00 | 721,636,364원 |
+| [2027년~2028년 국립청주해양과학관 환경미화 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880054&bidPbancOrd=000) | 국립청주해양과학관 | 2026-12-15 15:00:00 | 713,272,727원 |
+| [2027년~2028년 국립청주해양과학관 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880533&bidPbancOrd=000) | 국립청주해양과학관 | 2026-12-15 15:00:00 | 433,272,727원 |
 | [(학)서울예술학원 예원메디컬빌딩 인력경비 및 청소 용역  전자입찰 긴급 공고문](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865778&bidPbancOrd=000) | 학교법인 서울예술학원 | 2026-12-15 16:00:00 | 101,850,147원 |
+| [2027년 청소용역업체 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877226&bidPbancOrd=001) | 고양시덕양행신종합사회복지관 | 2026-12-16 15:00:00 | 233,671,800원 |
 | [중랑물재생센터 총인처리시설 관리대행](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875512&bidPbancOrd=000) | 서울특별시 | 2026-12-16 16:00:00 | 3,783,089,091원 |
 | [종로청소년센터 저류조 설치 기본 및 실시설계 용역(장기계속)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870736&bidPbancOrd=000) | 서울특별시 | 2026-12-21 12:00:00 | 1,282,754,545원 |
 | [2027년 충북테크노파크 통합 시설관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863388&bidPbancOrd=000) | 조달청 | 2026-12-22 10:00:00 | 2,899,163,636원 |
@@ -1542,18 +1558,18 @@
 | [한국금형센터 시설관리용역(경비, 청소 포함)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875448&bidPbancOrd=000) | 한국기계산업진흥회 | - | 303,636,364원 |
 | [2027년 (재)경상북도경제진흥원 시설관리·경비·청소 용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875480&bidPbancOrd=000) | 재단법인 경상북도경제진흥원 | - | 268,418,182원 |
 | [2027년 (재)경상북도경제진흥원 시설관리·경비·청소 용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875480&bidPbancOrd=001) | 재단법인 경상북도경제진흥원 | - | 268,418,182원 |
-| [영동 청소년 꿈둥지 조성사업 설계공모](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867638&bidPbancOrd=000) | 충청북도 영동군 | - | 146,496,364원 |
-| [시립하이서울유스호스텔 2027년도 객실관리 및 미화,경비 용역 재공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872668&bidPbancOrd=000) | 시립하이서울유스호스텔 | - | 570,756,000원 |
 | [기장군 소규모공공하수처리시설 관리대행용역(긴급_협상)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875838&bidPbancOrd=000) | 부산광역시 기장군 | - | 636,363,636원 |
 | [2027년 BPU 글로벌 센터  건물ㆍ주차ㆍ미화관리원 위탁관리 용역업체 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877864&bidPbancOrd=000) | 부산장신대학교 | - | 109,090,909원 |
+| [영동 청소년 꿈둥지 조성사업 설계공모](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867638&bidPbancOrd=000) | 충청북도 영동군 | - | 146,496,364원 |
+| [시립하이서울유스호스텔 2027년도 객실관리 및 미화,경비 용역 재공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872668&bidPbancOrd=000) | 시립하이서울유스호스텔 | - | 570,756,000원 |
 | [금융보안원 죽전본원 특수경비 용역 업체 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859078&bidPbancOrd=001) | 사단법인 금융보안원 | - | 751,050,000원 |
+| [한국섬유개발연구원 청소 경비 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881024&bidPbancOrd=000) | 한국섬유개발연구원 | - | 195,323,280원 |
+| [삼성중 2027학년도 시설물관리용역. 청소용역. 당직용역업체 선정을 위한 제안서 등 제출 공고 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881313&bidPbancOrd=000) | 서울특별시동작교육청 삼성중학교 | - | 179,241,973원 |
 
-## 건설·설계·감리 (752건)
+## 건설·설계·감리 (773건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
-| [남부권산불방지센터 청사 리모델링 사업(건축) 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862014&bidPbancOrd=000) | 산림청 남부권산불방지센터 | 2026-11-27 18:00:00 | 11,038,090원 |
-| [남부권산불방지센터 청사 리모델링 사업(전기) 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862117&bidPbancOrd=000) | 산림청 남부권산불방지센터 | 2026-11-27 18:00:00 | 2,545,455원 |
 | [이천시 하수관로(이천처리구역) 정비공사 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863518&bidPbancOrd=000) | 경기도 이천시 | 2026-11-30 11:00:00 | 49,309,091원 |
 | [이천시 하수관로(이천외1개소처리구역) 정비공사 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863558&bidPbancOrd=000) | 경기도 이천시 | 2026-11-30 11:00:00 | 49,445,455원 |
 | [이천시 하수관로(장호원처리구역) 정비공사 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863562&bidPbancOrd=000) | 경기도 이천시 | 2026-11-30 11:00:00 | 49,309,091원 |
@@ -1573,13 +1589,11 @@
 | [(계속비)대전대화초 교사동 석면철거공사 석면감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868493&bidPbancOrd=000) | 대전광역시교육청 대전광역시동부교육지원청 | 2026-12-01 16:00:00 | 4,230,000원 |
 | [대전원앙초 외부석면 해체공사 석면감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869607&bidPbancOrd=000) | 대전광역시교육청 대전광역시서부교육지원청 | 2026-12-01 16:30:00 | 8,260,000원 |
 | [2026년 제주권역 2차 연근해어장 생산성 개선 지원사업 기본조사 및 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869991&bidPbancOrd=000) | 한국어촌어항공단 | 2026-12-01 17:30:00 | 17,272,727원 |
-| [산북면 이곡리 배수관 확장공사 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857309&bidPbancOrd=001) | 경상북도 문경시 상하수도사업소 | 2026-12-02 10:00:00 | 40,818,182원 |
 | [지보(마전리) 원학 농업용수 이용시설 설치 외 4개소 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856954&bidPbancOrd=001) | 경상북도 예천군 | 2026-12-02 10:00:00 | 42,000,000원 |
 | [예천 왕신리(왕신들) 기계화경작로 재포장 외 3개소 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856974&bidPbancOrd=001) | 경상북도 예천군 | 2026-12-02 10:00:00 | 23,363,636원 |
 | [남이천IC~원두간 전기공사 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871987&bidPbancOrd=000) | 경기도 이천시 | 2026-12-02 11:00:00 | 49,287,273원 |
 | [가격입찰공고-인천광역시 스마트 하수도 시스템  구축 감리 용역[사업수행능력평가(PQ) 결과 반영]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849914&bidPbancOrd=001) | 인천광역시 환경국 하수과 | 2026-12-02 12:00:00 | 987,272,727원 |
 | [2026년 하반기 소나무재선충병(3차) 방제사업 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872573&bidPbancOrd=000) | 산림청 동부지방산림청 정선국유림관리소 | 2026-12-02 12:00:00 | 3,048,182원 |
-| [주택건설공사 감리자(건축) 모집 공고(자양 현대한창 가로주택정비사업)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850708&bidPbancOrd=001) | 서울특별시 광진구 | 2026-12-02 14:00:00 | 769,422,930원 |
 | [대전관저중 석면철거공사 석면감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871931&bidPbancOrd=000) | 대전광역시교육청 대전광역시서부교육지원청 | 2026-12-02 14:00:00 | 8,970,000원 |
 | [한국형 은퇴자 공동마을 조성사업(프리뷰 양구살이) 현황측량 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872174&bidPbancOrd=000) | 한국농어촌공사 강원지역본부 홍천.춘천지사 | 2026-12-02 14:00:00 | 19,136,364원 |
 | [이천시 시내권 인도정비공사 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872542&bidPbancOrd=000) | 경기도 이천시 | 2026-12-02 14:00:00 | 49,809,091원 |
@@ -1589,38 +1603,7 @@
 | [`27~`28년 팔공산국립공원 자연관찰로 조성사업 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871594&bidPbancOrd=000) | 국립공원공단 팔공산국립공원동부사무소 | 2026-12-02 15:30:00 | 50,000,000원 |
 | [2027년 숲가꾸기사업 실시설계 용역(자원 4차)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873099&bidPbancOrd=000) | 산림청 동부지방산림청 평창국유림관리소 | 2026-12-02 16:00:00 | 17,761,818원 |
 | [`27~`28년 팔공산국립공원 탐방로 조성사업 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871588&bidPbancOrd=000) | 국립공원공단 팔공산국립공원동부사무소 | 2026-12-02 17:00:00 | 50,000,000원 |
-| [로봇드론지원센터 시험동 구축 신축공사 건물폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862621&bidPbancOrd=000) | 재단법인 대전테크노파크 | 2026-12-03 10:00:00 | 39,154,951원 |
-| [2026년 하반기 분당구 도로유지관리 보수공사(1구역) 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862221&bidPbancOrd=000) | 경기도 성남시 분당구 | 2026-12-03 10:00:00 | 85,774,545원 |
-| [로봇드론지원센터 시험동 구축 신축공사 건물폐기물 운반용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862699&bidPbancOrd=000) | 재단법인 대전테크노파크 | 2026-12-03 10:00:00 | 20,208,404원 |
-| [동래구 충렬대로 미남교차로 일원 포장보수공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862693&bidPbancOrd=000) | 부산광역시 건설안전시험사업소 | 2026-12-03 10:00:00 | 35,854,545원 |
-| [2026년 하반기 분당구 도로유지관리 보수공사(2구역) 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862403&bidPbancOrd=000) | 경기도 성남시 분당구 | 2026-12-03 10:00:00 | 85,774,545원 |
-| [2026년 하반기 분당구 도로유지관리 보수공사(3구역) 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862427&bidPbancOrd=000) | 경기도 성남시 분당구 | 2026-12-03 10:00:00 | 85,774,545원 |
-| [감곡천(통석지구) 지방하천 정비공사 건설폐기물처리용역(장기계속 전체분)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863199&bidPbancOrd=000) | 전북특별자치도 정읍시 | 2026-12-03 10:00:00 | 791,540,000원 |
 | [2026년 문화데이터 개방체계 구축 사업 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872592&bidPbancOrd=000) | 한국문화정보원 | 2026-12-03 10:00:00 | 45,454,545원 |
-| [국도16호선 군위 군위 대흥1지구 등 4개소 낙석산사태 정비공사 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857025&bidPbancOrd=000) | 국토교통부 부산지방국토관리청 대구국토관리사무소 | 2026-12-03 10:00:00 | 252,727,273원 |
-| [[긴급]탑동초 지붕개선공사 건축사(비상주) 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860822&bidPbancOrd=000) | 경기도교육청 경기도수원교육지원청 | 2026-12-03 10:00:00 | 8,466,288원 |
-| [서산~명천(지방도649호선) 도로건설공사 재해영향평가용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860371&bidPbancOrd=000) | 충청남도 건설본부 | 2026-12-03 10:00:00 | 73,068,000원 |
-| [서산~명천(지방도649호선) 도로건설공사 교통시설안전진단용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860544&bidPbancOrd=000) | 충청남도 건설본부 | 2026-12-03 10:00:00 | 33,348,182원 |
-| [서산~명천(지방도649호선) 도로건설공사 재해영향평가용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860371&bidPbancOrd=001) | 충청남도 건설본부 | 2026-12-03 10:00:00 | 73,067,273원 |
-| [전주풍남중 본관동 공간재구조화 리모델링공사 감리(상주)용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857283&bidPbancOrd=000) | 전북특별자치도교육청 전북특별자치도전주교육지원청 | 2026-12-03 10:00:00 | 166,704,545원 |
-| [서산~명천(지방도649호선) 도로건설공사 교통시설안전진단용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860544&bidPbancOrd=001) | 충청남도 건설본부 | 2026-12-03 10:00:00 | 33,348,182원 |
-| [2027년 오수관로 설치사업 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862130&bidPbancOrd=000) | 경기도 광주시 | 2026-12-03 10:00:00 | 74,480,909원 |
-| [서일초 교사 석면해체 석면감리용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862076&bidPbancOrd=000) | 전남광주통합특별시교육청 전남광주통합특별시광주동부교육지원청 | 2026-12-03 10:00:00 | 22,340,000원 |
-| [천안 제5일반산업단지(확장) 공공폐수연계처리시설 건설공사(시공 및 준공검사용역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862268&bidPbancOrd=000) | 충청남도 천안시 | 2026-12-03 10:00:00 | 61,763,636원 |
-| [동인천여자중학교 학생체육관 보수공사 감리용역(계속비) 수의계약 견적제출 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860943&bidPbancOrd=000) | 인천광역시교육청 인천광역시서부교육지원청 | 2026-12-03 10:00:00 | 70,680,909원 |
-| [산지전용허가 취소지 대집행공사 실시설계용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861592&bidPbancOrd=000) | 경기도 연천군 | 2026-12-03 10:00:00 | 35,536,364원 |
-| [하수슬러지처리시설 1,2호기 지붕 누수 개량공사 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862202&bidPbancOrd=000) | 울산광역시 | 2026-12-03 10:00:00 | 42,545,455원 |
-| [2027년 큰나무 및 지역특화 조림사업 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862614&bidPbancOrd=000) | 전남광주통합특별시 장흥군 | 2026-12-03 10:00:00 | 30,447,273원 |
-| [2027년 경제림 조성사업 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862665&bidPbancOrd=000) | 전남광주통합특별시 장흥군 | 2026-12-03 10:00:00 | 32,938,182원 |
-| [본선송풍기 교체(6차) 책임감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862499&bidPbancOrd=000) | 인천교통공사 | 2026-12-03 10:00:00 | 69,300,000원 |
-| [본선송풍기 교체(6차) 책임감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862499&bidPbancOrd=001) | 인천교통공사 | 2026-12-03 10:00:00 | 69,300,000원 |
-| [본선송풍기 교체(6차) 책임감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862715&bidPbancOrd=000) | 인천교통공사 | 2026-12-03 10:00:00 | 63,000,000원 |
-| [7.16.~20. 집중호우 산림피해(산사태) 재해복구사업(조종면 마일·운악·상판리 권역 추가분) 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862910&bidPbancOrd=000) | 경기도 가평군 | 2026-12-03 10:00:00 | 14,754,545원 |
-| [7.16.~20. 집중호우 산림피해(산사태) 재해복구사업(조종면 신상·신하·대보·현리  권역 추가분) 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862932&bidPbancOrd=000) | 경기도 가평군 | 2026-12-03 10:00:00 | 12,497,273원 |
-| [길음 복합문화체육센터신축공사 계측관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862798&bidPbancOrd=000) | 서울특별시 성북구 | 2026-12-03 10:00:00 | 89,170,000원 |
-| [2026년도 하반기 관내 도로시설물 정비공사 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863074&bidPbancOrd=000) | 국토교통부 부산지방국토관리청 영주국토관리사무소 | 2026-12-03 10:00:00 | 63,636,364원 |
-| [십리대밭교 보행환경디자인사업 감독권한대행 등 건설사업관리용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860664&bidPbancOrd=000) | 울산광역시 | 2026-12-03 10:00:00 | 351,202,727원 |
-| [2026년 미륵교 외 3개소(5권역) 정밀안전진단 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863037&bidPbancOrd=000) | 강원특별자치도 강릉시 | 2026-12-03 10:00:00 | 93,700,000원 |
 | [경남항공고 석면감리용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855035&bidPbancOrd=001) | 경상남도교육청 경상남도고성교육지원청 | 2026-12-03 10:00:00 | 11,518,182원 |
 | [산지전용허가 취소지 대집행공사 실시설계용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861592&bidPbancOrd=001) | 경기도 연천군 | 2026-12-03 10:00:00 | 35,536,364원 |
 | [천안 제5일반산업단지(확장) 공공폐수연계처리시설 건설공사(시공 및 준공검사용역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862268&bidPbancOrd=001) | 충청남도 천안시 | 2026-12-03 10:00:00 | 61,763,636원 |
@@ -1631,29 +1614,17 @@
 | [2026년 사방사업 실시설계용역(9차_기번4)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875296&bidPbancOrd=000) | 산림청 서부지방산림청 | 2026-12-03 10:00:00 | 12,340,909원 |
 | [2026년 사방사업 실시설계용역(9차_기번5)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875316&bidPbancOrd=000) | 산림청 서부지방산림청 | 2026-12-03 10:00:00 | 11,219,091원 |
 | [여주 점동~이천 장호원2 도로건설공사 매장유산 표본조사용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874636&bidPbancOrd=000) | 국토교통부 서울지방국토관리청 | 2026-12-03 11:00:00 | 13,909,090원 |
-| [덕산초등학교 외 3교(석동초, 장복초, 동진중) 급식조리실 환기개선 기계설비공사 감리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862678&bidPbancOrd=000) | 경상남도교육청 경상남도창원교육지원청 | 2026-12-03 11:00:00 | 24,460,000원 |
-| [명서중학교 외 2교(명도초, 중동초) 급식조리실 환기개선 기계설비공사 감리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862829&bidPbancOrd=000) | 경상남도교육청 경상남도창원교육지원청 | 2026-12-03 11:00:00 | 12,579,091원 |
-| [산양스포츠파크 호우피해 재해예방 및 복구 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862989&bidPbancOrd=000) | 경상남도 통영시 | 2026-12-03 11:00:00 | 78,930,000원 |
-| [섬진강 레인보우워크(전망대) 설치사업 감독권한대행 등 건설사업관리 용역(P.Q후 가격 입찰)(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861340&bidPbancOrd=000) | 전남광주통합특별시 구례군 | 2026-12-03 12:00:00 | 1,465,454,545원 |
-| [완도 청년공공임대주택 건립사업 전기 설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862872&bidPbancOrd=000) | 전남광주통합특별시 완도군 | 2026-12-03 12:00:00 | 52,850,000원 |
-| [고색동 162번지 등 5개소 도로정비공사 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861099&bidPbancOrd=001) | 경기도 수원시 권선구 | 2026-12-03 14:00:00 | 38,169,000원 |
-| [경북대학교 공대8호관 광장 정비공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853409&bidPbancOrd=000) | 경북대학교 | 2026-12-03 14:00:00 | 27,000,000원 |
 | [고색동 162번지 등 5개소 도로정비공사 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861099&bidPbancOrd=002) | 경기도 수원시 권선구 | 2026-12-03 14:00:00 | 38,169,000원 |
-| [2027년 박호동 등 2개소 계류보전 사업 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861328&bidPbancOrd=000) | 전남광주통합특별시 광산구 | 2026-12-03 14:00:00 | 21,427,273원 |
 | [비슬산 유스호스텔 증축공사 건설사업관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870577&bidPbancOrd=000) | 대구광역시 달성군 | 2026-12-03 14:00:00 | 282,190,000원 |
 | [서울형 키즈카페 시립 목동야구장점 건축공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876339&bidPbancOrd=000) | 서울특별시 체육시설관리사업소 | 2026-12-03 14:00:00 | 10,636,364원 |
 | [2026년 하반기 소나무재선충병 방제사업(1차) 실시시설계 용역 (수의시담)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876107&bidPbancOrd=000) | 산림청 동부지방산림청 삼척국유림관리소 | 2026-12-03 14:00:00 | 17,575,455원 |
 | [여적암화장실 정비공사 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876489&bidPbancOrd=000) | 국립공원공단 속리산국립공원사무소 | 2026-12-03 16:00:00 | 18,990,000원 |
 | [대전내동초 석면철거공사 석면감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876949&bidPbancOrd=000) | 대전광역시교육청 대전광역시서부교육지원청 | 2026-12-03 16:00:00 | 9,680,000원 |
 | [자연과학관 식당 환경개선 공사 외 1개소 전기공사 설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877850&bidPbancOrd=000) | 서울특별시 서울시립대학교 | 2026-12-03 18:00:00 | 6,780,182원 |
-| [거창읍 중산마을 배급수관로 정비공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861441&bidPbancOrd=000) | 경상남도 거창군 수도사업소 | 2026-12-04 10:00:00 | 33,500,000원 |
 | [반구시장 진입도로 정비공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863786&bidPbancOrd=000) | 울산광역시 중구 | 2026-12-04 10:00:00 | 30,500,000원 |
 | [(가칭)해마루고등학교 신축공사 건설폐기물 처리용역(계속비)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860049&bidPbancOrd=000) | 경상북도교육청 | 2026-12-04 10:00:00 | 38,717,000원 |
 | [삼산로 일원 노후상수도관 정비공사 GIS DB 구축 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864685&bidPbancOrd=000) | 울산광역시 | 2026-12-04 10:00:00 | 45,636,364원 |
 | [이안 대현리 마을안길 정비공사 폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867086&bidPbancOrd=000) | 경상북도 상주시 | 2026-12-04 10:00:00 | 23,272,727원 |
-| [재송2동 복합청사 건립 전기공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860621&bidPbancOrd=000) | 부산광역시 해운대구 | 2026-12-04 10:00:00 | 178,200,000원 |
-| [관내 해상교량 유지보수사업 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862498&bidPbancOrd=000) | 국토교통부 익산지방국토관리청 | 2026-12-04 10:00:00 | 322,000,000원 |
-| [관내 해상교량 유지보수사업 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862498&bidPbancOrd=001) | 국토교통부 익산지방국토관리청 | 2026-12-04 10:00:00 | 322,000,000원 |
 | [별내동 복합커뮤니티센터 건립 전기설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857658&bidPbancOrd=001) | 경기도 남양주시 | 2026-12-04 10:00:00 | 178,990,000원 |
 | [평택고 기숙사 전면 보수공사 설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864302&bidPbancOrd=000) | 경기도교육청 경기도평택교육지원청 | 2026-12-04 10:00:00 | 48,691,000원 |
 | [창원중앙고등학교 신관동 화장실보수공사 건설재해예방 기술지도용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864443&bidPbancOrd=000) | 경상남도교육청 경상남도창원교육지원청 | 2026-12-04 10:00:00 | 1,880,000원 |
@@ -1701,7 +1672,6 @@
 | [2026년 조림지풀베기사업 실시설계용역(1차-4지구)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873959&bidPbancOrd=000) | 함양군산림조합 | 2026-12-04 12:00:00 | 10,885,455원 |
 | [2026년 조림지풀베기사업 실시설계용역(1차-5지구)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874043&bidPbancOrd=000) | 함양군산림조합 | 2026-12-04 12:00:00 | 10,885,455원 |
 | [완도군 봉선권역 거점개발사업 마을안길 정비공사(토목) 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877640&bidPbancOrd=000) | 한국어촌어항공단 | 2026-12-04 13:00:00 | 9,867,273원 |
-| [건조기동 컨베이어 보수공사 재해예방 기술지도 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861767&bidPbancOrd=000) | 서울특별시 물재생센터 난지물재생센터 | 2026-12-04 14:00:00 | 2,064,546원 |
 | [반월초 통학로 전신주 지중화 도로복구공사 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864055&bidPbancOrd=000) | 충청남도 논산시 | 2026-12-04 14:00:00 | 62,252,727원 |
 | [2027년 본예산 기반조성사업 (고부면 외 3개소) 실시설계 용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864704&bidPbancOrd=000) | 전북특별자치도 정읍시 | 2026-12-04 14:00:00 | 34,063,636원 |
 | [붕래교(상, 하) 및 매죽2교 보수보강공사 실시설계 용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866367&bidPbancOrd=000) | 전북특별자치도 정읍시 | 2026-12-04 14:00:00 | 27,065,455원 |
@@ -1721,9 +1691,9 @@
 | [서초중 외 1교(대현초) 통합형 시설개선 및 기타공사 건축감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858162&bidPbancOrd=000) | 서울특별시교육청 서울특별시강남서초교육지원청 | 2026-12-04 18:00:00 | 14,600,000원 |
 | [경기고 외 2교(개일초, 경기여고) 내진보강 및 기타공사 건축감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858123&bidPbancOrd=000) | 서울특별시교육청 서울특별시강남서초교육지원청 | 2026-12-04 18:00:00 | 18,544,546원 |
 | [신중초 본관동 내진보강공사 구조감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858119&bidPbancOrd=000) | 서울특별시교육청 서울특별시강남서초교육지원청 | 2026-12-04 18:00:00 | 9,171,819원 |
+| [용대화장실 리모델링 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881209&bidPbancOrd=000) | 국립공원공단 설악산국립공원사무소 | 2026-12-04 18:00:00 | 21,252,727원 |
 | [고색동 162번지 등 5개소 도로정비공사 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868582&bidPbancOrd=000) | 경기도 수원시 권선구 | 2026-12-07 10:00:00 | 38,169,000원 |
 | [능동초 화장실 보수공사 건설폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867453&bidPbancOrd=000) | 경기도교육청 경기도화성오산교육지원청 | 2026-12-07 10:00:00 | 33,000,000원 |
-| [[PQ 후 가격입찰] 봉화군 골프연습장 건립사업 건설사업관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862819&bidPbancOrd=000) | 경상북도 봉화군 체육시설사업소 | 2026-12-07 10:00:00 | 1,428,181,818원 |
 | [다향고 공간재구조화 개축 전기공사 설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859224&bidPbancOrd=000) | 전남광주통합특별시교육청 전남광주통합특별시보성교육지원청 | 2026-12-07 10:00:00 | 36,107,273원 |
 | [[지명경쟁입찰]달성국민체육센터 긴급보수 공사 건설사업관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863968&bidPbancOrd=000) | 대구광역시 달성군 | 2026-12-07 10:00:00 | 309,600,000원 |
 | [2027년 경기북부 국지도 및 지방도 유지보수공사 재해예방 기술지도용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863810&bidPbancOrd=000) | 경기도 경기도건설본부 | 2026-12-07 10:00:00 | 41,066,000원 |
@@ -1779,6 +1749,7 @@
 | [국도17호선 금산 진산 묵산2 절토사면 13개소 정밀안전진단·점검 및 성능평가](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870098&bidPbancOrd=001) | 국토교통부 대전지방국토관리청 보은국토관리사무소 | 2026-12-07 10:00:00 | 221,800,000원 |
 | [가평군 노인회관 건립사업 건축공사 상주감리용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871051&bidPbancOrd=001) | 경기도 가평군 | 2026-12-07 10:00:00 | 409,490,909원 |
 | [2026년 하반기 지방도424호선 보래령터널 정밀안전진단용역(1종시설물)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869859&bidPbancOrd=001) | 강원특별자치도 도로관리사업소 | 2026-12-07 10:00:00 | 90,441,875원 |
+| [중부수도사업소 휴게실 및 회의공간 환경개선공사 설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877083&bidPbancOrd=000) | 서울특별시 서울아리수본부 중부수도사업소 | 2026-12-07 10:00:00 | 17,019,091원 |
 | [부안 백산성지 조성 및 세계시민혁명의 전당 건립사업 건축상주감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867485&bidPbancOrd=000) | 전북특별자치도 부안군 | 2026-12-07 11:00:00 | 179,790,000원 |
 | [논산국토 관내 제2·3권역 시설물 일상유지관리 보수공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861200&bidPbancOrd=000) | 국토교통부 대전지방국토관리청 논산국토관리사무소 | 2026-12-07 12:00:00 | 5,900,000원 |
 | [우천농공단지 보도 정비공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869092&bidPbancOrd=000) | 강원특별자치도 횡성군 | 2026-12-07 12:00:00 | 25,836,364원 |
@@ -1801,10 +1772,13 @@
 | [동산초등학교 본관동 석면해체제거 감리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870721&bidPbancOrd=000) | 경상남도교육청 경상남도창원교육지원청 | 2026-12-07 14:00:00 | 11,080,000원 |
 | [유목초등학교 별관동 석면해체제거 감리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870900&bidPbancOrd=000) | 경상남도교육청 경상남도창원교육지원청 | 2026-12-07 14:00:00 | 7,027,273원 |
 | [창원신월초등학교 본관동 석면해체제거 감리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870993&bidPbancOrd=000) | 경상남도교육청 경상남도창원교육지원청 | 2026-12-07 14:00:00 | 15,697,273원 |
+| [공공언어 진단·관리 통합 지원 시스템 개발 감리(수의시담)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878122&bidPbancOrd=000) | 문화체육관광부 국립국어원 | 2026-12-07 15:00:00 | 53,909,091원 |
 | [남강 성당지구 하천환경 개선사업 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865433&bidPbancOrd=000) | 경상남도 의령군 | 2026-12-07 15:00:00 | 90,618,182원 |
 | [서울 풍납동 토성 서성벽 발굴구간 정비 공사 책임감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867396&bidPbancOrd=000) | 서울특별시 송파구 | 2026-12-07 15:00:00 | 167,733,636원 |
 | [청림중 유무선 네트워크 개선 정보통신공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871478&bidPbancOrd=000) | 경기도교육청 경기도화성오산교육지원청 | 2026-12-07 15:00:00 | 21,900,000원 |
-| [공공언어 진단·관리 통합 지원 시스템 개발 감리(수의시담)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878122&bidPbancOrd=000) | 문화체육관광부 국립국어원 | 2026-12-07 15:00:00 | 53,909,091원 |
+| [2027년 서부지역 도로재포장공사 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881494&bidPbancOrd=000) | 경기도 평택시 안중출장소 | 2026-12-07 15:00:00 | 47,272,727원 |
+| [경수중 교사동 내진보강 및 샌드위치패널해소 공사 기술감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881695&bidPbancOrd=000) | 서울특별시교육청 서울특별시성동광진교육지원청 | 2026-12-07 15:00:00 | 39,241,818원 |
+| [과기정통부 민원처리시스템 고도화 감리사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881479&bidPbancOrd=000) | 과학기술정보통신부 | 2026-12-07 16:00:00 | 72,727,273원 |
 | [태화(오성)탄광 수질정화시설 전면책임감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864398&bidPbancOrd=000) | 한국광해광업공단 | 2026-12-08 10:00:00 | 1,300,526,364원 |
 | [태화(오성)탄광 수질정화시설 전면책임감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864398&bidPbancOrd=001) | 한국광해광업공단 | 2026-12-08 10:00:00 | 1,300,526,364원 |
 | [태화(오성)탄광 수질정화시설 전면책임감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865287&bidPbancOrd=000) | 한국광해광업공단 | 2026-12-08 10:00:00 | 1,300,526,364원 |
@@ -1821,7 +1795,7 @@
 | [불광천 정비공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869649&bidPbancOrd=000) | 서울특별시 마포구 | 2026-12-08 10:00:00 | 35,766,364원 |
 | [삼산, 여천배수구역 등 하수도 정비공사(1차) 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872153&bidPbancOrd=000) | 울산광역시 남구 | 2026-12-08 10:00:00 | 55,281,818원 |
 | [불당유적공원 관리동 신축공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869445&bidPbancOrd=000) | 충청남도 천안시 | 2026-12-08 10:00:00 | 24,931,818원 |
-| [부산항 북항 1단계 재개발사업 친수공원(문화5, 6호) 조성 전기, 정보통신공사 책임감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858194&bidPbancOrd=000) | 부산항만공사 | 2026-12-08 10:00:00 | 221,400,000원 |
+| [불광천 정비공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869649&bidPbancOrd=001) | 서울특별시 마포구 | 2026-12-08 10:00:00 | 35,766,364원 |
 | [[가격입찰] 성주~김천간 도로건설공사 기본 및 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864096&bidPbancOrd=000) | 경상북도 | 2026-12-08 10:00:00 | 1,600,000,000원 |
 | [별내동 복합커뮤니티센터 건립 전기설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864197&bidPbancOrd=000) | 경기도 남양주시 | 2026-12-08 10:00:00 | 178,990,000원 |
 | [칠곡군(왜관읍 등) 노후관로 정비공사 GIS DB 구축 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861841&bidPbancOrd=000) | 경상북도 칠곡군 수도사업소 | 2026-12-08 10:00:00 | 118,654,545원 |
@@ -1862,7 +1836,6 @@
 | [AI융합교육센터(구 창신초) 구축공사 내진성능평가 및 구조설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872221&bidPbancOrd=000) | 인천광역시교육청 | 2026-12-08 10:00:00 | 37,496,364원 |
 | [과천지구 내 선바위역 출입구 및 환기구 이설 기본 및 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872286&bidPbancOrd=000) | 경기주택도시공사 | 2026-12-08 10:00:00 | 906,164,455원 |
 | [베틀산터널(상,하) 제연설비 설치공사 실시설계용역(총체분, 1차분)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872160&bidPbancOrd=001) | 경상남도 동부도로관리사업소 | 2026-12-08 10:00:00 | 93,420,000원 |
-| [불광천 정비공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869649&bidPbancOrd=001) | 서울특별시 마포구 | 2026-12-08 10:00:00 | 35,766,364원 |
 | [무진중 등 2교(유안초) 전기시설 개선공사 감리용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874596&bidPbancOrd=000) | 전남광주통합특별시교육청 전남광주통합특별시광주서부교육지원청 | 2026-12-08 10:10:00 | 10,830,000원 |
 | [[PQ 후 가격입찰]삼덕 글로컬센터 및 메이드 인 삼덕센터 건립공사 감독권한대행 등 통합건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867556&bidPbancOrd=000) | 부산광역시 사상구 | 2026-12-08 11:00:00 | 1,245,454,545원 |
 | [[PQ 후 가격입찰]삼덕 글로컬센터 및 메이드 인 삼덕센터 건립공사 감독권한대행 등 통합건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867556&bidPbancOrd=001) | 부산광역시 사상구 | 2026-12-08 11:00:00 | 1,245,454,545원 |
@@ -1890,7 +1863,6 @@
 | [동림동 구 산동교 재해복구공사 건설사업관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874985&bidPbancOrd=000) | 전남광주통합특별시 북구 | 2026-12-08 11:00:00 | 39,628,182원 |
 | [이곡지구 수리시설개보수사업 건축전기공사 세부설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875099&bidPbancOrd=000) | 한국농어촌공사 경남지역본부 함안지사 | 2026-12-08 11:00:00 | 67,020,000원 |
 | [한국수산자원공단 서해본부 청사 증축 건축공사 감리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868283&bidPbancOrd=001) | 한국수산자원공단 서해본부 | 2026-12-08 11:00:00 | 31,845,455원 |
-| [2026년 수요응답형대중교통시스템 목표시스템 전환 고도화 2차년도 감리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863126&bidPbancOrd=000) | 한국교통안전공단 | 2026-12-08 12:00:00 | 65,454,545원 |
 | [국도32호선 당진권역 RAMP구간 포장도 보수공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869118&bidPbancOrd=000) | 국토교통부 대전지방국토관리청 예산국토관리사무소 | 2026-12-08 12:00:00 | 127,272,727원 |
 | [2026년 하반기 주요도로 및 이면도로(관문로 외 3개소) 노후 노면 정비공사 폐기물처리 용역 - 폐아스콘](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874589&bidPbancOrd=000) | 경기도 과천시 | 2026-12-08 12:00:00 | 78,070,000원 |
 | [시립장애인종합복지관 재건축사업 석면 해체 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874982&bidPbancOrd=000) | 전남광주통합특별시 광주청사 | 2026-12-08 12:00:00 | 13,641,818원 |
@@ -1930,8 +1902,7 @@
 | [벌터천(소하천) 정비공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871400&bidPbancOrd=000) | 경기도 이천시 | 2026-12-09 10:00:00 | 119,882,727원 |
 | [남장천 정비공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871538&bidPbancOrd=000) | 경상북도 상주시 | 2026-12-09 10:00:00 | 559,090,909원 |
 | [대운초 화장실 보수공사 건설폐기물(가연성 포함) 처리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870730&bidPbancOrd=000) | 경상남도교육청 경상남도양산교육지원청 | 2026-12-09 10:00:00 | 17,984,545원 |
-| [26-D-00부대 설계용역(B566)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861389&bidPbancOrd=000) | 국방부 국군재정관리단 | 2026-12-09 10:00:00 | 3,941,037,078원 |
-| [시험통제센터 증축 설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01837624&bidPbancOrd=001) | 국방과학연구소 | 2026-12-09 10:00:00 | 731,909,090원 |
+| [서울체고 수영장 및 다이빙장전면보수공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876229&bidPbancOrd=000) | 서울특별시교육청 서울특별시강동송파교육지원청 | 2026-12-09 10:00:00 | 36,900,000원 |
 | [영종도서관 증개축 정보통신공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865197&bidPbancOrd=000) | 인천광역시 종합건설본부 | 2026-12-09 10:00:00 | 103,858,000원 |
 | [마음에온 고성 통합공공임대주택 건설공사 정기안전점검수행기관 지정 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867711&bidPbancOrd=000) | 제주특별자치도개발공사 | 2026-12-09 10:00:00 | 8,000,000원 |
 | [선수촌 부대시설 조성공사 전력시설물공사 감리용역 (가격)입찰공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868055&bidPbancOrd=000) | 재단법인2027충청권하계세계대학경기대회조직위원회 | 2026-12-09 10:00:00 | 638,300,000원 |
@@ -1960,7 +1931,6 @@
 | [(가칭)계양2유치원 신축 정보통신공사 설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876428&bidPbancOrd=000) | 인천광역시교육청 | 2026-12-09 10:00:00 | 47,117,273원 |
 | [(가칭)계양2유치원 신축 전기공사 설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876446&bidPbancOrd=000) | 인천광역시교육청 | 2026-12-09 10:00:00 | 82,675,455원 |
 | [남지초 외 2교 급식소 조리실 환기개선 기계설비공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875055&bidPbancOrd=000) | 경상남도교육청 경상남도창녕교육지원청 | 2026-12-09 10:00:00 | 9,084,546원 |
-| [서울체고 수영장 및 다이빙장전면보수공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876229&bidPbancOrd=000) | 서울특별시교육청 서울특별시강동송파교육지원청 | 2026-12-09 10:00:00 | 36,900,000원 |
 | [산정초 등 4교(목련초, 하남중앙초, 산정중) 급식조리실 환기설비개선 기계설비공사 감리 용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876679&bidPbancOrd=000) | 전남광주통합특별시교육청 전남광주통합특별시광주서부교육지원청 | 2026-12-09 10:00:00 | 13,350,000원 |
 | [선창초 등 4교(빛고을초, 신가중, 수완중) 급식조리실 환기설비개선 기계설비공사 감리 용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876730&bidPbancOrd=000) | 전남광주통합특별시교육청 전남광주통합특별시광주서부교육지원청 | 2026-12-09 10:00:00 | 13,257,273원 |
 | [안양 율산 문학 특화거리 조성사업(토목분야) 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876697&bidPbancOrd=000) | 전남광주통합특별시 장흥군 | 2026-12-09 10:00:00 | 31,727,273원 |
@@ -1991,15 +1961,16 @@
 | [검바위초 교실 및 급식소 증축 소방공사 감리용역 2인이상 견적제출 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878592&bidPbancOrd=000) | 경기도교육청 경기도시흥교육지원청 | 2026-12-09 11:00:00 | 20,137,273원 |
 | [월호지구 소규모 배수개선사업 기본 및 실시설계용역(총괄 및 1차분)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878584&bidPbancOrd=000) | 전남광주통합특별시 무안군 | 2026-12-09 11:00:00 | 90,230,000원 |
 | [각화저수지 정밀안전진단 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878635&bidPbancOrd=000) | 전남광주통합특별시 북구 | 2026-12-09 11:00:00 | 63,636,364원 |
-| [경상북도 소방장비기술센터 신축사업 전기공사 기본 및 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870643&bidPbancOrd=000) | 경상북도개발공사 | 2026-12-09 12:00:00 | 111,284,000원 |
+| [각화저수지 정밀안전진단 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878635&bidPbancOrd=001) | 전남광주통합특별시 북구 | 2026-12-09 11:00:00 | 63,636,364원 |
 | [평은면 갈분소하천 정비공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878549&bidPbancOrd=000) | 경상북도 영주시 | 2026-12-09 12:00:00 | 75,790,909원 |
+| [경상북도 소방장비기술센터 신축사업 전기공사 기본 및 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870643&bidPbancOrd=000) | 경상북도개발공사 | 2026-12-09 12:00:00 | 111,284,000원 |
 | [이산면 용상2리 취약지역 생활여건 개조사업 주택정비사업 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878569&bidPbancOrd=000) | 경상북도 영주시 | 2026-12-09 12:00:00 | 45,345,455원 |
 | [평은면 지곡1리 취약지역 생활여건 개조사업 주택정비사업 및 마을회관 리모델링 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878586&bidPbancOrd=000) | 경상북도 영주시 | 2026-12-09 12:00:00 | 50,363,636원 |
 | [국도21호선 천수만교(상) 정밀안전진단 및 성능평가 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878827&bidPbancOrd=000) | 국토교통부 대전지방국토관리청 논산국토관리사무소 | 2026-12-09 12:00:00 | 99,300,000원 |
 | [국도21호선 천수만교(하) 정밀안전진단 및 성능평가 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878845&bidPbancOrd=000) | 국토교통부 대전지방국토관리청 논산국토관리사무소 | 2026-12-09 12:00:00 | 99,300,000원 |
+| [불광천 정비공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878497&bidPbancOrd=000) | 서울특별시 마포구 | 2026-12-09 14:00:00 | 35,766,364원 |
 | [주택건설공사 감리자(건축) 모집 (정정)공고(자양 현대한창 가로주택정비사업)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865357&bidPbancOrd=000) | 서울특별시 광진구 | 2026-12-09 14:00:00 | 910,985,838원 |
 | [건설공사[건축분야] 안전점검 수행기관 지정 공고[안서동 522 권역책임의료기관 대수선공사]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870904&bidPbancOrd=000) | 충청남도 천안시 | 2026-12-09 14:00:00 | 4,693,000원 |
-| [불광천 정비공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878497&bidPbancOrd=000) | 서울특별시 마포구 | 2026-12-09 14:00:00 | 35,766,364원 |
 | [2027년 소하천 유지보수공사 (월천소하천 외 12개소) 실시설계 용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876982&bidPbancOrd=000) | 전북특별자치도 정읍시 | 2026-12-09 14:00:00 | 46,482,727원 |
 | [내동초등학교 본관동 화장실 보수공사 건설재해예방 기술지도용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877169&bidPbancOrd=000) | 경상남도교육청 경상남도창원교육지원청 | 2026-12-09 14:00:00 | 1,880,000원 |
 | [2026년 하반기 소야교 정밀안전진단 및 내진성능평가 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876989&bidPbancOrd=000) | 경기도 포천시 | 2026-12-09 15:00:00 | 85,620,000원 |
@@ -2013,6 +1984,10 @@
 | [도시계획구역 시설물(풍암교) 중대한 결함 보수보강사업 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877800&bidPbancOrd=000) | 강원특별자치도 홍천군 | 2026-12-09 16:30:00 | 91,079,091원 |
 | [본산 자연재해위험개선지구 정비사업 전기감리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877367&bidPbancOrd=000) | 경상남도 김해시 | 2026-12-09 17:00:00 | 77,636,364원 |
 | [건설공사 안전점검 수행기관 지정 공고(탑동동 116-2번지 외 1필지)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869393&bidPbancOrd=000) | 경기도 동두천시 | 2026-12-09 18:00:00 | 82,101,206원 |
+| [서낙동강 예안, 가락지구 하천환경정비사업 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879725&bidPbancOrd=000) | 기후에너지환경부 낙동강유역환경청 | 2026-12-09 18:00:00 | 5,500,000,000원 |
+| [알천남로(경주교~알천교) 포장정비공사 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876958&bidPbancOrd=000) | 경상북도 경주시 | 2026-12-10 10:00:00 | 20,900,000원 |
+| [알천남로(경주교~알천교) 포장정비공사 폐기물 운반용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876985&bidPbancOrd=000) | 경상북도 경주시 | 2026-12-10 10:00:00 | 9,590,000원 |
+| [[수의계약 안내공고] (가칭)오등봉초등학교(지원동) 신축공사 건설폐기물 처리 용역(계속비 총괄)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879405&bidPbancOrd=000) | 제주특별자치도교육청 | 2026-12-10 10:00:00 | 31,940,909원 |
 | [서울대학교 지능형 캠퍼스를 위한 차세대 네트워크 구축사업 통신공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862360&bidPbancOrd=000) | 서울대학교 정보화본부 | 2026-12-10 10:00:00 | 229,810,909원 |
 | [주택건설공사 안전점검 수행기관 지정 공고(전주시 서서학동 334-8번지 일원 공동주택 신축공사)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865907&bidPbancOrd=000) | 전북특별자치도 전주시 | 2026-12-10 10:00:00 | 138,520,006원 |
 | [소초초 강원형 학교시설 증개축 소방공사 감리용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867038&bidPbancOrd=000) | 강원특별자치도교육청 강원특별자치도원주교육지원청 | 2026-12-10 10:00:00 | 36,780,000원 |
@@ -2041,9 +2016,6 @@
 | [조류감시 통합정보센터 및 현장 감시설비 구축 통신공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875107&bidPbancOrd=000) | 한국공항공사 | 2026-12-10 10:00:00 | 104,894,504원 |
 | [김해대청고등학교 수전설비교체 및 화장실보수 전기공사 감리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876193&bidPbancOrd=000) | 경상남도교육청 경상남도김해교육지원청 | 2026-12-10 10:00:00 | 10,086,363원 |
 | [김해고등학교 수전설비교체 및 화장실보수 전기공사 감리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876342&bidPbancOrd=000) | 경상남도교육청 경상남도김해교육지원청 | 2026-12-10 10:00:00 | 11,238,182원 |
-| [알천남로(경주교~알천교) 포장정비공사 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876958&bidPbancOrd=000) | 경상북도 경주시 | 2026-12-10 10:00:00 | 20,900,000원 |
-| [알천남로(경주교~알천교) 포장정비공사 폐기물 운반용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876985&bidPbancOrd=000) | 경상북도 경주시 | 2026-12-10 10:00:00 | 9,590,000원 |
-| [[수의계약 안내공고] (가칭)오등봉초등학교(지원동) 신축공사 건설폐기물 처리 용역(계속비 총괄)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879405&bidPbancOrd=000) | 제주특별자치도교육청 | 2026-12-10 10:00:00 | 31,940,909원 |
 | [성북파출소 신축 설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872927&bidPbancOrd=001) | 경찰청 서울특별시경찰청 | 2026-12-10 10:00:00 | 86,545,455원 |
 | [2026년 대왕저수지 수변공원 정밀안전진단 용역(가격입찰 후 P.Q)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864666&bidPbancOrd=001) | 경기도 성남시 | 2026-12-10 10:00:00 | 157,291,000원 |
 | [2027년 경주 양동마을 퇴락가옥 보수 및 주변정비공사 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877032&bidPbancOrd=000) | 경상북도 경주시 | 2026-12-10 10:00:00 | 42,229,182원 |
@@ -2070,8 +2042,37 @@
 | [봉선초 등 3교(진제초, 효천중) 급식조리실 환기설비개선 기계설비공사 감리 용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879118&bidPbancOrd=000) | 전남광주통합특별시교육청 전남광주통합특별시광주서부교육지원청 | 2026-12-10 10:00:00 | 10,740,000원 |
 | [인천남중 교사1동 외벽개선공사 감리용역(계속비)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879229&bidPbancOrd=000) | 인천광역시교육청 인천광역시남부교육지원청 | 2026-12-10 10:00:00 | 91,720,909원 |
 | [[긴급]탑동초 지붕개선공사 건축사(비상주) 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878625&bidPbancOrd=000) | 경기도교육청 경기도수원교육지원청 | 2026-12-10 10:00:00 | 8,466,288원 |
+| [신평초등학교 공간재구조화 교사개축 정보통신공사 감리용역(계속비)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879946&bidPbancOrd=000) | 부산광역시교육청 부산광역시서부교육지원청 | 2026-12-10 10:00:00 | 72,153,636원 |
+| [다선초등학교 등 2교(부산영상예술고) 급식실현대화 및 기타 전기공사 감리용역(계속비)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879952&bidPbancOrd=000) | 부산광역시교육청 부산광역시서부교육지원청 | 2026-12-10 10:00:00 | 8,268,182원 |
+| [2027년 보은국토 관내 시설물 보수공사 실시설계 건설엔지니어링사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879591&bidPbancOrd=000) | 국토교통부 대전지방국토관리청 보은국토관리사무소 | 2026-12-10 10:00:00 | 111,400,000원 |
+| [둔기교 등 2개소 정밀안전진단용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880101&bidPbancOrd=000) | 울산광역시 울주군 | 2026-12-10 10:00:00 | 66,909,091원 |
+| [2인 이상 견적 제출 공고(2026년 안의면 농업기반시설사업 실시설계 용역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879852&bidPbancOrd=000) | 경상남도 함양군 안의면 | 2026-12-10 10:00:00 | 50,372,727원 |
+| [거창군 공공산후조리원 등 3건 건설공사 통합건설사업관리용역[PQ 후 가격입찰]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878860&bidPbancOrd=000) | 경상남도 거창군 | 2026-12-10 10:00:00 | 1,921,818,182원 |
+| [[긴급]산의초 외 2교(매원초, 신풍초) 필로티 스프링클러 설치공사 감리용역[계속비]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880530&bidPbancOrd=000) | 경기도교육청 경기도수원교육지원청 | 2026-12-10 10:00:00 | 16,322,727원 |
+| [2026년 소나무재선충병 수종전환방제 감리용역(개곡리 산31 외 2필지)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880357&bidPbancOrd=000) | 경기도 가평군 | 2026-12-10 10:00:00 | 6,180,000원 |
+| [신선건강누리센터 조성사업 기계감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879939&bidPbancOrd=000) | 부산광역시 영도구 | 2026-12-10 10:00:00 | 20,272,727원 |
+| [2027년 소규모 주민숙원사업 실시설계 용역(증평읍)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879968&bidPbancOrd=000) | 충청북도 증평군 | 2026-12-10 10:00:00 | 25,770,000원 |
+| [행신고 급식실 증축공사 설계용역(장기계속)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880541&bidPbancOrd=000) | 경기도교육청 경기도고양교육지원청 | 2026-12-10 10:00:00 | 63,437,000원 |
+| [지좌N1지구 급경사지 붕괴위험지역 정비사업 기본 및 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880859&bidPbancOrd=000) | 경상북도 김천시 | 2026-12-10 10:00:00 | 134,400,000원 |
+| [대구공업고등학교 자동차실습장 공간재구조화사업 개축 소방시설공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880893&bidPbancOrd=000) | 대구광역시교육청 | 2026-12-10 10:00:00 | 19,744,545원 |
+| [2027년 상반기 소나무재선충병 방제사업 사전실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881002&bidPbancOrd=000) | 전남광주통합특별시 해남군 | 2026-12-10 10:00:00 | 29,183,637원 |
+| [2026년도 의정부국토 제2권역 도로구조물분야 통합 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878887&bidPbancOrd=000) | 국토교통부 서울지방국토관리청 의정부국토관리사무소 | 2026-12-10 10:00:00 | 4,281,818,182원 |
+| [2026년도 의정부국토 제1권역 도로구조물분야 통합 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878885&bidPbancOrd=000) | 국토교통부 서울지방국토관리청 의정부국토관리사무소 | 2026-12-10 10:00:00 | 3,927,272,727원 |
+| [2026년도 의정부국토 동부권역 도로운영분야 통합 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878834&bidPbancOrd=000) | 국토교통부 서울지방국토관리청 의정부국토관리사무소 | 2026-12-10 10:00:00 | 3,396,272,727원 |
+| [2026년도 의정부국토 서부권역 도로운영분야 통합 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878872&bidPbancOrd=000) | 국토교통부 서울지방국토관리청 의정부국토관리사무소 | 2026-12-10 10:00:00 | 3,770,909,091원 |
+| [2027년 정선국토 관내 방재시설(전기, 통신, 소방) 보수공사 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881246&bidPbancOrd=000) | 국토교통부 원주지방국토관리청 정선국토관리사무소 | 2026-12-10 10:00:00 | 101,818,182원 |
+| [용역 소액수의 견적 제출안내 공고[지방도1005호선 두양교 정밀안전진단용역]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880634&bidPbancOrd=000) | 경상남도 서부도로관리사업소 | 2026-12-10 10:00:00 | 60,000,000원 |
+| [건설공사 안전점검 수행기관 지정 공고(국제표준실험실 증축 공사)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881462&bidPbancOrd=000) | 농림축산식품부 농림축산검역본부 중부지역본부 | 2026-12-10 10:00:00 | 4,000,000원 |
+| [건설공사(건축) 안전점검 수행기관 지정 공고(문화원 건립사업)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881137&bidPbancOrd=000) | 전북특별자치도 순창군 | 2026-12-10 10:00:00 | 3,272,727원 |
+| [「영창교 재가설 재해복구사업」 건설공사 안전점검 수행기관 지정 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881655&bidPbancOrd=000) | 경상남도 합천군 | 2026-12-10 10:00:00 | 9,000,000원 |
+| [서운중 외 2교(인혜학교, 서운고) 석면철거공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881604&bidPbancOrd=000) | 인천광역시교육청 인천광역시북부교육지원청 | 2026-12-10 10:00:00 | 24,149,091원 |
+| [가평군 노인회관 건립사업 건축공사 상주감리용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880389&bidPbancOrd=000) | 경기도 가평군 | 2026-12-10 10:00:00 | 409,490,909원 |
+| [지성정(국궁장) 이전사업 기본 및 실시설계용역(건축)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881796&bidPbancOrd=000) | 충청남도 서산시 | 2026-12-10 10:00:00 | 93,600,000원 |
 | [양포항 정비사업 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872285&bidPbancOrd=000) | 해양수산부 포항지방해양수산청 | 2026-12-10 11:00:00 | 2,815,454,546원 |
 | [2026년 제주 성읍마을 변형훼손가옥 정비사업 실시설계 용역_(사업소)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874488&bidPbancOrd=000) | 제주특별자치도 | 2026-12-10 11:00:00 | 127,488,181원 |
+| [서구반다비체육센터 건립공사 감독권한대행 등 건설사업관리용역(PQ후 가격입찰)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880238&bidPbancOrd=000) | 대전광역시 서구 | 2026-12-10 11:00:00 | 1,332,936,364원 |
+| [단대초 공간재구조화개축 및 리모델링전기공사 설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877420&bidPbancOrd=000) | 경기도교육청 경기도성남교육지원청 | 2026-12-10 11:00:00 | 98,854,545원 |
+| [서구반다비체육센터 건립공사 전기감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881123&bidPbancOrd=000) | 대전광역시 서구 | 2026-12-10 11:00:00 | 215,363,636원 |
 | [영통1구역 재개발정비사업 감리자(건축) 모집](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862517&bidPbancOrd=000) | 경기도 수원시 | 2026-12-10 12:00:00 | 5,579,458,000원 |
 | [영통1구역 재개발정비사업 감리자(전기) 모집](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864487&bidPbancOrd=000) | 경기도 수원시 | 2026-12-10 12:00:00 | 1,303,723,000원 |
 | [영통1구역 재개발정비사업 감리자(건축) 모집](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862517&bidPbancOrd=001) | 경기도 수원시 | 2026-12-10 12:00:00 | 5,579,458,000원 |
@@ -2080,6 +2081,17 @@
 | [변산반도 직소천자동차야영장(2차) 조성사업 기본 및 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873786&bidPbancOrd=000) | 국립공원공단 변산반도국립공원사무소 | 2026-12-10 12:00:00 | 175,436,364원 |
 | [대모초 체육관 및 급식실 증축공사 상주감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872276&bidPbancOrd=000) | 서울특별시교육청 서울특별시강남서초교육지원청 | 2026-12-10 12:00:00 | 187,648,182원 |
 | [영통1구역 재개발정비사업 감리자(건축) 모집](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862517&bidPbancOrd=002) | 경기도 수원시 | 2026-12-10 12:00:00 | 5,910,259,000원 |
+| [반송여자중학교 본관 및 별관 화장실 보수공사 건설폐기물 처리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881602&bidPbancOrd=000) | 경상남도교육청 경상남도창원교육지원청 | 2026-12-10 12:00:00 | 16,747,273원 |
+| [2027년 서울시청 유지보수공사 재해예방 기술지도 용역(전기설비)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880496&bidPbancOrd=000) | 서울특별시 | 2026-12-10 12:00:00 | 6,109,091원 |
+| [(취소공고) 변산반도 직소천자동차야영장(2차) 조성사업 기본 및 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873786&bidPbancOrd=001) | 국립공원공단 변산반도국립공원사무소 | 2026-12-10 12:00:00 | 175,436,364원 |
+| [변산반도 직소천자동차야영장(2차) 조성사업 기본 및 실시설계 용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879910&bidPbancOrd=000) | 국립공원공단 변산반도국립공원사무소 | 2026-12-10 12:00:00 | 175,436,364원 |
+| [장마 행복문화복합센터 건립공사 건축감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881536&bidPbancOrd=000) | 경상남도 창녕군 | 2026-12-10 12:00:00 | 38,626,364원 |
+| [반송여자중학교 본관 및 별관 화장실 보수공사 건설재해예방 기술지도용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881594&bidPbancOrd=000) | 경상남도교육청 경상남도창원교육지원청 | 2026-12-10 12:00:00 | 3,040,000원 |
+| [임동 마령~입암 산해 위험도로 선형개량공사 교통안전진단 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881647&bidPbancOrd=000) | 경상북도 안동시 | 2026-12-10 12:00:00 | 35,600,000원 |
+| [2027년 계류보전사업 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881682&bidPbancOrd=000) | 전남광주통합특별시 광양시 | 2026-12-10 12:00:00 | 38,330,000원 |
+| [2027년 사방댐 설치사업 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881690&bidPbancOrd=000) | 전남광주통합특별시 광양시 | 2026-12-10 12:00:00 | 37,120,000원 |
+| [지방하천 정비 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876180&bidPbancOrd=000) | 전남광주통합특별시 곡성군 | 2026-12-10 14:00:00 | 26,750,000원 |
+| [소하천 정비 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876159&bidPbancOrd=000) | 전남광주통합특별시 곡성군 | 2026-12-10 14:00:00 | 26,290,000원 |
 | [2027년도 전기안전관리, 전기감리 및 설계분야 교육교재 제작](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866106&bidPbancOrd=000) | 한국전기기술인협회 | 2026-12-10 16:00:00 | 254,545,455원 |
 | [2027년 사방댐 설치사업 및 계류보전사업 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876431&bidPbancOrd=000) | 강원특별자치도 화천군 | 2026-12-10 16:00:00 | 34,345,455원 |
 | [신어교 외 1개교 정밀안전진단 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879483&bidPbancOrd=000) | 경상남도 김해시 | 2026-12-10 16:00:00 | 90,258,182원 |
@@ -2098,31 +2110,50 @@
 | [2026년 대왕저수지 수변공원 정밀안전진단 용역(가격입찰 후 P.Q)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877208&bidPbancOrd=000) | 경기도 성남시 | 2026-12-11 10:00:00 | 157,291,000원 |
 | [강천지구 수리시설개보수사업 건설사업관리(감리)용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877963&bidPbancOrd=000) | 한국농어촌공사 경기지역본부 여주.이천지사 | 2026-12-11 10:00:00 | 133,664,545원 |
 | [26-D-00부대 설계용역(B563)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879082&bidPbancOrd=000) | 국방부 국군재정관리단 | 2026-12-11 10:00:00 | 627,876,682원 |
+| [수진2 취락지구 정비공사(소로3-645호선 등 5개 노선) 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880537&bidPbancOrd=000) | 경기도 성남시 수정구 | 2026-12-11 10:00:00 | 31,304,000원 |
+| [목포시청소년수련원 기능보강사업 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880242&bidPbancOrd=000) | 전남광주통합특별시 목포시 | 2026-12-11 10:00:00 | 43,265,000원 |
+| [건설공사(건축분야) 안전점검 수행기관 지정 공고(신현동 노유자시설(요양원) 신축공사)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881614&bidPbancOrd=000) | 경기도 광주시 | 2026-12-11 10:00:00 | 20,150,000원 |
 | [지능형 스마트부대 확대구축 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866712&bidPbancOrd=000) | 국방부 국군재정관리단 | 2026-12-11 11:00:00 | 216,363,636원 |
 | [건설공사 안전점검 수행기관 지정 공고[금산군 공공임대형 지식산업센터 건립공사(건축)]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869948&bidPbancOrd=000) | 충청남도 금산군 | 2026-12-11 11:00:00 | 9,523,636원 |
 | [주택건설공사 감리자(건축) 모집공고(진도 예다음 아파트 신축공사))](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871015&bidPbancOrd=000) | 전남광주통합특별시 진도군 | 2026-12-11 14:00:00 | 186,833,864원 |
 | [배봉초교, 촬영소사거리 일대 노후하수관로 정비공사 외 3건 GIS DB 구축 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877102&bidPbancOrd=000) | 서울특별시 동대문구 | 2026-12-11 14:00:00 | 113,336,365원 |
 | [2026년 전통시장 스마트 전기화재 안전시스템 구축 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864449&bidPbancOrd=000) | 인천스마트시티 주식회사 | 2026-12-11 15:00:00 | 100,894,777원 |
 | [주택건설공사 감리자(전기) 모집 재공고[양동3 주택재개발정비사업]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870381&bidPbancOrd=000) | 전남광주통합특별시 서구 | 2026-12-11 15:00:00 | 1,142,191,849원 |
-| [현수교 주케이블 송기시스템 도입 타당성조사 및 기본설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862212&bidPbancOrd=000) | 국토교통부 익산지방국토관리청 | 2026-12-11 16:00:00 | 454,545,455원 |
+| [2026 제3종 교량 신리교 외 1개소 정밀안전진단 용역 수의(2인 이상) 견적제출 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881921&bidPbancOrd=000) | 충청남도 예산군 | 2026-12-11 16:00:00 | 56,109,091원 |
 | [백족문화공원 조성사업 기본 및 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879090&bidPbancOrd=000) | 경기도 이천시 | 2026-12-14 10:00:00 | 459,000,000원 |
 | [백족문화공원 조성사업 기본 및 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879090&bidPbancOrd=001) | 경기도 이천시 | 2026-12-14 10:00:00 | 459,000,000원 |
 | [백족문화공원 조성사업 기본 및 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879164&bidPbancOrd=000) | 경기도 이천시 | 2026-12-14 10:00:00 | 459,000,000원 |
+| [목포구등대 관광경관 명소화사업 기반시설 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880846&bidPbancOrd=000) | 전남광주통합특별시 해남군 | 2026-12-14 10:00:00 | 164,545,455원 |
+| [국회의사당 공조설비 교체 전기공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881522&bidPbancOrd=000) | 국회 국회사무처 | 2026-12-14 10:00:00 | 97,190,909원 |
 | [전략기획단 기관평가 제도 및 운영체계 설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870062&bidPbancOrd=000) | 산업통상자원RnD전략기획단 | 2026-12-14 11:00:00 | 45,300,000원 |
+| [2026년 여수박람회장 토목시설물 보수공사 폐기물처리용역(건설폐기물)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880616&bidPbancOrd=000) | 여수광양항만공사 | 2026-12-14 16:00:00 | 19,700,000원 |
+| [2026년 여수박람회장 토목시설물 보수공사 폐기물처리용역(건설폐기물)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880616&bidPbancOrd=001) | 여수광양항만공사 | 2026-12-14 16:00:00 | 19,700,000원 |
+| [김해문화의전당~연지공원 연결도로 광장 조성사업 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878766&bidPbancOrd=000) | 경상남도 김해시 | 2026-12-14 16:00:00 | 180,000,000원 |
 | [김해시 강소형 스마트도시 조성사업 정보시스템감리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869052&bidPbancOrd=000) | 조달청 경남지방조달청 | 2026-12-15 10:00:00 | 136,363,636원 |
 | [상병수당 본사업 시행을 위한 정보시스템 재구축 사업의 감리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873448&bidPbancOrd=000) | 조달청 강원지방조달청 | 2026-12-15 10:00:00 | 227,272,727원 |
 | [26-청주(공사교) 광역수사대 신축 등 2건 소방감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866027&bidPbancOrd=000) | 공군사관학교 | 2026-12-15 10:00:00 | 37,989,091원 |
 | [2026 건설공사 안전점검 수행기관 지정(근생주택 신축공사, 덕풍동 415-15)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867789&bidPbancOrd=000) | 경기도 하남시 | 2026-12-15 10:00:00 | 4,000,000원 |
 | [도산중학교 미래학교 공간재구조화 본관 개축 소방공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877014&bidPbancOrd=000) | 경상남도교육청 경상남도통영교육지원청 | 2026-12-15 10:00:00 | 30,980,909원 |
-| [부산백양고등학교 공간재구조화 교사개축 소방공사 감리용역(PQ후 가격 입찰)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859004&bidPbancOrd=001) | 부산광역시교육청 부산광역시북부교육지원청 | 2026-12-16 10:00:00 | 49,011,818원 |
-| [시험통제센터 증축 설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863245&bidPbancOrd=000) | 국방과학연구소 | 2026-12-16 10:00:00 | 731,909,090원 |
+| [문학경기장 법적점검 이행 보수·보강공사(1차) 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879471&bidPbancOrd=000) | 인천광역시 종합건설본부 | 2026-12-15 10:00:00 | 131,879,665원 |
+| [반여4 자연재해위험개선지구 감독권한대행등 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879193&bidPbancOrd=000) | 부산광역시 해운대구 | 2026-12-15 10:00:00 | 1,756,700,000원 |
+| [반여4 자연재해위험개선지구 감독권한대행등 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879193&bidPbancOrd=001) | 부산광역시 해운대구 | 2026-12-15 10:00:00 | 1,756,700,000원 |
+| [반여4 자연재해위험개선지구 감독권한대행 등 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880654&bidPbancOrd=000) | 부산광역시 해운대구 | 2026-12-15 10:00:00 | 1,756,700,000원 |
+| [국가지원지방도69호선(함안 가야-법수) 건설공사 재해영향평가 건설엔지니어링](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880874&bidPbancOrd=000) | 국토교통부 부산지방국토관리청 | 2026-12-15 10:00:00 | 118,181,818원 |
+| [국가지원지방도69호선(산청 산청-신등) 건설공사 재해영향평가 건설엔지니어링](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880898&bidPbancOrd=000) | 국토교통부 부산지방국토관리청 | 2026-12-15 10:00:00 | 181,818,182원 |
+| [국가지원지방도67호선(함안 가야-법수) 건설공사 등 2건 교통시설안전진단 건설엔지니어링](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880928&bidPbancOrd=000) | 국토교통부 부산지방국토관리청 | 2026-12-15 10:00:00 | 100,000,000원 |
+| [국가지원지방도67호선(함안 가야-법수) 건설공사 등 2건 소규모환경영향평가 건설엔지니어링](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880971&bidPbancOrd=000) | 국토교통부 부산지방국토관리청 | 2026-12-15 10:00:00 | 218,181,818원 |
+| [김천 강소형 스마트도시 조성사업 정보시스템 감리 용역(협상에 의한 계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881336&bidPbancOrd=000) | 경상북도 김천시 | 2026-12-15 16:00:00 | 181,300,000원 |
 | [고강동 한오아파트 가로주택정비사업 주택건설공사 감리자(건축) 모집 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877608&bidPbancOrd=000) | 경기도 부천시 | 2026-12-16 10:00:00 | 405,181,669원 |
-| [도림천 유지용수 정비 기본 및 실시설계 건설사업관리(설계단계) 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861686&bidPbancOrd=000) | 서울특별시 | 2026-12-16 12:00:00 | 257,036,364원 |
-| [금강 국가관광도로 조성사업 기본 및 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858382&bidPbancOrd=000) | 조달청 | 2026-12-18 10:00:00 | 272,727,273원 |
+| [2026년 빅데이터 활용체계 고도화 사업의 감리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878624&bidPbancOrd=000) | 조달청 강원지방조달청 | 2026-12-16 10:00:00 | 154,545,455원 |
+| [20비 관사 신축(120세대) 소방감리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881553&bidPbancOrd=000) | 공군제20 전투비행단 | 2026-12-16 10:00:00 | 61,715,455원 |
+| [한국수산자원공단 서해본부 청사 증축 소방공사 감리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876214&bidPbancOrd=000) | 한국수산자원공단 서해본부 | 2026-12-16 11:00:00 | 27,350,000원 |
+| [모두의 한국어 통합 감리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880008&bidPbancOrd=000) | 조달청 대구지방조달청 | 2026-12-17 10:00:00 | 133,636,364원 |
+| [26-F-관사 신축(120세대) 전리감리용역(D052)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881581&bidPbancOrd=000) | 국방부 국군재정관리단 | 2026-12-17 18:00:00 | 413,203,636원 |
 | [보구곶지구 지방관리 방조제 개보수사업 세부설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866040&bidPbancOrd=000) | 한국농어촌공사 경기지역본부 | 2026-12-18 10:00:00 | 292,057,273원 |
 | [2027년 교통신호기 원인자공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876125&bidPbancOrd=000) | 서울특별시 | 2026-12-18 12:00:00 | 440,380,000원 |
 | [2027년 교통신호기 원인자공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876125&bidPbancOrd=001) | 서울특별시 | 2026-12-18 12:00:00 | 440,380,000원 |
 | [2027년 교통신호기 원인자공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877241&bidPbancOrd=000) | 서울특별시 | 2026-12-18 12:00:00 | 440,380,000원 |
+| [건설공사 안전점검 수행기관 지정공고(광암정수장 고도증설 및 재정비공사)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880869&bidPbancOrd=000) | 서울특별시 서울아리수본부 | 2026-12-18 14:00:00 | 127,777,000원 |
 | [종로청소년센터 저류조 설치 기본 및 실시설계 용역(장기계속)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870736&bidPbancOrd=000) | 서울특별시 | 2026-12-21 12:00:00 | 1,282,754,545원 |
 | [한강 수변 명소화 기본계획 및 흑석초 인근 수변공간 조성 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865186&bidPbancOrd=000) | 서울특별시 동작구 | 2026-12-22 17:00:00 | 272,727,273원 |
 | [다대포항 정비공사 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865874&bidPbancOrd=000) | 해양수산부 부산지방해양수산청 부산항건설사무소 | 2026-12-23 10:00:00 | 4,545,454,545원 |
@@ -2130,22 +2161,22 @@
 | [남양주왕숙 진건1·2 기업이전단지 조성사업 전기공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866929&bidPbancOrd=000) | 경기주택도시공사 | 2026-12-23 10:00:00 | 939,555,455원 |
 | [다대포항 정비공사 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865874&bidPbancOrd=002) | 해양수산부 부산지방해양수산청 부산항건설사무소 | 2026-12-23 10:00:00 | 4,545,454,545원 |
 | [부산백양고등학교 공간재구조화 교사개축 전기공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877884&bidPbancOrd=000) | 부산광역시교육청 부산광역시북부교육지원청 | 2026-12-23 10:00:00 | 284,163,636원 |
+| [부산백양고등학교 공간재구조화 교사개축 전기공사 감리용역(PQ후 가격입찰)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877884&bidPbancOrd=001) | 부산광역시교육청 부산광역시북부교육지원청 | 2026-12-23 10:00:00 | 284,163,636원 |
+| [주택건설공사 감리자(건축) 모집 공고[군포10 재개발사업]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880060&bidPbancOrd=000) | 경기도 군포시 | 2026-12-23 10:00:00 | 9,227,729,000원 |
 | [(가칭)고덕8초 신축공사 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865615&bidPbancOrd=000) | 조달청 | 2026-12-24 10:00:00 | 1,974,440,000원 |
 | [국립정읍숲체원 조성 공사 전기 감리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871551&bidPbancOrd=000) | 한국산림복지진흥원 | 2026-12-24 10:00:00 | 319,400,000원 |
 | [주택건설공사 감리자(건축) 모집 공고[창원 복합행정타운 C1,C2BL 공동주택]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877778&bidPbancOrd=000) | 경상남도 창원시 도시정책국 주택정책과 | 2026-12-24 11:00:00 | 12,854,256,000원 |
+| [주택건설공사 감리자(건축) 모집 공고(창원 복합행정타운 C1,C2BL 공동주택)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880477&bidPbancOrd=000) | 경상남도 창원시 도시정책국 주택정책과 | 2026-12-24 11:00:00 | 12,854,256,000원 |
+| [주택건설공사 감리자(건축) 모집 공고[창원 복합행정타운 C1,C2BL 공동주택]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877778&bidPbancOrd=001) | 경상남도 창원시 도시정책국 주택정책과 | 2026-12-24 11:00:00 | 12,854,256,000원 |
 | [2026년도 보육통합정보시스템 기능개선 감리용역 사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877900&bidPbancOrd=000) | 조달청 대전지방조달청 | 2026-12-29 10:00:00 | 126,363,636원 |
 | [이은학교 교사 증축공사 감독권한대행 등 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876153&bidPbancOrd=000) | 조달청 | 2026-12-30 10:00:00 | 1,370,989,091원 |
-| [인천공항 T1 계류장 디지털관제시스템 구축 설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857415&bidPbancOrd=000) | 인천국제공항공사 | 2026-12-30 14:00:00 | 396,782,557원 |
+| [ 2027년 북부 교통신호기 공사 감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880264&bidPbancOrd=000) | 서울특별시 | 2026-12-30 12:00:00 | 293,380,000원 |
 | [청원오창 1BL 및 2BL 아파트 건설공사 시공단계 감독권한대행 등 통합 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866160&bidPbancOrd=000) | 조달청 | 2026-12-31 17:00:00 | 22,631,551,818원 |
 | [[PQ] 율하교 동편네거리 입체화사업 건설사업관리용역 사업수행능력평가서 제출 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872402&bidPbancOrd=000) | 대구광역시 도시건설본부 | 2027-01-04 18:00:00 | 2,613,181,819원 |
 | [UAM 2단계 킨텍스 실증 연구시설 건설사업관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866062&bidPbancOrd=000) | 한국항공우주연구원 | 2027-01-05 14:00:00 | 1,015,181,818원 |
 | [UAM 2단계 킨텍스 실증 연구시설 건설사업관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866062&bidPbancOrd=001) | 한국항공우주연구원 | 2027-01-05 14:00:00 | 1,015,181,818원 |
 | [연구계획관리기능 개선을 위한 통합연구개발 정보체계 고도화(3차) 사업 감리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878351&bidPbancOrd=000) | 국방과학연구소 | 2027-01-13 10:00:00 | 62,181,818원 |
-| [[사업수행능력평가서 제출안내] 초전면 어울림복합타운 조성사업 건설사업관리용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862089&bidPbancOrd=000) | 경상북도 성주군 | - | 2,814,545,455원 |
-| [제주항 임항창고 신축공사(건축) 기본 및 실시설계_(사업수행 능력평가 P.Q)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856826&bidPbancOrd=001) | 제주특별자치도 | - | 195,675,455원 |
-| [[PQ]산양 정수장 개량 및 농어촌생활용수 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863174&bidPbancOrd=000) | 강원특별자치도 화천군 | - | 3,073,636,364원 |
-| [[PQ]산양 정수장 개량 및 농어촌생활용수 건설사업관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857199&bidPbancOrd=001) | 강원특별자치도 화천군 | - | 3,073,636,364원 |
-| [여(주)행(복) 스테이션 외 1건 통합 건설사업관리용역 사업수행능력평가서 제출안내](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861815&bidPbancOrd=000) | 경기도 여주시 | - | 1,879,400,000원 |
+| [지능형 AX 고도화 사업 감리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875263&bidPbancOrd=000) | 조달청 | 2027-01-14 10:00:00 | 350,000,000원 |
 | [해밀학교 체육관 증축공사 설계용역 제안공모 시행 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865013&bidPbancOrd=000) | 강원도교육청 강원도홍천교육지원청 해밀학교 | - | 125,208,182원 |
 | [(긴급)호천마을 통합공공임대주택 복합개발사업 건축설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865387&bidPbancOrd=000) | 부산도시공사 | - | 128,278,182원 |
 | [(긴급)호천마을 통합공공임대주택 복합개발사업 건축설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865387&bidPbancOrd=001) | 부산도시공사 | - | 128,278,182원 |
@@ -2205,6 +2236,14 @@
 | [26년~28년 동부사무소 위임국도 유지관리사업 통합건설사업관리용역 사업집행계획 및 사업수행능력평가서(PQ) 제출안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875531&bidPbancOrd=001) | 충청남도 건설본부 건설사업부 동부사무소 | - | 1,809,090,909원 |
 | [‘26년~’28년 서부사무소 위임국도 유지관리사업 통합건설사업관리용역 사업집행계획 및 사업수행능력평가서(PQ) 제출 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876129&bidPbancOrd=001) | 충청남도 건설본부 건설사업부 서부사무소 | - | 1,786,363,636원 |
 | [용역 집행계획 및 사업수행능력 평가자료 제출안내 공고(토곡지구 자연재해위험개선지구 정비사업 감독권한대행 등 건설사업관리용역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878611&bidPbancOrd=000) | 부산광역시 연제구 | - | 4,381,000,000원 |
+| [순천시 지식산업센터 건립공사 감독권한대행 등 건설사업관리 용역(긴급)(PQ)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870924&bidPbancOrd=001) | 전남광주통합특별시 순천시 | - | 2,219,931,818원 |
+| [갈현천 하천기본계획 재수립 및 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879496&bidPbancOrd=000) | 충청남도 건설본부 | - | 1,641,749,091원 |
+| [왕포천 지방하천 정비사업 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880555&bidPbancOrd=000) | 충청남도 건설본부 | - | 1,224,711,818원 |
+| [소들천 하천기본계획 검토 및 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880562&bidPbancOrd=000) | 충청남도 건설본부 | - | 1,160,959,091원 |
+| [기사천 지방하천 정비사업 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880573&bidPbancOrd=000) | 충청남도 건설본부 | - | 538,654,545원 |
+| [[새로공고] 2028년 제109회 전국체육대회 경기장 정비공사(전기) 실시설계용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880830&bidPbancOrd=000) | 전남광주통합특별시 광주청사 | - | 296,630,909원 |
+| [김포국제공항 관제탑 신축사업 기본 및 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880689&bidPbancOrd=000) | 조달청 | - | 2,143,636,364원 |
+| [제주 넙치양식 AX전환을 위한 AI지능형 양식실증 및 레트로핏 RAS 거점조성사업 실시설계 용역(양식시스템)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881611&bidPbancOrd=000) | 어업회사법인 해온바다 주식회사 | - | 504,004,545원 |
 | [건설공사 하도급계약현황 안내](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=644370) | 한국토지주택공사 | - | - |
 | [2017년 건설사업관리기술자 교육 개최](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=644387) | 한국토지주택공사 | - | - |
 | [건설공사 하도급계약현황 안내](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=644397) | 한국토지주택공사 | - | - |
@@ -2305,7 +2344,7 @@
 | [건설공사 하도급계약현황 안내](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=731086) | 한국토지주택공사 | - | - |
 | [건설공사 하도급계약현황 안내](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=731712) | 한국토지주택공사 | - | - |
 
-## 조경·환경 (847건)
+## 조경·환경 (861건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
@@ -2314,10 +2353,8 @@
 | [2027년도 생활폐기물(재활용 잔재물) 운반·처리 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848738&bidPbancOrd=001) | 경기도 양평군 | 2026-11-30 10:00:00 | 336,741,000원 |
 | [2027년 화성그린환경센터 소각시설 잔재폐기물(불연물 및 슬래그) 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845542&bidPbancOrd=001) | 경기도 화성시 | 2026-11-30 10:00:00 | 167,091원 |
 | [2027년 화성그린환경센터 소각시설 잔재폐기물(비산재) 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01845460&bidPbancOrd=001) | 경기도 화성시 | 2026-11-30 10:00:00 | 347,000원 |
-| [고능1천(고능리147번지)수해복구공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862649&bidPbancOrd=000) | 경기도 연천군 | 2026-11-30 14:00:00 | 4,300,000원 |
 | [동을산지구 재생에너지사업 폐기물처리용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864768&bidPbancOrd=000) | 한국농어촌공사 경기지역본부 김포지사 | 2026-11-30 14:00:00 | 12,960,000원 |
 | [2026년 광주전남지사 열수송관공사 불연성 건설폐기물처리용역 단가계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865408&bidPbancOrd=000) | 한국지역난방공사 광주전남지사 | 2026-11-30 14:20:00 | 1,381,000원 |
-| [신평면 거산농장 해체공사(2차분) 가연성 폐기물 운반처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853671&bidPbancOrd=001) | 당진도시공사 | 2026-12-01 10:00:00 | 129,190,000원 |
 | [2027년도 생활폐기물(가연성) 반출 초과분 운반·처리 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851923&bidPbancOrd=001) | 경기도 양평군 | 2026-12-01 10:00:00 | 934,095,000원 |
 | [2027년도 동부권 광역자원회수시설 생활폐기물(가연성) 상차·운반 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01852170&bidPbancOrd=001) | 경기도 양평군 | 2026-12-01 10:00:00 | 782,163,000원 |
 | [2027년 음식물류폐기물 운반·처리 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01852378&bidPbancOrd=001) | 경기도 양평군 | 2026-12-01 10:00:00 | 874,550,000원 |
@@ -2331,99 +2368,24 @@
 | [시흥시 바이오·AI 첨단 클러스터 조성사업 전략환경영향평가 용역(가격입찰 후 P.Q)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853568&bidPbancOrd=001) | 경기도 시흥시 | 2026-12-02 10:00:00 | 254,545,455원 |
 | [사곡지구 농업용수 수질개선사업 지질조사 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870273&bidPbancOrd=000) | 한국농어촌공사 경북지역본부 | 2026-12-02 11:00:00 | 19,420,909원 |
 | [매월지구 수상태양광발전사업 환경모니터링 사업(수질조사)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869705&bidPbancOrd=000) | 한국농어촌공사 전남지역본부 곡성지사 | 2026-12-02 11:00:00 | 3,800,000원 |
-| [노암지구 급경사지 붕괴위험지구 정비사업 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860417&bidPbancOrd=001) | 전북특별자치도 남원시 | 2026-12-02 12:00:00 | 40,345,455원 |
 | [지수(무동)지구 시비개보수사업 토목공사 폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872579&bidPbancOrd=000) | 한국농어촌공사 경남지역본부 진주.산청지사 | 2026-12-02 14:00:00 | 10,956,364원 |
 | [판교지사 폐수집수시설 수질오염 저감 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872536&bidPbancOrd=000) | 한국지역난방공사 판교지사 | 2026-12-02 15:00:00 | 9,797,000원 |
 | [중보 용수간선 보수 유지관리사업 폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873698&bidPbancOrd=000) | 한국농어촌공사 경남지역본부 거창.함양지사 | 2026-12-02 16:30:00 | 5,727,273원 |
-| [관내 북부권역 도로시설물 일상유지 관리공사 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860775&bidPbancOrd=000) | 국토교통부 부산지방국토관리청 대구국토관리사무소 | 2026-12-03 10:00:00 | 10,554,545원 |
-| [2027년 대기질모델링시스템 및 진단평가프로그램 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861458&bidPbancOrd=000) | 서울특별시 보건환경연구원 | 2026-12-03 10:00:00 | 36,826,364원 |
-| [2027년 서울형대기질모델링시스템 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861468&bidPbancOrd=000) | 서울특별시 보건환경연구원 | 2026-12-03 10:00:00 | 24,848,182원 |
-| [2027년 가연성 생활폐기물 위탁처리 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861716&bidPbancOrd=000) | 충청북도 청주시 | 2026-12-03 10:00:00 | 3,985,000,000원 |
-| [우산각어린이공원 노후시설 정비사업 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860995&bidPbancOrd=001) | 서울특별시 동대문구 | 2026-12-03 10:00:00 | 53,871,818원 |
-| [모락중 교사동 화장실 개선공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859248&bidPbancOrd=000) | 경기도교육청 경기도군포의왕교육지원청 | 2026-12-03 10:00:00 | 15,068,182원 |
-| [관교중 교사2동 장애인편의시설 및 바닥교체공사 건설폐기물처리용역(계속비)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860939&bidPbancOrd=000) | 인천광역시교육청 인천광역시남부교육지원청 | 2026-12-03 10:00:00 | 17,771,818원 |
-| [금정중 화장실 개선공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860856&bidPbancOrd=000) | 경기도교육청 경기도군포의왕교육지원청 | 2026-12-03 10:00:00 | 23,770,000원 |
-| [2026년 권선구 노후 하수박스 유지관리공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860039&bidPbancOrd=000) | 경기도 수원시 권선구 | 2026-12-03 10:00:00 | 26,970,000원 |
-| [함현초 교사동 복도중창교체공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861589&bidPbancOrd=000) | 경기도교육청 경기도시흥교육지원청 | 2026-12-03 10:00:00 | 12,624,545원 |
-| [괴산 삼송4리 경로당 노인보호 구역 개선사업 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859809&bidPbancOrd=000) | 충청북도 도로관리사업소 | 2026-12-03 10:00:00 | 21,363,636원 |
-| [2027년도 파주시 문산권역 음식물류폐기물 위탁처리(단가계약) 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861940&bidPbancOrd=000) | 경기도 파주시 | 2026-12-03 10:00:00 | 401,380,000원 |
-| [2027년도 파주시 금촌권역 음식물류폐기물 위탁처리(단가계약) 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861884&bidPbancOrd=000) | 경기도 파주시 | 2026-12-03 10:00:00 | 984,540,000원 |
-| [전주풍남중 본관동 공간재구조화 리모델링공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857252&bidPbancOrd=000) | 전북특별자치도교육청 전북특별자치도전주교육지원청 | 2026-12-03 10:00:00 | 204,049,091원 |
-| [영천고등학교 급식시설 현대화공사 건설폐기물처리용역 견적제출 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859837&bidPbancOrd=000) | 경상북도교육청 경상북도경주교육지원청 | 2026-12-03 10:00:00 | 10,030,000원 |
-| [(긴급) 복수초등학교 용진분교장 철거공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860612&bidPbancOrd=000) | 충청남도교육청 충청남도금산교육지원청 | 2026-12-03 10:00:00 | 108,265,455원 |
-| [2027년도 음식물류 폐기물 RFID 종량기기 유지·보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862055&bidPbancOrd=000) | 인천광역시 영종구 | 2026-12-03 10:00:00 | 86,666,000원 |
-| [엄사면 향한리 270-1일원 확포장 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861861&bidPbancOrd=000) | 충청남도 계룡시 | 2026-12-03 10:00:00 | 84,560,000원 |
-| [굴현 자연재해위험개선지구 정비사업 폐기물처리용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862146&bidPbancOrd=000) | 경상북도 봉화군 | 2026-12-03 10:00:00 | 151,363,636원 |
-| [안양공고 별관동 외 2동 (본관동, 폐수처리장)  석면해체제거공사  지정폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856369&bidPbancOrd=000) | 경기도교육청 경기도안양과천교육지원청 | 2026-12-03 10:00:00 | 4,800,000원 |
-| [신평면 거산농장 석면해체공사(2차분) 지정폐기물 운반처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862118&bidPbancOrd=000) | 당진도시공사 | 2026-12-03 10:00:00 | 38,854,545원 |
-| [전라우수영 종합정비사업 지장물 철거 건설폐기물 처리 용역(2차)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862492&bidPbancOrd=000) | 전남광주통합특별시 해남군 | 2026-12-03 10:00:00 | 45,004,546원 |
-| [2027년 연수구 및 영흥면 긴급누수복구공사 건설폐기물 운반 및 처리용역(연간계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862504&bidPbancOrd=000) | 인천광역시 상수도사업본부 | 2026-12-03 10:00:00 | 46,537,000원 |
-| [2027년 부산영락공원 사업장 생활계폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862377&bidPbancOrd=000) | 부산시설공단 | 2026-12-03 10:00:00 | 82,504,545원 |
-| [2027년도 음식물류 폐기물 RFID 종량기기 유지·보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862055&bidPbancOrd=001) | 인천광역시 영종구 | 2026-12-03 10:00:00 | 86,666,000원 |
-| [신평면 거산농장 해체공사(2차분) 가연성 폐기물 운반처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862270&bidPbancOrd=000) | 당진도시공사 | 2026-12-03 10:00:00 | 129,190,000원 |
-| [우산각어린이공원 노후시설 정비사업 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861835&bidPbancOrd=000) | 서울특별시 동대문구 | 2026-12-03 10:00:00 | 53,871,818원 |
-| [로봇드론지원센터 시험동 구축 신축공사 건물폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862621&bidPbancOrd=000) | 재단법인 대전테크노파크 | 2026-12-03 10:00:00 | 39,154,951원 |
-| [2026년 하반기 분당구 도로유지관리 보수공사(1구역) 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862221&bidPbancOrd=000) | 경기도 성남시 분당구 | 2026-12-03 10:00:00 | 85,774,545원 |
-| [로봇드론지원센터 시험동 구축 신축공사 건물폐기물 운반용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862699&bidPbancOrd=000) | 재단법인 대전테크노파크 | 2026-12-03 10:00:00 | 20,208,404원 |
-| [동래구 충렬대로 미남교차로 일원 포장보수공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862693&bidPbancOrd=000) | 부산광역시 건설안전시험사업소 | 2026-12-03 10:00:00 | 35,854,545원 |
-| [2026년 하반기 분당구 도로유지관리 보수공사(2구역) 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862403&bidPbancOrd=000) | 경기도 성남시 분당구 | 2026-12-03 10:00:00 | 85,774,545원 |
-| [2026년 권선구 노후 하수박스 유지관리공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860039&bidPbancOrd=001) | 경기도 수원시 권선구 | 2026-12-03 10:00:00 | 26,970,000원 |
-| [2026년 하반기 분당구 도로유지관리 보수공사(3구역) 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862427&bidPbancOrd=000) | 경기도 성남시 분당구 | 2026-12-03 10:00:00 | 85,774,545원 |
-| [청주중앙중 천장교체 및 기타공사 건설폐기물처리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856435&bidPbancOrd=000) | 충청북도교육청 충청북도청주교육지원청 | 2026-12-03 10:00:00 | 21,800,000원 |
-| [신안군 대둔도 LPG시설 구축사업 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862807&bidPbancOrd=000) | 재단법인 한국엘피지사업관리원 | 2026-12-03 10:00:00 | 90,600,000원 |
-| [청주중앙중 외 2교(오창초, 오창중) 교사동 석면폐기물처리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856508&bidPbancOrd=000) | 충청북도교육청 충청북도청주교육지원청 | 2026-12-03 10:00:00 | 42,260,000원 |
-| [2027년 사하구 생활폐기물 수집 운반 대행용역(1구역)(재공고)(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862906&bidPbancOrd=000) | 부산광역시 사하구 | 2026-12-03 10:00:00 | 6,283,001,730원 |
-| [2027년 사하구 생활폐기물 수집 운반 대행용역(2구역)(재공고)(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862949&bidPbancOrd=000) | 부산광역시 사하구 | 2026-12-03 10:00:00 | 6,998,307,130원 |
-| [2027년 사하구 생활폐기물 수집 운반 대행용역(3구역)(재공고)(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862971&bidPbancOrd=000) | 부산광역시 사하구 | 2026-12-03 10:00:00 | 4,981,188,990원 |
-| [2027년도 음식물류 폐기물 RFID 종량기기 유지·보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862574&bidPbancOrd=000) | 인천광역시 영종구 | 2026-12-03 10:00:00 | 86,666,000원 |
-| [대구세명학교 환경개선공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863050&bidPbancOrd=000) | 대구광역시교육청 | 2026-12-03 10:00:00 | 12,447,273원 |
-| [2027년 생활폐기물 수집·운반 대행 용역(1권역) (긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862657&bidPbancOrd=000) | 울산광역시 울주군 | 2026-12-03 10:00:00 | 6,195,760,000원 |
-| [2027년~2028년 생활폐기물 수집·운반 대행 용역(2권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862384&bidPbancOrd=000) | 인천광역시 영종구 | 2026-12-03 10:00:00 | 5,756,851,000원 |
-| [2027년  생활폐기물 수집·운반 대행 용역(2권역) (긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862732&bidPbancOrd=000) | 울산광역시 울주군 | 2026-12-03 10:00:00 | 4,586,750,000원 |
-| [2027년~2028년 생활폐기물 수집·운반 대행 용역(1권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862267&bidPbancOrd=000) | 인천광역시 영종구 | 2026-12-03 10:00:00 | 12,465,067,000원 |
-| [2027년  생활폐기물 수집·운반 대행 용역(3권역) (긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862766&bidPbancOrd=000) | 울산광역시 울주군 | 2026-12-03 10:00:00 | 3,770,180,000원 |
-| [2027년 울주군 공사장생활폐기물 수집·운반 대행 용역(서부권)(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862784&bidPbancOrd=000) | 울산광역시 울주군 | 2026-12-03 10:00:00 | 157,320,000원 |
-| [2027년 울주군 공사장생활폐기물 수집·운반 대행 용역(남부권)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862801&bidPbancOrd=000) | 울산광역시 울주군 | 2026-12-03 10:00:00 | 71,190,000원 |
-| [산외면 원종산 농촌마을하수도 설치사업 건설폐기물처리용역(장기계속 전체분)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863168&bidPbancOrd=000) | 전북특별자치도 정읍시 | 2026-12-03 10:00:00 | 337,740,900원 |
-| [가술천 재해복구사업(2공구) 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863170&bidPbancOrd=000) | 경상남도 산청군 | 2026-12-03 10:00:00 | 375,636,364원 |
-| [산내면 매죽매대 농촌마을하수도 설치사업 건설폐기물처리용역(폐아스콘 장기계속 전체분)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863188&bidPbancOrd=000) | 전북특별자치도 정읍시 | 2026-12-03 10:00:00 | 324,988,180원 |
-| [용역 수의견적 제출안내 공고[봉방작은도서관, 노외공영주차장 폐기물처리용역]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863083&bidPbancOrd=000) | 충청북도 충주시 | 2026-12-03 10:00:00 | 50,027,273원 |
-| [감곡천(통석지구) 지방하천 정비공사 건설폐기물처리용역(장기계속 전체분)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863199&bidPbancOrd=000) | 전북특별자치도 정읍시 | 2026-12-03 10:00:00 | 791,540,000원 |
-| [탕곡지구 마을하수도 설치사업 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863063&bidPbancOrd=000) | 전북특별자치도 순창군 | 2026-12-03 10:00:00 | 365,518,181원 |
-| [2027년 환경자원센터 대형폐기물(가연성) 처리용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863269&bidPbancOrd=000) | 경기도 의정부시 | 2026-12-03 10:00:00 | 841,000,000원 |
-| [오산고 공간재구조화 리모델링공사 건설폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863297&bidPbancOrd=000) | 경기도교육청 오산고등학교 | 2026-12-03 10:00:00 | 29,848,182원 |
 | [연천 세계생태평화정원 조성공사(1단계) 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860236&bidPbancOrd=001) | 경기도 연천군 | 2026-12-03 10:00:00 | 123,584,545원 |
 | [2026년 권선구 노후 하수박스 유지관리공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860039&bidPbancOrd=002) | 경기도 수원시 권선구 | 2026-12-03 10:00:00 | 26,970,000원 |
 | [우산각어린이공원 노후시설 정비사업 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861835&bidPbancOrd=001) | 서울특별시 동대문구 | 2026-12-03 10:00:00 | 53,871,818원 |
 | [2027년도 음식물류 폐기물 RFID 종량기기 유지·보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862574&bidPbancOrd=001) | 인천광역시 영종구 | 2026-12-03 10:00:00 | 86,666,000원 |
 | [화원지구 수원공 수리시설개보수사업 건축·부대공사 폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871810&bidPbancOrd=000) | 한국농어촌공사 영산강사업단 | 2026-12-03 10:00:00 | 22,390,000원 |
 | [산내면 매죽매대 농촌마을하수도 설치사업 건설폐기물처리용역(폐아스콘 장기계속 전체분)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863188&bidPbancOrd=001) | 전북특별자치도 정읍시 | 2026-12-03 10:00:00 | 324,988,180원 |
-| [강동면 안인진리 축구경기장 조성사업 소규모환경영향평가 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863372&bidPbancOrd=000) | 강원특별자치도 강릉시 | 2026-12-03 10:00:00 | 52,000,000원 |
 | [포승 도곡5리(리도213호선) 농어촌도로 소규모 환경영향평가 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870868&bidPbancOrd=000) | 경기도 평택시 안중출장소 | 2026-12-03 10:00:00 | 38,181,818원 |
 | [2027년도 광주전남지사 환경분야(수질 등) 위탁측정 용역 단가계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875755&bidPbancOrd=000) | 한국지역난방공사 광주전남지사 | 2026-12-03 10:30:00 | 15,738,144원 |
-| [농업개발시설 이전사업 공사 폐기물처리 용역(입찰대행)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863044&bidPbancOrd=000) | 경상남도 통영시 | 2026-12-03 11:00:00 | 189,470,000원 |
-| [[넥스트워터] 2027년 고양시 2권역(원능,삼송수질복원센터) 폐기물(하수찌꺼기, 침사협잡물) 운반·처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863016&bidPbancOrd=000) | (주)넥스트워터 | 2026-12-03 11:00:00 | 1,136,340,000원 |
-| [[넥스트워터] 2027년 고양시 1권역(일산·벽제수질복원센터) 폐기물(하수찌꺼기,침사·분뇨협잡물) 운반·처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862970&bidPbancOrd=000) | (주)넥스트워터 | 2026-12-03 11:00:00 | 9,307,090,909원 |
 | [[넥스트워터] 2027년 고양시 1권역(일산·벽제수질복원센터) 폐기물(하수찌꺼기,침사·분뇨협잡물) 운반·처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862970&bidPbancOrd=001) | (주)넥스트워터 | 2026-12-03 11:00:00 | 9,307,090,909원 |
-| [서구동행정복지센터 청사 이전 리모델링공사 건설폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862809&bidPbancOrd=000) | 경상북도 안동시 | 2026-12-03 12:00:00 | 48,280,000원 |
 | [사솔마을 취약지역생활여건개조사업 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875722&bidPbancOrd=000) | 한국농어촌공사 경기지역본부 안성지사 | 2026-12-03 12:00:00 | 5,654,546원 |
-| [고색동 162번지 등 5개소 도로정비공사 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861099&bidPbancOrd=001) | 경기도 수원시 권선구 | 2026-12-03 14:00:00 | 38,169,000원 |
-| [경북대학교 공대8호관 광장 정비공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853409&bidPbancOrd=000) | 경북대학교 | 2026-12-03 14:00:00 | 27,000,000원 |
-| [성산대교북단 야적장 제설 전진기지 임목 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862744&bidPbancOrd=000) | 서울특별시 도로사업소 서부도로사업소 | 2026-12-03 14:00:00 | 18,343,636원 |
-| [대현지구 취약지역생활여건개조사업 폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863086&bidPbancOrd=000) | 한국농어촌공사 경남지역본부 진주.산청지사 | 2026-12-03 14:00:00 | 84,810,000원 |
 | [성산대교북단 야적장 제설 전진기지 임목 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862744&bidPbancOrd=001) | 서울특별시 도로사업소 서부도로사업소 | 2026-12-03 14:00:00 | 18,343,636원 |
 | [고색동 162번지 등 5개소 도로정비공사 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861099&bidPbancOrd=002) | 경기도 수원시 권선구 | 2026-12-03 14:00:00 | 38,169,000원 |
 | [(용수대책)환곡지구 용수로정비 유지관리공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876066&bidPbancOrd=000) | 한국농어촌공사 경남지역본부 창녕지사 | 2026-12-03 14:00:00 | 6,769,091원 |
 | [북삼지구 풍수해생활권 종합정비사업 소규모 환경영향평가 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874531&bidPbancOrd=000) | 경기도 연천군 | 2026-12-03 14:00:00 | 49,863,636원 |
-| [2027년 서울대공원 사업장 생활계 폐기물 운반 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861167&bidPbancOrd=000) | 서울특별시 서울대공원 | 2026-12-03 15:00:00 | 42,705,455원 |
-| [2027년도 폐기물(정수슬러지) 위탁처리 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861238&bidPbancOrd=000) | 경상남도 김해시 | 2026-12-03 16:00:00 | 534,545,455원 |
 | [2026년 해남완도지사 청사부지 포장복구 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877100&bidPbancOrd=000) | 한국농어촌공사 전남지역본부 해남.완도지사 | 2026-12-03 16:00:00 | 13,277,273원 |
-| [호암초 다목적강당 외벽석면철거 지정폐기물 처리용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859796&bidPbancOrd=000) | 경상남도교육청 경상남도함안교육지원청 | 2026-12-04 10:00:00 | 39,180,000원 |
-| [매원초 승강기 교체공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861775&bidPbancOrd=000) | 경기도교육청 경기도수원교육지원청 | 2026-12-04 10:00:00 | 15,739,091원 |
-| [거창읍 중산마을 배급수관로 정비공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861441&bidPbancOrd=000) | 경상남도 거창군 수도사업소 | 2026-12-04 10:00:00 | 33,500,000원 |
-| [호암초 다목적강당 외벽개선공사 건설폐기물 처리용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860520&bidPbancOrd=000) | 경상남도교육청 경상남도함안교육지원청 | 2026-12-04 10:00:00 | 18,451,818원 |
-| [광양초 다목적체육관 수리공사 건설폐기물 처리용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861543&bidPbancOrd=000) | 제주특별자치도교육청 제주시교육지원청 | 2026-12-04 10:00:00 | 35,726,364원 |
-| [2027년 경기도의료원 수원병원 의료폐기물 위탁처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860123&bidPbancOrd=001) | 경기도의료원 수원병원 | 2026-12-04 10:00:00 | 49,892,864원 |
 | [2026년 능인고등학교 배수시설개선 건설폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856350&bidPbancOrd=000) | 대구광역시교육청 능인고등학교 | 2026-12-04 10:00:00 | 18,874,546원 |
 | [남구 회재로 표층 재포장 폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862962&bidPbancOrd=000) | 전남광주통합특별시 종합건설본부 | 2026-12-04 10:00:00 | 18,636,364원 |
 | [율현사거리~밤고개교차로 도로 재포장공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863460&bidPbancOrd=000) | 경기도 이천시 | 2026-12-04 10:00:00 | 69,438,000원 |
@@ -2484,16 +2446,15 @@
 | [왕림 농어촌마을 하수도 정비사업 폐기물처리용역(화룡마을)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867597&bidPbancOrd=000) | 전북특별자치도 고창군 | 2026-12-04 14:00:00 | 81,000,000원 |
 | [흥덕면 송암마을 취약지역 생활여건 개조사업 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867606&bidPbancOrd=000) | 전북특별자치도 고창군 | 2026-12-04 14:00:00 | 75,020,000원 |
 | [언남중 본관동 출입문개선 및 기타공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876062&bidPbancOrd=000) | 서울특별시교육청 서울특별시강남서초교육지원청 | 2026-12-04 14:00:00 | 16,942,727원 |
+| [종암초 서관동 지정폐기물처리용역(용역137)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878661&bidPbancOrd=000) | 서울특별시교육청 서울특별시동부교육지원청 | 2026-12-04 14:00:00 | 15,680,000원 |
 | [2027년 미래개발원 수목 병해충 방제 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878258&bidPbancOrd=000) | 한국지역난방공사 | 2026-12-04 15:00:00 | 17,000,000원 |
 | [외산지구 수리시설개보수사업 폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879439&bidPbancOrd=000) | 한국농어촌공사 경남지역본부 밀양지사 | 2026-12-04 16:00:00 | 11,164,545원 |
 | [2026 충남창조경제혁신센터 TIPS 패밀리 네트워킹 운영](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870085&bidPbancOrd=000) | 충남창조경제혁신센터 | 2026-12-04 17:00:00 | 19,090,909원 |
-| [음식물류폐기물 수집운반 및 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861855&bidPbancOrd=000) | 경북대학교병원 | 2026-12-04 18:00:00 | 41,888,000원 |
-| [폐수(방류수) 수질오염물질 측정대행용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862133&bidPbancOrd=000) | 경북대학교병원 | 2026-12-04 18:00:00 | 130,321,800원 |
+| [종암초 서관동 지정폐기물처리용역(용역137)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880922&bidPbancOrd=000) | 서울특별시교육청 서울특별시동부교육지원청 | 2026-12-04 17:00:00 | 15,680,000원 |
 | [경기여고 화장실개선공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875545&bidPbancOrd=000) | 서울특별시교육청 서울특별시강남서초교육지원청 | 2026-12-04 18:00:00 | 18,150,000원 |
 | [신중초 외 1교(대명중) 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875683&bidPbancOrd=000) | 서울특별시교육청 서울특별시강남서초교육지원청 | 2026-12-04 18:00:00 | 49,799,091원 |
 | [서울고 본관동, 학생회관 내진보강 및 드라이비트 해소공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875721&bidPbancOrd=000) | 서울특별시교육청 서울특별시강남서초교육지원청 | 2026-12-04 18:00:00 | 34,936,364원 |
 | [청담초 외1교(웹툰애니고) 내진보강 및 화장실개선공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863658&bidPbancOrd=000) | 서울특별시교육청 서울특별시강남서초교육지원청 | 2026-12-04 18:00:00 | 44,260,000원 |
-| [2027년도 음식물류 폐기물 전용수거용기 세척대행 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862194&bidPbancOrd=000) | 인천광역시 영종구 | 2026-12-07 10:00:00 | 162,540,000원 |
 | [방치폐기물 행정대집행 용역(폐기물처리)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863768&bidPbancOrd=000) | 충청남도 당진시 | 2026-12-07 10:00:00 | 129,909,091원 |
 | [한가람초 화장실 개선공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864301&bidPbancOrd=000) | 경기도교육청 경기도파주교육지원청 | 2026-12-07 10:00:00 | 25,043,973원 |
 | [임호중학교 석면폐기물 처리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864642&bidPbancOrd=000) | 경상남도교육청 경상남도김해교육지원청 | 2026-12-07 10:00:00 | 12,960,000원 |
@@ -2556,8 +2517,8 @@
 | [국도3호선 세천교 보수 보강공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871563&bidPbancOrd=000) | 국토교통부 부산지방국토관리청 영주국토관리사무소 | 2026-12-07 10:00:00 | 65,272,727원 |
 | [대조시장 일대 하수관로 개량 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871550&bidPbancOrd=000) | 서울특별시 은평구 | 2026-12-07 10:00:00 | 11,421,819원 |
 | [26학년도 울산고 1,2호동 철거,토목 공사 중간처리 폐기물 처리 용역 입찰 공고[긴급]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864424&bidPbancOrd=001) | 울산광역시교육청 울산고등학교 | 2026-12-07 10:00:00 | 598,859,000원 |
-| [2026년 빈집정비(활용) 지원사업 철거공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870739&bidPbancOrd=000) | 강원특별자치도 속초시 | 2026-12-07 10:00:00 | 64,645,455원 |
 | [국립창원대학교 남해캠퍼스 관광융합관 외 2개동 석면 지정폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867388&bidPbancOrd=001) | 국립창원대학교 남해캠퍼스 | 2026-12-07 10:00:00 | 34,100,000원 |
+| [2026년 빈집정비(활용) 지원사업 철거공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870739&bidPbancOrd=000) | 강원특별자치도 속초시 | 2026-12-07 10:00:00 | 64,645,455원 |
 | [2027년 생활자원회수센터 잔재폐기물 처리대행 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866396&bidPbancOrd=000) | 경기도 광주시 | 2026-12-07 11:00:00 | 899,470,000원 |
 | [2027년 대형폐기물(소파 등) 처리대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866547&bidPbancOrd=000) | 경기도 광주시 | 2026-12-07 11:00:00 | 1,335,434,000원 |
 | [2027년 음식물류폐기물 처리대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866585&bidPbancOrd=000) | 경기도 광주시 | 2026-12-07 11:00:00 | 4,862,219,000원 |
@@ -2572,6 +2533,7 @@
 | [2027년 광주시 생활폐기물 수집·운반 대행용역(6권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866922&bidPbancOrd=000) | 경기도 광주시 | 2026-12-07 11:00:00 | 5,350,532,830원 |
 | [2027년 광주시 생활폐기물 수집·운반 대행용역(7권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866978&bidPbancOrd=000) | 경기도 광주시 | 2026-12-07 11:00:00 | 5,567,285,900원 |
 | [상서 봉은마을 농어촌 취약지역 생활여건 개조사업 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867553&bidPbancOrd=000) | 전북특별자치도 부안군 | 2026-12-07 11:00:00 | 104,862,727원 |
+| [2026년 수원사업소 장안열원 조경관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880931&bidPbancOrd=000) | 한국지역난방공사 수원사업소 | 2026-12-07 11:00:00 | 8,116,364원 |
 | [대창중학교 내진성능부적정 건물 개축(불연성)건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865110&bidPbancOrd=000) | 경상북도예천교육청 대창중학교 | 2026-12-07 12:00:00 | 183,696,364원 |
 | [2027년 대형폐기물 수집·운반·처리 대행 용역(2권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866332&bidPbancOrd=000) | 전남광주통합특별시 여수시 | 2026-12-07 12:00:00 | 837,363,636원 |
 | [2027년 대형폐기물 수집·운반·처리 대행 용역(3권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866938&bidPbancOrd=000) | 전남광주통합특별시 여수시 | 2026-12-07 12:00:00 | 448,347,273원 |
@@ -2594,8 +2556,7 @@
 | [월촌중 급식실 증축 및 기타공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863796&bidPbancOrd=000) | 서울특별시교육청 서울특별시강서양천교육지원청 | 2026-12-07 15:00:00 | 67,810,000원 |
 | [강신중 외 3교(남명초, 양천중, 신목고) 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863923&bidPbancOrd=000) | 서울특별시교육청 서울특별시강서양천교육지원청 | 2026-12-07 15:00:00 | 110,489,546원 |
 | [2027년 대형폐기물(폐목재) 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865476&bidPbancOrd=000) | 경상남도 의령군 | 2026-12-07 15:00:00 | 72,000,000원 |
-| [2027년 정부서울청사 사업장폐기물 처리 위탁 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861933&bidPbancOrd=000) | 행정안전부 정부청사관리본부 서울청사관리소 | 2026-12-08 10:00:00 | 44,972,727원 |
-| [2027년 경기도의료원 수원병원 의료폐기물 위탁처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863095&bidPbancOrd=000) | 경기도의료원 수원병원 | 2026-12-08 10:00:00 | 49,892,864원 |
+| [서울용답초 본관동 석면해체제거공사 지정폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881674&bidPbancOrd=000) | 서울특별시교육청 서울특별시성동광진교육지원청 | 2026-12-07 15:00:00 | 11,360,000원 |
 | [광주전남제주환경본부 유역관리부 수질오염방제 업무용차량 임차(무쏘EV,1 대)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853011&bidPbancOrd=000) | 한국환경공단 광주전남제주환경본부 | 2026-12-08 10:00:00 | 36,585,164원 |
 | [태화(오성)탄광 수질정화시설 전면책임감리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864398&bidPbancOrd=000) | 한국광해광업공단 | 2026-12-08 10:00:00 | 1,300,526,364원 |
 | [대형폐기물 및 특수규격봉투(PP마대) 수집·운반·처리 민간대행사업](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864948&bidPbancOrd=000) | 대전광역시 유성구 | 2026-12-08 10:00:00 | 5,723,610,000원 |
@@ -2671,11 +2632,11 @@
 | [구)우산중학교 본관동 철거공사 폐기물처리(폐유리, 폐타일) 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870738&bidPbancOrd=001) | 경상북도교육청 경상북도울릉교육지원청 | 2026-12-08 10:00:00 | 11,010,000원 |
 | [2027년 대형폐기물 폐합성수지  위탁처리 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872031&bidPbancOrd=000) | 부산광역시 동구 | 2026-12-08 10:00:00 | 215,018,182원 |
 | [명지동 190번지 해체공사 폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870603&bidPbancOrd=001) | 부산광역시 강서구 | 2026-12-08 10:00:00 | 8,363,636원 |
+| [불광천 정비공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869649&bidPbancOrd=001) | 서울특별시 마포구 | 2026-12-08 10:00:00 | 35,766,364원 |
+| [2027년 대형폐기물 폐합성수지  위탁처리 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872031&bidPbancOrd=001) | 부산광역시 동구 | 2026-12-08 10:00:00 | 215,018,182원 |
 | [통영 광도지구 하천재해예방사업 전략 및 소규모환경영향평가 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848801&bidPbancOrd=000) | 경상남도 | 2026-12-08 10:00:00 | 102,090,909원 |
 | [창녕 중대지구 하천재해예방사업 전략 및 소규모환경영향평가 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848837&bidPbancOrd=000) | 경상남도 | 2026-12-08 10:00:00 | 107,272,727원 |
 | [영천시 상수원 수질관리계획 수립 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863401&bidPbancOrd=000) | 경상북도 영천시 상수도사업소 | 2026-12-08 10:00:00 | 37,200,000원 |
-| [불광천 정비공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869649&bidPbancOrd=001) | 서울특별시 마포구 | 2026-12-08 10:00:00 | 35,766,364원 |
-| [2027년 대형폐기물 폐합성수지  위탁처리 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872031&bidPbancOrd=001) | 부산광역시 동구 | 2026-12-08 10:00:00 | 215,018,182원 |
 | [율곡 문림마을 노후관로 정비사업 폐기물처리용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875364&bidPbancOrd=000) | 경상남도 합천군 | 2026-12-08 10:01:00 | 71,436,364원 |
 | [율곡 본천마을 노후관로 정비사업 폐기물처리용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875368&bidPbancOrd=000) | 경상남도 합천군 | 2026-12-08 10:01:00 | 52,309,091원 |
 | [광성초 화장실 개선공사 건설폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871146&bidPbancOrd=000) | 경기도교육청 경기도화성오산교육지원청 | 2026-12-08 10:10:00 | 20,893,636원 |
@@ -2749,7 +2710,6 @@
 | [한국소방마이스터고등학교 직업계고 학점제 공간조성공사 건설폐기물 처리 용역 수의계약 견적 제출 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875271&bidPbancOrd=000) | 강원특별자치도교육청 한국소방마이스터고등학교 | 2026-12-08 12:00:00 | 21,349,091원 |
 | [2027년 대형폐기물 수집·운반·처리 대행 용역(3권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875156&bidPbancOrd=001) | 전남광주통합특별시 여수시 | 2026-12-08 12:00:00 | 493,182,000원 |
 | [2027년 대형폐기물 수집·운반·처리 대행 용역(2권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875147&bidPbancOrd=001) | 전남광주통합특별시 여수시 | 2026-12-08 12:00:00 | 921,100,000원 |
-| [2027년 한국소리문화의전당 미화(조경포함)청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859362&bidPbancOrd=001) | 한국소리문화의전당 수탁운영학교법인 우석학원 | 2026-12-08 14:00:00 | 510,714,545원 |
 | [2027년~2028년 생활폐기물 수집 운반 청소대행사업(1구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863814&bidPbancOrd=000) | 경기도 의왕시 | 2026-12-08 14:00:00 | 4,460,221,000원 |
 | [2027년~2028년 생활폐기물 수집 운반 청소대행사업(2구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863822&bidPbancOrd=000) | 경기도 의왕시 | 2026-12-08 14:00:00 | 5,026,153,000원 |
 | [2027년~2028년 생활폐기물 수집 운반 청소대행사업(3구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863826&bidPbancOrd=000) | 경기도 의왕시 | 2026-12-08 14:00:00 | 3,608,938,000원 |
@@ -2807,7 +2767,6 @@
 | [한일병원 의료폐기물 위탁처리 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868943&bidPbancOrd=000) | 의료법인한전의료재단한일병원 | 2026-12-08 15:00:00 | 316,209,330원 |
 | [2027년 목포해양경찰서 경비함정 발생 지정폐기물 처리(연간단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865593&bidPbancOrd=000) | 해양경찰청 서해지방해양경찰청 목포해양경찰서 | 2026-12-08 15:00:00 | 13,636,364원 |
 | [의정부시 생활폐기물 소각시설 대기오염측정기기 유지관리용역(2027년)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868876&bidPbancOrd=000) | 한종산업개발 주식회사 | 2026-12-08 15:00:00 | 38,727,273원 |
-| [경산시 공공하수처리시설 수질(TMS) 측정기기 유지관리 용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859351&bidPbancOrd=000) | 경상북도 경산시 맑은물사업본부 하수도과 | 2026-12-08 17:00:00 | 437,181,818원 |
 | [2027년 한국소리문화의전당 미화(조경포함)청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859362&bidPbancOrd=002) | 한국소리문화의전당 수탁운영학교법인 우석학원 | 2026-12-08 17:00:00 | 510,714,545원 |
 | [2027년 한국소리문화의전당 미화(조경포함)청소용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859362&bidPbancOrd=003) | 한국소리문화의전당 수탁운영학교법인 우석학원 | 2026-12-08 17:00:00 | 510,714,545원 |
 | [지촌천 불법시설물 철거 후속 정비사업(용담리 830-4번지 일원) 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873310&bidPbancOrd=000) | 강원특별자치도 화천군 | 2026-12-08 17:00:00 | 22,881,818원 |
@@ -2939,21 +2898,23 @@
 | [환경기초시설 악취개선사업(3차분) 건설폐기물(혼합건설폐기물, 폐아스콘, 폐콘크리트) 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875886&bidPbancOrd=000) | 전북특별자치도 익산시 상하수도사업단 | 2026-12-09 12:00:00 | 39,470,000원 |
 | [재활용종합단지 내 도로 포장 공사 건설폐기물(폐아스콘) 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875478&bidPbancOrd=000) | 리뉴어스 주식회사 | 2026-12-09 12:00:00 | 36,860,000원 |
 | [보성군 비상급수 연계관로사업 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876454&bidPbancOrd=000) | 전남광주통합특별시 보성군 | 2026-12-09 12:00:00 | 437,100,000원 |
-| [풍암교차로 정체구간 교통처리 개선사업 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871339&bidPbancOrd=000) | 전남광주통합특별시 광주청사 | 2026-12-09 12:00:00 | 200,900,000원 |
 | [포남2처리분구 하수관로 정비사업 건설폐기물처리용역(절삭후덧씌우기,강릉대로457번길 외) ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874809&bidPbancOrd=000) | 강원특별자치도 강릉시 상하수도사업소 | 2026-12-09 12:00:00 | 64,681,818원 |
 | [기지초등학교 외 1교(당진중) 석면텍스철거 지정폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876586&bidPbancOrd=000) | 충청남도교육청 충청남도당진교육지원청 | 2026-12-09 12:00:00 | 22,560,000원 |
 | [충북대병원 음식물류 폐기물 위탁처리용역 단가계약 (재공고)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878289&bidPbancOrd=000) | 충북대학교병원 | 2026-12-09 12:00:00 | 24,389,091원 |
 | [평은면 갈분소하천 정비공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878549&bidPbancOrd=000) | 경상북도 영주시 | 2026-12-09 12:00:00 | 75,790,909원 |
 | [배나무골천 소하천정비사업 폐기물처리용역 수의견적 제출안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878678&bidPbancOrd=000) | 강원특별자치도 영월군 | 2026-12-09 12:00:00 | 89,727,273원 |
+| [2027년 부안군 분뇨(축분병합)공공처리시설 폐기물(가축분뇨처리오니) 수집운반 및 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874127&bidPbancOrd=001) | 리뉴어스 주식회사 | 2026-12-09 12:00:00 | 43,500,000원 |
+| [2027년 부안군 분뇨(축분병합)공공처리시설 폐기물(탈수찌꺼기) 수집운반 및 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874279&bidPbancOrd=001) | 리뉴어스 주식회사 | 2026-12-09 12:00:00 | 120,166,455원 |
+| [풍암교차로 정체구간 교통처리 개선사업 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871339&bidPbancOrd=000) | 전남광주통합특별시 광주청사 | 2026-12-09 12:00:00 | 200,900,000원 |
 | [세동소하천 정비(재해복구)사업(2단계) 폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876802&bidPbancOrd=000) | 전남광주통합특별시 서구 | 2026-12-09 12:00:00 | 31,009,091원 |
 | [2027년 의료폐기물 위탁처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866430&bidPbancOrd=000) | 울진군의료원 | 2026-12-09 14:00:00 | 209,100,000원 |
 | [해창 자연재해위험개선지구 정비사업 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868107&bidPbancOrd=000) | 전남광주통합특별시 진도군 | 2026-12-09 14:00:00 | 988,140,000원 |
 | [2027년 음식물류폐기물 처리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870073&bidPbancOrd=000) | 전남광주통합특별시 동구 | 2026-12-09 14:00:00 | 272,640,000원 |
 | [2027년 음식물류 폐기물 민간위탁 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875835&bidPbancOrd=000) | 서울특별시 성동구 | 2026-12-09 14:00:00 | 811,316,000원 |
-| [화본 자연재해위험개선지구 정비사업 소규모 환경영향평가용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875010&bidPbancOrd=000) | 대구광역시 군위군 | 2026-12-09 14:00:00 | 109,273,636원 |
 | [2027년  왕송공공하수처리시설 수질TMS 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877074&bidPbancOrd=000) | 경기도 의왕시 | 2026-12-09 14:00:00 | 83,500,000원 |
 | [2027년 ~ 2028년 그 밖의 폐기물(생활) 운반·처리 대행 용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877909&bidPbancOrd=000) | 인천광역시 영종구 | 2026-12-09 14:00:00 | 2,248,444,000원 |
 | [불광천 정비공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878497&bidPbancOrd=000) | 서울특별시 마포구 | 2026-12-09 14:00:00 | 35,766,364원 |
+| [화본 자연재해위험개선지구 정비사업 소규모 환경영향평가용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875010&bidPbancOrd=000) | 대구광역시 군위군 | 2026-12-09 14:00:00 | 109,273,636원 |
 | [2027년~2028년 생활폐기물 수집·운반 대행 용역(1권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878077&bidPbancOrd=000) | 인천광역시 영종구 | 2026-12-09 15:00:00 | 12,465,067,000원 |
 | [2027년~2028년 생활폐기물 수집·운반 대행 용역(2권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878234&bidPbancOrd=000) | 인천광역시 영종구 | 2026-12-09 15:00:00 | 5,756,851,000원 |
 | [사내체육공원 환경정비사업 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874512&bidPbancOrd=000) | 강원특별자치도 화천군 | 2026-12-09 16:00:00 | 58,000,000원 |
@@ -3018,7 +2979,6 @@
 | [2027년도 사업장 일반폐기물 처리용역 소액수의 견적 제출 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873565&bidPbancOrd=000) | 경기도립의료원 파주병원 | 2026-12-10 10:00:00 | 26,181,818원 |
 | [상촌중 교사1동 화장실 개선공사 건설폐기물 처리용역(계속비)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875910&bidPbancOrd=000) | 경기도교육청 경기도수원교육지원청 | 2026-12-10 10:00:00 | 12,580,000원 |
 | [구운초 정문 안전개선공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875995&bidPbancOrd=000) | 경기도교육청 경기도수원교육지원청 | 2026-12-10 10:00:00 | 7,970,000원 |
-| [신길천 수질개선공사 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872992&bidPbancOrd=000) | 경기도 안산시 | 2026-12-10 10:00:00 | 145,454,546원 |
 | [알천남로(경주교~알천교) 포장정비공사 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876958&bidPbancOrd=000) | 경상북도 경주시 | 2026-12-10 10:00:00 | 20,900,000원 |
 | [알천남로(경주교~알천교) 포장정비공사 폐기물 운반용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876985&bidPbancOrd=000) | 경상북도 경주시 | 2026-12-10 10:00:00 | 9,590,000원 |
 | [창용초 교사1호동 내진보강공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874040&bidPbancOrd=000) | 경기도교육청 경기도수원교육지원청 | 2026-12-10 10:00:00 | 29,499,009원 |
@@ -3038,8 +2998,57 @@
 | [2027년 대형폐기물 폐합성수지  위탁처리 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879106&bidPbancOrd=000) | 부산광역시 동구 | 2026-12-10 10:00:00 | 215,018,182원 |
 | [증평여중 본관 외 1동(후관) 석면폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871525&bidPbancOrd=000) | 충청북도교육청 충청북도괴산증평교육지원청 | 2026-12-10 10:00:00 | 25,909,090원 |
 | [원미고 본관동 화장실 개선공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879883&bidPbancOrd=000) | 경기도교육청 경기도부천교육지원청 | 2026-12-10 10:00:00 | 17,991,818원 |
+| [신길천 수질개선공사 실시설계 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872992&bidPbancOrd=000) | 경기도 안산시 | 2026-12-10 10:00:00 | 145,454,546원 |
 | [갈리천(소하천) 정비사업(1공구) 소규모 환경영향평가 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879566&bidPbancOrd=000) | 울산광역시 남구 | 2026-12-10 10:00:00 | 54,545,455원 |
+| [2027년 하수도 수선공사(연간단가) 1,2권역 건설폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877853&bidPbancOrd=000) | 대전광역시 유성구 | 2026-12-10 10:00:00 | 44,917,273원 |
+| [2027년 하수도 수선공사(연간단가) 1, 2권역 건설폐기물 운반용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879728&bidPbancOrd=000) | 대전광역시 유성구 | 2026-12-10 10:00:00 | 27,028,182원 |
+| [2027년 서울물재생시설공단 폐기물 수집·운반 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880197&bidPbancOrd=000) | 서울물재생시설공단 | 2026-12-10 10:00:00 | 7,974,225,455원 |
+| [서구반다비체육센터 건립공사 폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877772&bidPbancOrd=000) | 대전광역시 서구 | 2026-12-10 10:00:00 | 158,159,091원 |
+| [2027년 자원회수시설 등 반입불가폐기물 처리대행용역 계약(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880201&bidPbancOrd=000) | 서울특별시 성북구 | 2026-12-10 10:00:00 | 2,500,000,000원 |
+| [2027년 평택에코센터 반입불가 폐기물[폐매트리스]처리 용역(단가계약)(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878821&bidPbancOrd=000) | 경기도 평택시 | 2026-12-10 10:00:00 | 323,988,000원 |
+| [대구북중학교 외 1교(평리중) 환경개선공사 가연성폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878567&bidPbancOrd=000) | 대구광역시교육청 대구광역시서부교육지원청 | 2026-12-10 10:00:00 | 24,736,364원 |
+| [선산읍 뉴빌리지사업 복합생활문화센터 조성부지 건축물 해체공사 폐기물처리용역(완전리118-1,-2)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880519&bidPbancOrd=000) | 경상북도 구미시 | 2026-12-10 10:00:00 | 35,230,000원 |
+| [대구북중학교 외 1교(평리중) 환경개선공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878643&bidPbancOrd=000) | 대구광역시교육청 대구광역시서부교육지원청 | 2026-12-10 10:00:00 | 53,340,909원 |
+| [산동 임천 농어촌도로(리도209호) 개설공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880593&bidPbancOrd=000) | 경상북도 구미시 | 2026-12-10 10:00:00 | 31,400,000원 |
+| [2027년 용연수질개선사업소 하수슬러지 위탁운반 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863863&bidPbancOrd=001) | 울산광역시 | 2026-12-10 10:00:00 | 246,631,000원 |
+| [반월초 교실출입문 교체공사 건설폐기물처리용역 전자견적 제출 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880730&bidPbancOrd=000) | 경기도교육청 경기도안산교육지원청 | 2026-12-10 10:00:00 | 14,559,091원 |
+| [2027년 청주시 수질계측기 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880857&bidPbancOrd=000) | 충청북도 청주시 | 2026-12-10 10:00:00 | 48,154,545원 |
+| [2027년 평택에코센터 반입불가 폐기물[불연성(폐도자기 등)]처리 용역(단가계약)(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878776&bidPbancOrd=000) | 경기도 평택시 | 2026-12-10 10:00:00 | 189,941,000원 |
+| [공룡박물관 로비바닥 개선공사 건설폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880968&bidPbancOrd=000) | 전남광주통합특별시 해남군 | 2026-12-10 10:00:00 | 28,355,455원 |
+| [울산과학기술원 2027년 재정사업 연구동  연구실 폐기물 수집·운반 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880343&bidPbancOrd=000) | 울산과학기술원 | 2026-12-10 10:00:00 | 31,363,636원 |
+| [울산과학기술원 2027년 재정건물 사업장 생활폐기물 위탁 처리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880343&bidPbancOrd=001) | 울산과학기술원 | 2026-12-10 10:00:00 | 31,363,636원 |
+| [2027년 하천 수질자동측정기 위탁점검관리](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880743&bidPbancOrd=000) | 부산광역시 보건환경연구원 | 2026-12-10 10:00:00 | 78,060,000원 |
+| [[긴급] 매괴고등학교 후관 개축 및 기타 공사 관련 폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881029&bidPbancOrd=000) | 충청북도교육청 매괴고등학교 | 2026-12-10 10:00:00 | 638,312,461원 |
+| [대구보건고등학교 시설사업(공간재구조화, 영역단위공간혁신, 수요자맞춤형) 재활용 폐기물 처리 용역 소액수의 견적제출 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880954&bidPbancOrd=000) | 대구광역시교육청 대구보건고등학교 | 2026-12-10 10:00:00 | 36,397,273원 |
+| [모충초 본관 공간재구조화공사 가연성 폐기물 처리용역 수의계약 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878731&bidPbancOrd=000) | 충청북도교육청 충청북도청주교육지원청 | 2026-12-10 10:00:00 | 45,298,182원 |
+| [대구보건고등학교 시설사업(공간재구조화, 영역단위공간혁신, 수요자맞춤형) 폐기물 처리 용역 소액수의 견적제출 안내공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881132&bidPbancOrd=000) | 대구광역시교육청 대구보건고등학교 | 2026-12-10 10:00:00 | 39,786,364원 |
+| [2027년 화성시 수질복원센터 협잡물 운반 및 처리용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881096&bidPbancOrd=000) | 경기도 화성시 맑은물사업소 | 2026-12-10 10:00:00 | 630,545,455원 |
+| [2027년 화성시  수질복원센터 하수슬러지 운반 및 처리용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875424&bidPbancOrd=000) | 경기도 화성시 맑은물사업소 | 2026-12-10 10:00:00 | 11,760,000,000원 |
+| [청평중 체육관 샌드위치패널 개선공사 건설폐기물 처리용역(계속비)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880716&bidPbancOrd=000) | 경기도교육청 경기도가평교육지원청 | 2026-12-10 10:00:00 | 34,712,580원 |
+| [가평유 다목적강당 증축공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881028&bidPbancOrd=000) | 경기도교육청 경기도가평교육지원청 | 2026-12-10 10:00:00 | 35,453,500원 |
+| [2027년 음식물류폐기물 RFID 개별계량장비 유지보수(연간)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871489&bidPbancOrd=000) | 인천광역시 계양구 | 2026-12-10 10:00:00 | 56,666,364원 |
+| [2027년 화성시 수질복원센터 협잡물 운반 및 처리용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881096&bidPbancOrd=001) | 경기도 화성시 맑은물사업소 | 2026-12-10 10:00:00 | 630,545,455원 |
+| [2027년 대형폐기물 처리 대행용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880767&bidPbancOrd=000) | 인천광역시 서해구 | 2026-12-10 10:00:00 | 487,832,920원 |
+| [2026년 하반기 부평구 지방하천 준설공사 폐기물처리 용역(준설토)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880950&bidPbancOrd=000) | 인천광역시 부평구 | 2026-12-10 10:00:00 | 26,005,455원 |
+| [새꿈어린이공원 재조성공사  폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877790&bidPbancOrd=000) | 서울특별시 용산구 | 2026-12-10 10:00:00 | 35,636,363원 |
+| [2027년 청주시 수질계측기 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880857&bidPbancOrd=001) | 충청북도 청주시 | 2026-12-10 10:00:00 | 48,154,545원 |
+| [공산처리구역 노후차집관로 정비사업 건설폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01869769&bidPbancOrd=000) | 전라남도 나주시 하수도사업소 | 2026-12-10 10:00:00 | 183,572,727원 |
+| [2027년 폐합성수지류 등 폐기물 처리 용역(연간단가)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881490&bidPbancOrd=000) | 서울특별시 종로구 | 2026-12-10 10:00:00 | 828,000,000원 |
+| [2027년~2028년 생활폐기물 수집운반 대행 용역(1권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881577&bidPbancOrd=000) | 울산광역시 동구 | 2026-12-10 10:00:00 | 3,488,858,120원 |
+| [2027년~2028년 생활폐기물 수집운반 대행 용역(2권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881616&bidPbancOrd=000) | 울산광역시 동구 | 2026-12-10 10:00:00 | 3,916,589,520원 |
+| [서울남부초등학교 그린스마트 미래학교 리모델링 공사 건설폐기물처리용역(장기계속)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868243&bidPbancOrd=000) | 서울특별시교육청 서울특별시동작관악교육지원청 | 2026-12-10 10:00:00 | 170,751,819원 |
+| [2027년~2028년 생활폐기물 수집운반 대행 용역(3권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881642&bidPbancOrd=000) | 울산광역시 동구 | 2026-12-10 10:00:00 | 2,482,499,420원 |
+| [2027년~2028년 생활폐기물 수집운반 대행 용역(4권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881659&bidPbancOrd=000) | 울산광역시 동구 | 2026-12-10 10:00:00 | 3,059,454,560원 |
+| [서울난향초등학교 교사동 통합형 시설개선 공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880510&bidPbancOrd=000) | 서울특별시교육청 서울특별시동작관악교육지원청 | 2026-12-10 10:00:00 | 46,519,091원 |
+| [서운중 외 2교(인혜학교, 서운고) 지정폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881629&bidPbancOrd=000) | 인천광역시교육청 인천광역시북부교육지원청 | 2026-12-10 10:00:00 | 63,310,000원 |
+| [자전거 펌프트랙 조성공사 임목폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878891&bidPbancOrd=000) | 울산광역시 | 2026-12-10 10:00:00 | 34,385,455원 |
+| [부평서초 외 1교(부원중, 부평여고) 지정폐기물 처리 용역(계속비)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881645&bidPbancOrd=000) | 인천광역시교육청 인천광역시북부교육지원청 | 2026-12-10 10:00:00 | 25,960,000원 |
+| [부흥초 지정폐기물 처리 용역(계속비)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881652&bidPbancOrd=000) | 인천광역시교육청 인천광역시북부교육지원청 | 2026-12-10 10:00:00 | 54,300,000원 |
 | [2027년 통영 생활폐기물매립장 정지 및 복토작업 중기임차](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868816&bidPbancOrd=000) | 경상남도 통영시 | 2026-12-10 11:00:00 | 166,800,000원 |
+| [양지읍 제일리 291번지 일원 배수관로 설치공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880114&bidPbancOrd=000) | 경기도 용인시 | 2026-12-10 11:00:00 | 26,554,545원 |
+| [2027년도 생활·재활용가능자원·음식물류폐기물·가정사업계 수집·운반 대행(검단1권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880516&bidPbancOrd=000) | 인천광역시 검단구 | 2026-12-10 11:00:00 | 4,233,762,180원 |
+| [2027년도 생활·재활용가능자원·음식물류폐기물·가정사업계폐기물 수집·운반 대행(2권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879741&bidPbancOrd=000) | 인천광역시 검단구 | 2026-12-10 11:00:00 | 2,482,682,900원 |
+| [국민건강보험공단 본부 제2사옥 청소조경관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881083&bidPbancOrd=000) | 국민건강보험공단 | 2026-12-10 11:00:00 | 767,489,700원 |
 | [산림연구원 명품 숲 경관조성사업(2단계) 건설폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868893&bidPbancOrd=000) | 전남광주통합특별시 산림연구원 | 2026-12-10 12:00:00 | 79,300,000원 |
 | [구성창용 및 신봉지구 소규모공공하수처리시설사업 폐기물처리 용역(폐콘크리트, 건설오니)(입찰대행)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870210&bidPbancOrd=000) | 충청남도 아산시 | 2026-12-10 12:00:00 | 401,718,182원 |
 | [구성창용 및 신봉지구 소규모공공하수처리시설사업 폐기물처리 용역(폐아스콘)(입찰대행)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870316&bidPbancOrd=000) | 충청남도 아산시 | 2026-12-10 12:00:00 | 413,681,818원 |
@@ -3051,6 +3060,9 @@
 | [2027년 공공폐수처리시설 폐기물 대행처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874820&bidPbancOrd=000) | 서산시시설관리공단 | 2026-12-10 12:00:00 | 362,000,000원 |
 | [양재초 교사동 및 다목적강당 방수공사 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871577&bidPbancOrd=000) | 서울특별시교육청 서울특별시강남서초교육지원청 | 2026-12-10 12:00:00 | 87,750,000원 |
 | [남원시 대산매립장 순환이용 정비사업 건설폐기물 처리 용역 (장기 계속)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874993&bidPbancOrd=000) | 전북특별자치도 남원시 | 2026-12-10 12:00:00 | 182,170,909원 |
+| [제비원로(성창여고입구~운안교사거리) 노후 가로등 교체공사 폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881635&bidPbancOrd=000) | 경상북도 안동시 | 2026-12-10 12:00:00 | 32,727,273원 |
+| [반송여자중학교 본관 및 별관 화장실 보수공사 건설폐기물 처리용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881602&bidPbancOrd=000) | 경상남도교육청 경상남도창원교육지원청 | 2026-12-10 12:00:00 | 16,747,273원 |
+| [순천시 지식산업센터 건립 건설폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881802&bidPbancOrd=000) | 전남광주통합특별시 순천시 | 2026-12-10 12:00:00 | 20,287,273원 |
 | [2027년 우드칩폐기물 재활용 위탁처리용역 단가계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871730&bidPbancOrd=000) | 한국지역난방공사 대구지사 | 2026-12-10 14:00:00 | 279,850,000원 |
 | [화성직업훈련교도소 음식물류폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872508&bidPbancOrd=000) | 법무부 서울지방교정청 화성직업훈련교도소 | 2026-12-10 14:00:00 | 86,145,455원 |
 | [2027년 일반폐기물 수집 운반 처리 단가 계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873423&bidPbancOrd=000) | 농촌진흥청 국립농업과학원 | 2026-12-10 14:00:00 | 79,090,909원 |
@@ -3062,6 +3074,14 @@
 | [대구의료원 사업장생활계폐기물 운반 및 처리용역 입찰 공고(소액수의 견적제출 안내)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879347&bidPbancOrd=000) | 대구의료원 | 2026-12-10 14:00:00 | 48,500,000원 |
 | [대구의료원 사업장 일반폐기물(의료기관 일회용기저귀) 운반 및 처리용역 공고(소액수의 견적제출 안내)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879854&bidPbancOrd=000) | 대구의료원 | 2026-12-10 14:00:00 | 39,272,727원 |
 | [의정부시 생활폐기물 소각시설 자가측정 대행(대기,수질)용역(2027년)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876713&bidPbancOrd=000) | 한종산업개발 주식회사 | 2026-12-10 14:00:00 | 27,181,091원 |
+| [2027~2029년 공동주택 재활용가능 폐기물(폐플라스틱) 민간 처리 대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879589&bidPbancOrd=000) | 강원특별자치도 원주시 | 2026-12-10 14:00:00 | 1,874,748,000원 |
+| [2027년 평택에코센터 반입불가 폐기물[가연성 혼합류]처리 용역(A권역, 단가계약)(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878879&bidPbancOrd=000) | 경기도 평택시 | 2026-12-10 14:00:00 | 1,649,913,000원 |
+| [2027년 평택에코센터 반입불가 폐기물[가연성 혼합류]처리 용역(B권역, 단가계약)(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878909&bidPbancOrd=000) | 경기도 평택시 | 2026-12-10 14:00:00 | 1,649,913,000원 |
+| [삼목지하차도 외 2개소 보수·보강공사 폐기물처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881119&bidPbancOrd=000) | 인천광역시 영종구 | 2026-12-10 14:00:00 | 26,410,000원 |
+| [성산대교북단 야적장 제설 전진기지 임목 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881301&bidPbancOrd=000) | 서울특별시 도로사업소 서부도로사업소 | 2026-12-10 14:00:00 | 18,343,637원 |
+| [2026년 서울대공원 건축시설물 건설폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881352&bidPbancOrd=000) | 서울특별시 서울대공원 | 2026-12-10 14:00:00 | 5,630,000원 |
+| [2027년 서울대공원 사업장 생활계 폐기물 운반 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880446&bidPbancOrd=000) | 서울특별시 서울대공원 | 2026-12-10 15:00:00 | 42,705,455원 |
+| [문창중학교 외 2교(신남성초, 남사초) 드라이비트 해소 및 기타공사 건설폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879132&bidPbancOrd=000) | 서울특별시교육청 서울특별시동작관악교육지원청 | 2026-12-10 15:00:00 | 108,681,819원 |
 | [포천시 음식물류폐기물 처리대행 용역(A권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872463&bidPbancOrd=000) | 경기도 포천시 | 2026-12-10 16:00:00 | 168,000원 |
 | [포천시 음식물류 폐기물 처리대행 용역(B권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872517&bidPbancOrd=000) | 경기도 포천시 | 2026-12-10 16:00:00 | 168,000원 |
 | [사내체육공원 환경정비사업 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879643&bidPbancOrd=000) | 강원특별자치도 화천군 | 2026-12-10 16:00:00 | 58,000,000원 |
@@ -3097,11 +3117,15 @@
 | [방길 자연재해위험개선지구 정비사업 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878835&bidPbancOrd=002) | 충청남도 서산시 | 2026-12-11 10:00:00 | 1,259,709,092원 |
 | [방길 자연재해위험개선지구 정비사업 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879215&bidPbancOrd=000) | 충청남도 서산시 | 2026-12-11 10:00:00 | 1,259,709,092원 |
 | [운암2길지구 자연재해위험개선지구 정비사업 소규모환경영향평가 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876658&bidPbancOrd=000) | 충청북도 청주시 | 2026-12-11 10:00:00 | 174,545,455원 |
+| [2027년 사업장 생활계 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879820&bidPbancOrd=000) | 국가보훈부 국립대전현충원 | 2026-12-11 10:00:00 | 53,470,000원 |
+| [수진2 취락지구 정비공사(소로3-645호선 등 5개 노선) 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880537&bidPbancOrd=000) | 경기도 성남시 수정구 | 2026-12-11 10:00:00 | 31,304,000원 |
+| [2027년 정부과천청사 사업장(생활계) 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879133&bidPbancOrd=000) | 행정안전부 정부청사관리본부 과천청사관리소 | 2026-12-11 10:00:00 | 39,300,000원 |
 | [2027년~2028년 음성군 산업단지 공공폐수처리시설 수질TMS측정기기 유지관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866075&bidPbancOrd=000) | 충청북도 음성군 | 2026-12-11 12:00:00 | 452,109,091원 |
 | [2027년 구청사 사업장 생활계 폐기물처리 위탁 용역 단가계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863765&bidPbancOrd=000) | 부산광역시 부산진구 | 2026-12-11 12:00:00 | 30,782,364원 |
 | [청원구 제설기지 건축물 철거공사 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875591&bidPbancOrd=000) | 충청북도 청주시 청원구 | 2026-12-11 12:00:00 | 105,480,000원 |
 | [노후하수관로 정비사업(2차1단계) 건설폐기물처리용역(3차)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878349&bidPbancOrd=000) | 전남광주통합특별시 광주청사 | 2026-12-11 12:00:00 | 179,545,455원 |
 | [뷰티 스파 웰니스관광 거점화사업 소규모 환경영향평가 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879270&bidPbancOrd=000) | 전남광주통합특별시 여수시 | 2026-12-11 12:00:00 | 40,363,636원 |
+| [노후하수관로 정비사업(2차1단계) 건설폐기물처리용역(3차)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878349&bidPbancOrd=001) | 전남광주통합특별시 광주청사 | 2026-12-11 12:00:00 | 179,545,455원 |
 | [2027년 보령공공하수처리시설 사업장 폐기물 위탁처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871562&bidPbancOrd=000) | 보령시시설관리공단 | 2026-12-11 14:00:00 | 377,890,000원 |
 | [창녕군공공하수처리시설수질TMS유지관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859875&bidPbancOrd=000) | 경상남도 창녕군 | 2026-12-11 17:00:00 | 510,454,545원 |
 | [2027~2028년 김포시 생활폐기물 수집·운반 대행용역[1구역]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864125&bidPbancOrd=000) | 경기도 김포시 | 2026-12-11 17:00:00 | 5,057,850,580원 |
@@ -3114,7 +3138,19 @@
 | [2027~2028년 김포시 생활폐기물 수집·운반 대행용역[8구역]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865196&bidPbancOrd=000) | 경기도 김포시 | 2026-12-11 17:00:00 | 5,327,706,440원 |
 | [2027년 종로구 음식물류 폐기물 위탁처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867470&bidPbancOrd=000) | 서울특별시 종로구 | 2026-12-11 17:00:00 | 1,576,800,000원 |
 | [명곡2지구 마을하수도정비사업 건설폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873798&bidPbancOrd=000) | 한국농어촌공사 충남지역본부 세종대전금산지사 | 2026-12-14 10:00:00 | 414,000,000원 |
+| [2026년 매립시설 순환이용 정비 폐기물 위탁처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880307&bidPbancOrd=000) | 전남광주통합특별시 해남군 | 2026-12-14 10:00:00 | 297,000원 |
+| [2027년 반입불가 폐기물(폐합성수지) 처리용역(3권역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879947&bidPbancOrd=000) | 서울특별시 강서구 | 2026-12-14 10:00:00 | 596,193,600원 |
+| [2027년 서천군 음식물류폐기물 처리대행 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881505&bidPbancOrd=000) | 충청남도 서천군 | 2026-12-14 10:00:00 | 220,000,000원 |
+| [2027년 의료폐기물 위탁처리 용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881596&bidPbancOrd=000) | 강원특별자치도영월의료원 | 2026-12-14 10:00:00 | 75,924,000원 |
+| [2027년 의료폐기물 위탁처리 용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881596&bidPbancOrd=001) | 강원특별자치도영월의료원 | 2026-12-14 10:00:00 | 75,924,000원 |
+| [2027년 의료폐기물 위탁처리 용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881686&bidPbancOrd=000) | 강원특별자치도영월의료원 | 2026-12-14 10:00:00 | 69,021,818원 |
+| [김해시자원순환시설 비산재 킬레이트 처리물(사업장일반폐기물) 위탁처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880218&bidPbancOrd=000) | 동부엔텍 주식회사 | 2026-12-14 12:00:00 | 140,545원 |
+| [2027년 부안군 분뇨(축분병합)공공처리시설 폐기물(가축분뇨처리오니) 수집운반 및 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880342&bidPbancOrd=000) | 리뉴어스 주식회사 | 2026-12-14 12:00:00 | 43,500,000원 |
+| [부안군 분뇨(축분병합)공공처리시설 폐기물(탈수찌꺼기) 수집운반 및 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881299&bidPbancOrd=000) | 리뉴어스 주식회사 | 2026-12-14 12:00:00 | 120,166,455원 |
+| [감성 소하천 정비사업 폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881626&bidPbancOrd=000) | 전북특별자치도 남원시 | 2026-12-14 12:00:00 | 174,390,909원 |
 | [2027년 청주시 읍면단위 공공하·폐수처리시설 수질TMS 유지관리용역[2단계 입찰(기술·가격 동시)]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873057&bidPbancOrd=000) | 충청북도 청주시 | 2026-12-14 16:00:00 | 496,454,545원 |
+| [2026년 여수박람회장 토목시설물 보수공사 폐기물처리용역(건설폐기물)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880616&bidPbancOrd=000) | 여수광양항만공사 | 2026-12-14 16:00:00 | 19,700,000원 |
+| [2026년 여수박람회장 토목시설물 보수공사 폐기물처리용역(건설폐기물)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880616&bidPbancOrd=001) | 여수광양항만공사 | 2026-12-14 16:00:00 | 19,700,000원 |
 | [27년~28년 공공하수처리시설 수질원격감시시스템(TMS) 유지관리 용역 기술제안서 제출안내 및 입찰공고(긴급)(입찰대행)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870307&bidPbancOrd=000) | 경상남도 고성군 | 2026-12-14 17:00:00 | 516,619,091원 |
 | [[기술가격 동시입찰] 로하스농공단지 폐수처리시설 수질TMS 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872811&bidPbancOrd=000) | 경상북도 영덕군 물관리사업소 | 2026-12-14 17:00:00 | 49,818,182원 |
 | [27년~28년 공공하수처리시설 수질원격감시시스템(TMS) 유지관리 용역 기술제안서 제출안내 및 입찰공고(긴급)(입찰대행)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870307&bidPbancOrd=001) | 경상남도 고성군 | 2026-12-14 17:00:00 | 516,619,091원 |
@@ -3126,22 +3162,39 @@
 | [2027년 진천음성 광역폐기물 종합처리시설 가연성폐기물 처리용역(연간단가)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874749&bidPbancOrd=000) | 충청북도 진천군 | 2026-12-15 10:00:00 | 3,795,454,545원 |
 | [한국화학연구원 지정폐기물 위탁처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875510&bidPbancOrd=000) | 조달청 | 2026-12-15 10:00:00 | 601,708,800원 |
 | [남양주왕숙 공공주택지구(5공구) 건설폐기물(폐판넬) 처리용역(상부공구)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878127&bidPbancOrd=000) | 경기주택도시공사 | 2026-12-15 10:00:00 | 614,010,000원 |
+| [국도75호선 광덕지구 보도설치공사 콘크리트 폐기물처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880214&bidPbancOrd=000) | 강원특별자치도 | 2026-12-15 10:00:00 | 111,363,636원 |
+| [국도56호선 갈천2지구 위험도로 구조개선사업 건설폐기물처리용역(폐아스콘)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880255&bidPbancOrd=000) | 강원특별자치도 | 2026-12-15 10:00:00 | 109,509,091원 |
+| [화성직업훈련교도소 음식물류폐기물 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880250&bidPbancOrd=000) | 법무부 서울지방교정청 화성직업훈련교도소 | 2026-12-15 10:00:00 | 86,145,455원 |
+| [2027년 용연수질개선사업소 하수슬러지 위탁운반 용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879230&bidPbancOrd=000) | 울산광역시 | 2026-12-15 10:00:00 | 246,631,000원 |
+| [청라국제도시 생활폐기물 자동집하시설 운영관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880867&bidPbancOrd=000) | 인천광역시 서해구 | 2026-12-15 10:00:00 | 6,730,260,909원 |
+| [2027년 무단투기 폐기물(폐합성수지류) 처리(연간단가)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880395&bidPbancOrd=000) | 인천광역시 계양구 | 2026-12-15 10:00:00 | 197,272,727원 |
+| [2027년 진천음성 광역폐기물 종합처리시설 가연성폐기물 처리용역(연간단가)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874749&bidPbancOrd=001) | 충청북도 진천군 | 2026-12-15 10:00:00 | 3,795,454,545원 |
+| [2027년 대형폐기물 수집·운반 대행용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881097&bidPbancOrd=000) | 인천광역시 서해구 | 2026-12-15 10:00:00 | 1,530,040,000원 |
+| [2027년 무단투기 폐기물(폐합성수지류) 처리(연간단가)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880395&bidPbancOrd=001) | 인천광역시 계양구 | 2026-12-15 10:00:00 | 197,272,727원 |
+| [국가지원지방도67호선(함안 가야-법수) 건설공사 등 2건 소규모환경영향평가 건설엔지니어링](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880971&bidPbancOrd=000) | 국토교통부 부산지방국토관리청 | 2026-12-15 10:00:00 | 218,181,818원 |
+| [관악구 생활폐기물 수집·운반 대행용역(1구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881671&bidPbancOrd=000) | 서울특별시 관악구 | 2026-12-15 12:00:00 | 10,223,984,280원 |
+| [관악구 생활폐기물 수집·운반 대행용역(2구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881676&bidPbancOrd=000) | 서울특별시 관악구 | 2026-12-15 12:00:00 | 4,985,661,580원 |
+| [관악구 생활폐기물 수집·운반 대행용역(3구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881681&bidPbancOrd=000) | 서울특별시 관악구 | 2026-12-15 12:00:00 | 5,540,086,720원 |
+| [관악구 생활폐기물 수집·운반 대행용역(4구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881687&bidPbancOrd=000) | 서울특별시 관악구 | 2026-12-15 12:00:00 | 9,494,814,320원 |
+| [관악구 생활폐기물 수집·운반 대행용역(5구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881693&bidPbancOrd=000) | 서울특별시 관악구 | 2026-12-15 12:00:00 | 6,003,736,900원 |
+| [관악구 생활폐기물 수집·운반 대행용역(6구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881700&bidPbancOrd=000) | 서울특별시 관악구 | 2026-12-15 12:00:00 | 4,138,132,320원 |
+| [관악구 생활폐기물 수집·운반 대행용역(7구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881704&bidPbancOrd=000) | 서울특별시 관악구 | 2026-12-15 12:00:00 | 7,648,255,360원 |
+| [국립한밭대학교 우주국방첨단융합실습관 구축공사 폐기물 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874632&bidPbancOrd=000) | 국립한밭대학교 | 2026-12-15 12:00:00 | 41,233,636원 |
 | [서울특별시 양천구 음식물류폐기물 처리대행 용역[재공고]](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874450&bidPbancOrd=000) | 서울특별시 양천구 | 2026-12-15 16:00:00 | 7,583,394,000원 |
+| [삼척시 공공하수처리시설 수질 TMS 관리대행용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877293&bidPbancOrd=000) | 강원특별자치도 삼척시 하수도사업소 | 2026-12-15 16:00:00 | 283,870,000원 |
+| [2027년도 천안시 공공폐수처리시설 수질TMS 유지관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881203&bidPbancOrd=000) | 충청남도 천안시 | 2026-12-15 16:00:00 | 363,909,091원 |
 | [2027~2028년 고양시 수질복원센터 수질TMS 6개소 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868227&bidPbancOrd=000) | 경기도 고양시 | 2026-12-15 17:00:00 | 1,029,327,273원 |
 | [2027년~2028년 남해군 공공하수처리시설 수질원격감시시스템(TMS) 유지관리용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878466&bidPbancOrd=000) | 경상남도 남해군 | 2026-12-15 17:00:00 | 365,090,909원 |
+| [2027년 서남센터 수질TMS 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880542&bidPbancOrd=000) | 서울물재생시설공단 | 2026-12-15 17:00:00 | 90,754,545원 |
+| [생극공공하수 및 충북혁신도시 수질복원센터 수질자동측정기기(TMS)유지관리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871690&bidPbancOrd=000) | 충청북도 음성군 수도사업소 | 2026-12-15 17:00:00 | 309,090,909원 |
+| [탄천센터 수질TMS 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880539&bidPbancOrd=000) | 서울물재생시설공단 | 2026-12-16 17:00:00 | 139,240,909원 |
+| [2027~2028년 공공하수처리시설 수질TMS 측정기기 유지관리 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881214&bidPbancOrd=000) | 경상북도 포항시 맑은물사업소 | 2026-12-17 17:00:00 | 1,487,909,091원 |
 | [한국과학기술원 문지캠퍼스 의료폐기물 위탁 수거 및 처리 용역(2027-2029)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875996&bidPbancOrd=000) | 한국과학기술원 | 2026-12-18 10:00:00 | 887,400,000원 |
 | [서천군 공공하수처리시설(4개소) 수질원격감시시스템(TMS)유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865145&bidPbancOrd=000) | 충청남도 서천군 상하수도사업소 | 2026-12-21 14:00:00 | 717,221,818원 |
 | [테크노폴리스 주변 노후관로 정비사업 폐기물 운반 및 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858220&bidPbancOrd=000) | 대구광역시 달성군 | 2026-12-21 14:00:00 | 143,148,182원 |
 | [구지, 현풍, 다사지역 노후관로 정비사업 폐기물 운반 및 처리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858418&bidPbancOrd=000) | 대구광역시 달성군 | 2026-12-21 15:00:00 | 176,363,637원 |
 | [국가대기질예보지원시스템 유지관리(2027)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875894&bidPbancOrd=000) | 조달청 인천지방조달청 | 2026-12-24 10:00:00 | 772,727,273원 |
 | [2027년~2029년도 특정수질유해물질 배출량조사 시스템 유지관리(장기계속 1차)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865618&bidPbancOrd=000) | 조달청 인천지방조달청 | 2027-01-12 10:00:00 | 272,727,273원 |
-| [2027~28년 전남광주 동구 생활폐기물 수집운반 대행 용역(1권역)(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861128&bidPbancOrd=000) | 전남광주통합특별시 동구 | - | 8,647,933,140원 |
-| [2027~28년 전남광주 동구 생활폐기물 수집운반 대행 용역(2권역)(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861143&bidPbancOrd=000) | 전남광주통합특별시 동구 | - | 8,670,374,480원 |
-| [생활폐기물 수집·운반 대행용역(제1구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862706&bidPbancOrd=000) | 서울특별시 은평구 | - | 13,894,947,273원 |
-| [생활폐기물 수집·운반 대행용역(제2구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862760&bidPbancOrd=000) | 서울특별시 은평구 | - | 23,143,973,636원 |
-| [생활폐기물 수집·운반 대행용역(제3구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862794&bidPbancOrd=000) | 서울특별시 은평구 | - | 16,700,918,182원 |
-| [생활폐기물 수집·운반 대행용역(제4구역)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862820&bidPbancOrd=000) | 서울특별시 은평구 | - | 12,640,448,182원 |
-| [대형생활폐기물 등 수집·운반 대행용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862841&bidPbancOrd=000) | 서울특별시 은평구 | - | 13,713,599,091원 |
 | [2027년 성북구 음식물류 폐기물 처리 대행 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865946&bidPbancOrd=000) | 서울특별시 성북구 | - | 3,960,670,000원 |
 | [2027년 음식물류 폐기물 RFID 종량기 유지·보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867050&bidPbancOrd=000) | 서울특별시 송파구 | - | 350,454,545원 |
 | [인천문학경기장 조경관리용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868677&bidPbancOrd=000) | 주식회사 신세계야구단 | - | 833,152,000원 |
@@ -3149,24 +3202,22 @@
 | [2027~2028년 광명시 음식물류폐기물 민간위탁 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868386&bidPbancOrd=000) | 경기도 광명시 | - | 5,592,150,000원 |
 | [2027~2028년 광명시 음식물류폐기물 민간위탁 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868386&bidPbancOrd=001) | 경기도 광명시 | - | 5,592,150,000원 |
 | [2027년 광주여자대학교 사업장비배출시설계 폐기물 위탁 처리용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871012&bidPbancOrd=000) | 광주여자대학교 | - | 54,545,455원 |
-| [용역사업 집행계획 및 사업수행능력 평가서 제출안내 공고_도장항 파제제 축조공사 환경영향평가용역(환경보전방안)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862731&bidPbancOrd=000) | 해양수산부 목포지방해양수산청 | - | 550,000,000원 |
-| [영암군 공공하수처리시설 수질원격감시체계(TMS) 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866874&bidPbancOrd=000) | 전남광주통합특별시 영암군 수도사업소 | - | 326,938,182원 |
 | [교내 생활폐기물 수집·운반 및 처리 위탁관리 입찰공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877000&bidPbancOrd=000) | 유한대학 | - | 1원 |
 | [안양시 음식물류폐기물 자원화시설 민간위탁 운영 용역(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876537&bidPbancOrd=000) | 경기도 안양시 | - | 10,292,361,818원 |
+| [용역사업 집행계획 및 사업수행능력 평가서 제출안내 공고_도장항 파제제 축조공사 환경영향평가용역(환경보전방안)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862731&bidPbancOrd=000) | 해양수산부 목포지방해양수산청 | - | 550,000,000원 |
+| [영암군 공공하수처리시설 수질원격감시체계(TMS) 유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866874&bidPbancOrd=000) | 전남광주통합특별시 영암군 수도사업소 | - | 326,938,182원 |
 | [제1회 건설폐기물 적정 처리를 위한 동반상생 워크숍 개최 안내](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=644670) | 한국토지주택공사 | - | - |
 | [자재공법선정위원회 심의위원(조경분야) 추가모집 안내](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=645251) | 한국토지주택공사 | - | - |
 | [LH 자재·공법선정위원회 심의위원(조경분야) 추가모집 결과 안내](https://lh.or.kr/board.es?mid=a10601010000&bid=0033&act=view&list_no=645267) | 한국토지주택공사 | - | - |
 
-## 여행·운송·차량 (146건)
+## 여행·운송·차량 (148건)
 
 | 공고명 | 기관 | 마감 | 금액 |
 | --- | --- | --- | --- |
 | [2026~2027년 울산혈액원 혈액 운송 용역 계약](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864831&bidPbancOrd=000) | 대한적십자사 울산광역시혈액원 | 2026-11-30 14:00:00 | 73,854,545원 |
-| [업무용 차량 임차(리스) 소액수의 견적 제출 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01860295&bidPbancOrd=000) | 강원특별자치도교육청 강원특별자치도횡성교육지원청 | 2026-12-03 10:00:00 | 44,116,364원 |
 | [26년 진주전력지사 차량 임차 계약(1대)-1](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861268&bidPbancOrd=001) | 한국전력공사 경남지역본부 | 2026-12-03 10:00:00 | 32,956,364원 |
 | [26년 진주전력지사 차량 임차 계약(1대)-2](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861432&bidPbancOrd=001) | 한국전력공사 경남지역본부 | 2026-12-03 10:00:00 | 32,956,364원 |
 | [2027년 기간제근로자 운영 차량 임차](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854772&bidPbancOrd=001) | 부산광역시 기장군 | 2026-12-03 10:00:00 | 52,581,818원 |
-| [수도권제1순환(일산~퇴계원간)고속도로 2027년 임원차량 임차(렌트) 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861480&bidPbancOrd=000) | 서울고속도로주식회사 | 2026-12-03 12:00:00 | 48,240,000원 |
 | [2027년 통진청소년문화의집 방과후아카데미 등하원차량 임차 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863421&bidPbancOrd=000) | 재단법인김포시청소년재단 | 2026-12-04 10:00:00 | 98,290,909원 |
 | [[카탈로그] 제도운영부 업무용차량 임차](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865189&bidPbancOrd=000) | 한국환경공단 강원환경본부 | 2026-12-04 10:00:00 | 36,981,818원 |
 | [[카탈로그] 제도운영부 업무용차량 임차](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865189&bidPbancOrd=001) | 한국환경공단 강원환경본부 | 2026-12-04 10:00:00 | 36,981,818원 |
@@ -3193,8 +3244,6 @@
 | [한중해상특송 우편물 컨테이너 화물 육상 운송 위탁용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868138&bidPbancOrd=000) | 과학기술정보통신부 우정사업본부 경인지방우정청 | 2026-12-08 10:00:00 | 35,526,000원 |
 | [2027년 북부지역 현장점검 차량 임차용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873806&bidPbancOrd=000) | 경기도 평택시 | 2026-12-08 10:00:00 | 28,200,000원 |
 | [2027년 청소년방과후아카데미 운영 차량  임차 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875334&bidPbancOrd=000) | 경상남도 하동군 | 2026-12-08 10:01:00 | 41,930,000원 |
-| [2027학년도 성남여고 2학년 숙박형 현장체험학습(수학여행) 위탁용역 입찰 공고(긴급)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861858&bidPbancOrd=000) | 경기도교육청 성남여자고등학교 | 2026-12-08 11:00:00 | 141,612,982원 |
-| [2027학년도 개금고등학교 2학년 수학여행 위탁용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861654&bidPbancOrd=000) | 부산광역시교육청 개금고등학교 | 2026-12-08 11:00:00 | 84,363,509원 |
 | [2027년 서울식약청 수입식품등 검체운송 위탁 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865423&bidPbancOrd=000) | 식품의약품안전처 서울지방식품의약품안전청 | 2026-12-08 11:00:00 | 38,081,818원 |
 | [혈액 및 물품 운송 업무 위탁 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866640&bidPbancOrd=000) | 대한적십자사 대전 세종 충남혈액원 | 2026-12-08 11:00:00 | 751,090,909원 |
 | [2027년 서울식약청 수입식품등 검체운송 위탁 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865423&bidPbancOrd=001) | 식품의약품안전처 서울지방식품의약품안전청 | 2026-12-08 11:00:00 | 38,081,818원 |
@@ -3205,7 +3254,6 @@
 | [2027년 산불방지대책본부 출동 차량 임차용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872684&bidPbancOrd=001) | 경상북도 의성군 | 2026-12-08 12:00:00 | 21,818,182원 |
 | [산림재해대응단 인력수송 차량 임차용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872887&bidPbancOrd=000) | 경상북도 의성군 | 2026-12-08 12:00:00 | 60,000,000원 |
 | [2027년도 소규모수도시설 비상급수차량 임차용역(단가계약)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874414&bidPbancOrd=000) | 충청북도 청주시 | 2026-12-08 12:00:00 | 48,000,000원 |
-| [2027학년도 분당대진고 2학년 주제별 체험학습(수학여행) 용역 입찰 변경공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01833842&bidPbancOrd=001) | 경기도교육청 분당대진고등학교 | 2026-12-08 14:00:00 | 215,265,455원 |
 | [2027년 음식물류 폐기물 위탁 운송 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867986&bidPbancOrd=000) | 서울특별시 성동구 | 2026-12-08 14:00:00 | 451,699,200원 |
 | [2027년 희망일터 출퇴근 차량 임차용역 입찰](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868734&bidPbancOrd=000) | 희망일터 | 2026-12-08 15:00:00 | 30,965,455원 |
 | [2027년도 서울중앙혈액원 혈액운송용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868114&bidPbancOrd=000) | 대한적십자사 서울중앙혈액원 | 2026-12-09 10:00:00 | 272,727,273원 |
@@ -3227,6 +3275,7 @@
 | [2027년-2028년 충북혈액원 혈액 및 물품 운송근로자 파견용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867783&bidPbancOrd=000) | 대한적십자사 충북혈액원 | 2026-12-09 11:00:00 | 480,000,000원 |
 | [2027년-2028년 충북혈액원 혈액 및 물품 운송근로자 파견용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867783&bidPbancOrd=001) | 대한적십자사 충북혈액원 | 2026-12-09 11:00:00 | 480,000,000원 |
 | [2026학년도 철암중학교 태권도부 장기리스 차량 임차 용역 수의견적 제출 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876007&bidPbancOrd=000) | 강원특별자치도교육청 강원특별자치도태백교육지원청 철암중학교 | 2026-12-09 11:00:00 | 75,210,545원 |
+| [사업부서 지원 공무용 차량 임차](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881068&bidPbancOrd=000) | 산림청 | 2026-12-09 11:00:00 | 38,400,000원 |
 | [강릉교도소 직영작업장 생산물품 운송 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864338&bidPbancOrd=000) | 법무부 서울지방교정청 강릉교도소 | 2026-12-09 12:00:00 | 141,000,000원 |
 | [2027년 ICT융합 방문건강관리사업 공용차량 임차 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876135&bidPbancOrd=000) | 경기도 평택시 | 2026-12-09 12:00:00 | 28,145,455원 |
 | [자연유산정책과 업무용 관용차량 임차](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865068&bidPbancOrd=000) | 국가유산청 | 2026-12-09 14:00:00 | 24,610,909원 |
@@ -3238,8 +3287,10 @@
 | [2026년도 충청권 영농폐비닐 운송용역 3차](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876745&bidPbancOrd=001) | 한국환경공단 충청권환경본부 | 2026-12-10 10:00:00 | 66,134,436원 |
 | [2026년도 충청권 영농폐비닐 운송용역 3차](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876870&bidPbancOrd=000) | 한국환경공단 충청권환경본부 | 2026-12-10 10:00:00 | 66,134,436원 |
 | [2027학년도 수학여행 및 현장체험학습 차량임차용역 수의계약 재공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876467&bidPbancOrd=000) | 울산광역시강북교육청 유곡중학교 | 2026-12-10 10:00:00 | 27,636,364원 |
+| [2027년 다꽃늘봄 군산(온동네마음돌봄‧교육센터) 차량 임차 용역 소액수의 견적공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880294&bidPbancOrd=000) | 전북특별자치도교육청 전북특별자치도군산교육지원청 | 2026-12-10 10:00:00 | 56,529,091원 |
+| [2027년 업무용 전세버스 임차 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878204&bidPbancOrd=000) | 경상북도 예천군 | 2026-12-10 10:00:00 | 56,659,090원 |
+| [2027년 보건과 업무용 차량 임차 전자견적 제출안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878180&bidPbancOrd=000) | 대구광역시 중구 | 2026-12-10 10:00:00 | 61,090,909원 |
 | [2027년 서울특별시 제2호(동작) 거점형 키움센터 어린이통학차량 임차 용역 수의계약 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877149&bidPbancOrd=000) | 서울특별시 제2호(동작)거점형 키움센터 | 2026-12-10 16:00:00 | 39,272,727원 |
-| [2026년 광주전남제주환경본부 함평수거사업소 폐비닐 운송용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861796&bidPbancOrd=000) | 조달청 광주지방조달청 | 2026-12-11 10:00:00 | 126,376,709원 |
 | [2027년 시내버스 표준운송원가 정산시스템 유지보수 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865734&bidPbancOrd=000) | 대구광역시 | 2026-12-11 10:00:00 | 45,419,091원 |
 | [야외조사용 차량 임차](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872020&bidPbancOrd=000) | 한국지질자원연구원 | 2026-12-11 10:00:00 | 52,692,000원 |
 | [어선원안전감독관 업무용 차량 임차용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877369&bidPbancOrd=000) | 해양수산부 인천지방해양수산청 | 2026-12-11 10:00:00 | 27,818,182원 |
@@ -3249,10 +3300,12 @@
 | [2027년 아산시먹거리재단 식자재 운송직 파견근로자 용역 사업자 선정](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878328&bidPbancOrd=001) | (재)아산시먹거리재단 | 2026-12-11 10:00:00 | 599,324,400원 |
 | [2027년 서울식약청 수입식품등 검체운송 위탁 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877121&bidPbancOrd=000) | 식품의약품안전처 서울지방식품의약품안전청 | 2026-12-11 11:00:00 | 38,081,818원 |
 | [2027년 해외안전여행 홈페이지 및 애플리케이션 운영·유지관리 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864419&bidPbancOrd=000) | 외교부 | 2026-12-11 12:00:00 | 197,272,727원 |
+| [시립양천거점형키움센터, 서울형키즈카페  2027년 어린이 통학차량 임차용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881535&bidPbancOrd=001) | 시립 양천 거점형 키움센터, 서울형 키즈카페 | 2026-12-11 12:00:00 | 80,727,273원 |
 | [2027년 광주식약청 수입식품 검체운송 위탁 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871293&bidPbancOrd=000) | 식품의약품안전처 광주지방식품의약품안전청 | 2026-12-11 14:00:00 | 86,132,673원 |
 | [2027년도 외교부 국외출장 여행자보험](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872426&bidPbancOrd=000) | 조달청 서울지방조달청 | 2026-12-11 15:00:00 | 145,485,010원 |
 | [2027학년도 장안중학교 2학년 숙박형 수학여행 위탁용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864601&bidPbancOrd=000) | 부산광역시해운대교육청 장안중학교 | 2026-12-11 16:00:00 | 60,323,582원 |
 | [2027학년도 장안중학교 2학년 숙박형 수학여행 위탁용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864601&bidPbancOrd=001) | 부산광역시해운대교육청 장안중학교 | 2026-12-11 16:00:00 | 60,323,582원 |
+| [시립양천거점형키움센터, 서울형키즈카페  2027년 어린이 통학차량 임차용역 수의계약 안내 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881535&bidPbancOrd=000) | 시립 양천 거점형 키움센터, 서울형 키즈카페 | 2026-12-11 17:00:00 | 80,727,273원 |
 | [2027년 상반기 비축농산물 컨테이너화물 육상운송용역 입찰](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866043&bidPbancOrd=000) | 한국농수산식품유통공사 부산울산지사 | 2026-12-14 10:00:00 | 3,131,989,200원 |
 | [2027학년도 대동중학교 2학년 수학여행 위탁용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856010&bidPbancOrd=000) | 부산광역시서부교육청 대동중학교 | 2026-12-14 10:00:00 | 53,089,490원 |
 | [2027학년도 해운대여자고등학교 2학년 제주도 수학여행 위탁용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873880&bidPbancOrd=000) | 부산광역시교육청 해운대여자고등학교 | 2026-12-14 10:00:00 | 123,012,727원 |
@@ -3271,12 +3324,12 @@
 | [2027년도 국가자격시험 문제(답안)지 보안·운송 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864762&bidPbancOrd=000) | 조달청 부산지방조달청 | 2026-12-15 10:00:00 | 465,261,491원 |
 | [2027년도 감염병 병원체 확인 검사를 위한 시험의뢰 검체 특수 운송](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872651&bidPbancOrd=000) | 조달청 | 2026-12-15 10:00:00 | 1,534,545,455원 |
 | [2027년도 검체 운송 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879747&bidPbancOrd=000) | 질병관리청 수도권질병대응센터 | 2026-12-15 10:00:00 | 63,545,000원 |
+| [2027학년도 한국디지털미디어고등학교 주제별 체험학습(수학여행) 위탁용역 입찰공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877354&bidPbancOrd=001) | 경기도교육청 한국디지털미디어고등학교 | 2026-12-15 11:00:00 | 90,845,091원 |
 | [2027학년도 덕암정보고등학교 2학년 수학여행](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865328&bidPbancOrd=000) | 전북특별자치도교육청 덕암정보고등학교 | 2026-12-15 16:00:00 | 87,440,782원 |
 | [[일반용역,6번]고위험군 대상 급성호흡기바이러스 검사를 위한 검체 운송](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874881&bidPbancOrd=000) | 질병관리청 | 2026-12-16 11:00:00 | 80,000,000원 |
 | [2027학년도 울산예술고등학교 수학여행 위탁용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873040&bidPbancOrd=000) | 울산광역시교육청 울산예술고등학교 | 2026-12-16 15:00:00 | 55,410,000원 |
 | [국제우편물 선편운송용역(8개 구간)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870099&bidPbancOrd=000) | 과학기술정보통신부 우정사업본부 부산지방우정청 | 2026-12-17 10:00:00 | 6,846,875,000원 |
 | [[긴급]2027학년도 인천효성고등학교 2학년 제주도 수학여행 위탁 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01874014&bidPbancOrd=000) | 인천광역시교육청 인천효성고등학교 | 2026-12-17 16:00:00 | 134,774,273원 |
-| [2027학년도 효정고등학교 2학년 수학여행 위탁용역 2단계(규격·가격 동시) 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861675&bidPbancOrd=000) | 울산광역시교육청 효정고등학교 | 2026-12-18 10:00:00 | 101,931,818원 |
 | [2027학년도 군산중앙고등학교 통학버스 운송 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868471&bidPbancOrd=000) | 전북특별자치도교육청 군산중앙고등학교 | 2026-12-18 10:00:00 | 298,472,727원 |
 | [2027학년도 창원중앙고등학교 수학여행 용역 ](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864101&bidPbancOrd=000) | 경상남도교육청 창원중앙고등학교 | 2026-12-21 10:00:00 | 143,243,000원 |
 | [2027학년도 부산동성고등학교 2학년 수학여행 위탁용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864285&bidPbancOrd=000) | 부산광역시교육청 부산동성고등학교 | 2026-12-21 10:00:00 | 200,600,000원 |
@@ -3292,8 +3345,10 @@
 | [2027학년도 창원여자고등학교 2학년 수학여행 위탁용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875933&bidPbancOrd=000) | 경상남도교육청 창원여자고등학교 | 2026-12-24 12:00:00 | 103,791,273원 |
 | [2027학년도 당진고등학교 2학년 수학여행 위탁 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872715&bidPbancOrd=000) | 충청남도교육청 당진고등학교 | 2026-12-24 14:00:00 | 266,959,000원 |
 | [2027학년도 금정고등학교 2학년 수학여행 위탁용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873345&bidPbancOrd=000) | 부산광역시교육청 금정고등학교 | 2026-12-24 16:00:00 | 137,536,364원 |
+| [2027학년도 선부고등학교 2학년 주제별 현장체험학습(수학여행) 위탁 용역 2단계 [규격·가격 동시입찰] 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880651&bidPbancOrd=000) | 경기도교육청 선부고등학교 | 2026-12-28 10:00:00 | 174,677,727원 |
 | [2027학년도 부산예술중학교 국외(일본) 수학여행 위탁용역 입찰 공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01865445&bidPbancOrd=000) | 부산광역시동래교육청 부산예술중학교 | 2026-12-28 16:00:00 | 190,718,182원 |
 | [2027학년도 한광여자고등학교 2학년 숙박형현장체험학습(수학여행) 용역입찰공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879652&bidPbancOrd=000) | 경기도교육청 한광여자고등학교 | 2026-12-28 16:00:00 | 170,586,636원 |
+| [2027학년도 한광여자고등학교 2학년 숙박형현장체험학습(수학여행) 용역입찰공고](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879652&bidPbancOrd=001) | 경기도교육청 한광여자고등학교 | 2026-12-28 16:00:00 | 170,586,636원 |
 | [평택 수소생산기지 운송용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873499&bidPbancOrd=000) | (주)한국가스기술공사 | 2027-01-12 10:00:00 | 2,995,210,586원 |
 | [성공버스 운행차량 임차 용역(재공고)](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01867374&bidPbancOrd=000) | 서울특별시 성동구 | - | 2,646,892,664원 |
 | [2026년 시내(마을)버스 외부 회계감사 및 표준운송원가 산정 용역](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868962&bidPbancOrd=000) | 경상남도 창원시 | - | 90,909,091원 |
